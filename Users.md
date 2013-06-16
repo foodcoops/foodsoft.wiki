@@ -5,15 +5,18 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
     <th>Name</th>
     <th>City</th>
     <th>Fork (if any)</th>
+    <th></th>
   </tr>
   <tr>
     <td><a href="http://coops.bombina.net/wiki/Bei%C3%9Fwat!">Beißwat!</a></td>
     <td>Rostock, DE</td>
     <td><a href="https://github.com/foodcoop-rostock/foodsoft">foodcoop-rostock</a></td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="http://www.foodcoop.nl/">FoodCoop Amsterdam</a></td>
     <td>Amsterdam, NL</td>
-    <td><a href="https://github.com/foodcoop-adam/foodsoft/tree/foodcoop-adam">foodcoop-adam</a></td>
+    <td><a href="https://github.com/foodcoop-adam/foodsoft">foodcoop-adam</a></td>
+    <td><a href="https://github.com/foodcoop-adam/foodsoft/wiki">wiki</a></td>
   </tr>
 </table>
