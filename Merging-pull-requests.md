@@ -1,6 +1,6 @@
 Maintainers of the foodcoops/foodsoft repository are responsible for handling contributions. When a pull request is submitted, a maintainer reviews the changes (see [[Developing Guidelines]]).
 
-Because we use localeapp to manage translations, maintainers need to take some care when merging - so that translations end up in localeapp, and they don't overwrite work that translators may have done. The following steps can help here - let's consider maintainer Molly.
+Because we use localeapp to manage translations, maintainers need to take some care when merging - so that translations end up in localeapp, and they don't overwrite work that translators may have done. The following steps can help here - let's consider maintainer Molly handling a pull request by developer Devon.
 
 1. Molly **reviews** the pull request. If she, for example, finds plain-text that needs to be i18n-ised, she comments on the pull request and asks Devon to add some changes.
 2. When the pull is ready for inclusion into foodcoops/foodsoft, she makes sure that there is no difference between localeapp and the source tree **localeapp = source tree**
