@@ -6,7 +6,8 @@ New features can be developed on branches. Just fork this repository and make yo
 There are some guidelines for contributions:
 * Features used by foodcoops must not break (unless there is a compelling reason).
 * Texts need to be internationalised (see [[Translation]]), supplied in at least one language (preferably English).
-* Please merge last changes on foodsoft master to your feature branch.
+  * You're free to work on non-internationalised texts in your branches, but they need to be when you're doing the pull request.
+* Please merge last changes on foodsoft master to your feature branch just before submitting a pull request.
 
 Foodsoft maintainers, please look at [[merging pull requests]].
 
