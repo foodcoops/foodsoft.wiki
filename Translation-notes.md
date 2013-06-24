@@ -24,8 +24,8 @@ Consistency is everything.
 * **lot size** ?or? **unit quantity**(en) - **Gebindegröße** ( **Geb.Gr.** ) (de) - **groothandelsverpakkingsgrootte/-eenheid** ( **Gr.Eenh.** )? (nl)
 * **you** (en) - **du** ?or? **Du** ?or? **Sie** (de) - **je/jij** (nl)
 * **database** (all)
-* **order cycle** (en) - **bestellingscyclus** (nl) _{the following terms are used consistently right now}_
-** `open` (system) - **open** (en) - **laufend** (de) - **open** (nl)
-** `finished` (system) - **closed** (en) - **beendet** (de) - **gesloten** (nl)
-** `closed` (system) - **accounted** (en) - **abgerechnet** (de) - **afgerekend** (nl)
+* **order cycle** (en) - **bestellingscyclus** (nl) _{the following terms are not used consistently right now}_
+  * `open` - **open** (en) - **laufend** (de) - **open** (nl)
+  * `finished` - **closed** (en) - **beendet** (de) - **gesloten** (nl)
+  * `closed` - **accounted** (en) - **abgerechnet** (de) - **afgerekend** (nl)
 * ...
