@@ -25,7 +25,7 @@ Consistency is everything.
 * **you** (en) - **du** ?or? **Du** ?or? **Sie** (de) - **je/jij** (nl)
 * **database** (all)
 * **order cycle** (en) - **bestellingscyclus** (nl) _{the following terms are not used consistently right now}_
-  * `open` - **open** (en) - **laufend** (de) - **open** (nl)
+  * `open` - **open/lopend** (en) - **laufend** (de) - **open** (nl)
   * `finished` - **closed** (en) - **beendet** (de) - **gesloten** (nl)
   * `closed` - **accounted** (en) - **abgerechnet** (de) - **afgerekend** (nl)
 * ...
