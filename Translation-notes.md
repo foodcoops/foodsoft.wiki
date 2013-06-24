@@ -27,5 +27,5 @@ Consistency is everything.
 * **order cycle** (en) - **bestellingscyclus** (nl) _{the following terms are not used consistently right now}_
   * `open` - **open/lopend** (en) - **laufend** (de) - **open** (nl)
   * `finished` - **closed** (en) - **beendet** (de) - **gesloten** (nl)
-  * `closed` - **accounted** (en) - **abgerechnet** (de) - **afgerekend** (nl)
+  * `closed` - **settled** (en) - **abgerechnet** (de) - **afgerekend** (nl)
 * ...
