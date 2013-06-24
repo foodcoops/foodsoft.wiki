@@ -21,7 +21,7 @@ Consistency is everything.
 * **net** (en) - **Netto** (de) - **netto** (nl)
 * **gross** (en) - **Brutto** (de) - **bruto** (nl)
 * **lot** ?or? **unit** (en) - **Gebinde** (de) - **groothandelsverpakking**? (nl)
-* **lot size** ?or? **unit quantity** (en) - **Gebindegröße**  (**Geb.Gr.**)(de) - **groothandelsverpakkingsgrootte/-eenheid** (**Gr.Eenh.**)? (nl)
+* **lot size** ?or? **unit quantity**(en) - **Gebindegröße** ( **Geb.Gr.** ) (de) - **groothandelsverpakkingsgrootte/-eenheid** ( **Gr.Eenh.** )? (nl)
 * **you** (en) - **du** ?or? **Du** ?or? **Sie** (de) - **je/jij** (nl)
 * **database** (all)
 * ...
