@@ -9,7 +9,9 @@ Because we use localeapp to manage translations, maintainers need to take some c
  3. If there is any difference (`git diff` shows anything), she reviews the changes and commits them.
  4. Now localeapp and the source tree have the same idea about texts.
 3. Molly **merges** the pull request into master.
-4. Molly pushes changed locale files (at the very least the English one) **to localeapp** using `localeapp push`
+4. Molly updates localeapp
+  1. she pushes changed locale files (at the very least the English one) **to localeapp** using `localeapp push`
+  2. _important:_ she reviews the pull request for deleted i18n keys, and deletes those in the localeapp web interface (this does not happen automatically!)
 5. Molly makes makes sure pulling translations from localeapp result in same files as in source tree **localeapp = source tree**
   1. Molly retrieves the locale files from localeapp using `localeapp pull`
   2. If there is any difference (`git diff` shows anything), she checks that those are syntactic changes and commits them with commit message "fixup localeap roundtrip".
