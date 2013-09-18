@@ -5,6 +5,7 @@ New features can be developed on branches. Just fork this repository and make yo
 
 There are some guidelines for contributions:
 * Features used by foodcoops must not break (unless there is a compelling reason).
+  * The Travis build must not break (unless you have a compelling reason); that means that if foodsoft's behaviour changes, you should update the test as well.
 * Texts need to be internationalised (see [[Translation]]), supplied in at least one language (preferably English).
   * You're free to work on non-internationalised texts in your branches, but they need to be when you're doing the pull request.
 * Please merge last changes on foodsoft master to your feature branch just before submitting a pull request.
