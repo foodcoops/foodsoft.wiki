@@ -9,6 +9,6 @@ For an extensive example of how articles are distributed in an order cycle, plea
   * `#units_to_order` - when the order is open, number of units that will be ordered based on the total quantity and tolerance; else, the number of units that have been ordered
 * `GroupOrderArticle` [db](https://github.com/foodcoops/foodsoft/blob/master/db/schema.rb#L97), [model](https://github.com/foodcoops/foodsoft/blob/master/app/models/group_order_article.rb)
   * `#quantity` + `#tolerance` - total quantity and tolerance requested by member
-  * `#result` - total received quantity for member
+  * `#result` - total received quantity for member, or `nil` when order is still open
 * `GroupOrderArticleQuantity` [db](https://github.com/foodcoops/foodsoft/blob/master/db/schema.rb#L88), [model](https://github.com/foodcoops/foodsoft/blob/master/app/models/group_order_article_quantity.rb)
   * `#quantity` + `#tolerance` - quantity and tolerance ordered at that time (see README_FOR_APP for more details)
