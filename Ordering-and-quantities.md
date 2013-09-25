@@ -2,13 +2,13 @@ An important feature of [foodsoft](https://github.com/foodcoops/foodsoft) is kee
 
 For an extensive example of how articles are distributed in an order cycle, please see [doc/README_FOR_APP](https://github.com/foodcoops/foodsoft/blob/master/doc/README_FOR_APP).
 
-* `Article`
+* `Article` [db](https://github.com/foodcoops/foodsoft/blob/master/db/schema.rb#L34) [model](https://github.com/foodcoops/foodsoft/blob/master/app/models/article.rb)
   * `#quantity` - number of articles in stock
-* `OrderArticle`
+* `OrderArticle` [db](https://github.com/foodcoops/foodsoft/blob/master/db/schema.rb#L190) [model](https://github.com/foodcoops/foodsoft/blob/master/app/models/order_article.rb)
   * `#quantity` + `#tolerance`
   * `#units_to_order`
-* `GroupOrderArticle`
+* `GroupOrderArticle` [db](https://github.com/foodcoops/foodsoft/blob/master/db/schema.rb#L97) [model](https://github.com/foodcoops/foodsoft/blob/master/app/models/group_order_article.rb)
   * `#quantity` + `#tolerance`
   * `#result`
-* `GroupOrderArticleQuantity`
+* `GroupOrderArticleQuantity` [db](https://github.com/foodcoops/foodsoft/blob/master/db/schema.rb#L88) [model](https://github.com/foodcoops/foodsoft/blob/master/app/models/group_order_article_quantity.rb)
   * `#quantity` + `#tolerance`
