@@ -5,7 +5,7 @@
 # General
 
 * [Global Product Classification standards](http://www.gs1.org/gsmp/kc/gpc/production) (GPC) (fully free of charge, no usage restrictions [WP](http://en.wikipedia.org/wiki/Global_Product_Classification))
-* [United Nations Standard Products and Services Code](http://www.unspsc.org/) (UNSPC) (paid-for excel version, but free pdf easily convertible); freely usable
+* [United Nations Standard Products and Services Code](http://www.unspsc.org/) (UNSPC) (paid-for excel version, but free pdf easily convertible) (freely usable)
 * Codex Alimentarius' [Classification of Foods and Animal Feeds (pdf)](http://www.codexalimentarius.org/download/standards/41/CXA_004_1993e.pdf) (from [list](http://www.codexalimentarius.org/standards/list-of-standards/en/?provide=standards&orderField=fullReference&sort=asc&num1=CAC/MISC))
 
 ----
