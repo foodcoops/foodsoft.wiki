@@ -1,3 +1,12 @@
+# Used by foodcoops
+
+* [Germany](#germany)
+
+# General
+
+* [Global Product Classification standards](http://www.gs1.org/gsmp/kc/gpc/production) (GPC) (fully free of charge, no usage restrictions [WP](http://en.wikipedia.org/wiki/Global_Product_Classification))
+* [United Nations Standard Products and Services Code](http://www.unspsc.org/) (UNSPC) (paid-for excel version, but free pdf easily convertible); freely usable
+
 ## Germany
 ### BNN (Hauptkategorien)
     "01": Brot und Backwaren
