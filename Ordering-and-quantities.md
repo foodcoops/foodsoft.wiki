@@ -6,7 +6,7 @@ For an extensive example of how articles are distributed in an order cycle, plea
   * `#quantity` - number of articles in stock
 * `OrderArticle` [db](https://github.com/foodcoops/foodsoft/blob/master/db/schema.rb#L190), [model](https://github.com/foodcoops/foodsoft/blob/master/app/models/order_article.rb)
   * `#quantity` + `#tolerance` - sum of all related `GroupOrderArticle` quantities and tolerances
-  * `#units_to_order` - when the order is open, number of units that will be ordered based on the total quantity and tolerance; else, the number of units that have been ordered (TO ADD: number of units to be ordered based on member orders)
+  * `#units_to_order` - when the order is open, number of units that will be ordered based on the total quantity and tolerance; else, the number of units that have been ordered (TO UPDATE: number of units to be ordered based on member orders)
   * TO ADD: `#units_ordered` - actual amount ordered (may be different e.g. to fill unit quantity)
   * TO ADD: `#units_billed` - actual amount billed (as appearing on invoice; may be different e.g. because of availability)
   * TO ADD: `#units_received` - actual amount received (may be different e.g. because of misunderstanding)
