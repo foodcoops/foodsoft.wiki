@@ -8,8 +8,8 @@ None at this moment.
 
 ## Plugins in development
 
-* [mollie](https://github.com/foodcoop-adam/foodsoft/tree/onlinepay/lib/foodsoft_mollie) Online payment for Dutch banks using iDEAL
-* [adyen](https://github.com/foodcoop-adam/foodsoft/tree/onlinepay/lib/foodsoft_adyen) self-service PIN payment using Adyen app and shuttle
+* [mollie](https://github.com/foodcoop-adam/foodsoft/tree/onlinepay/lib/foodsoft_mollie) - online payment for Dutch banks using iDEAL
+* [adyen](https://github.com/foodcoop-adam/foodsoft/tree/onlinepay/lib/foodsoft_adyen) - self-service PIN payment using Adyen app and shuttle
 
 ## Writing a plugin
 
