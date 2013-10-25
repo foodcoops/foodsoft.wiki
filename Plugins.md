@@ -6,6 +6,11 @@ At the moment, there are no plugins, but some work is being done.
 
 None at this moment.
 
+## Plugins in development
+
+* [mollie](https://github.com/foodcoop-adam/foodsoft/tree/onlinepay/lib/foodsoft_mollie) Online payment for Dutch banks using iDEAL
+* [adyen](https://github.com/foodcoop-adam/foodsoft/tree/onlinepay/lib/foodsoft_adyen) self-service PIN payment using Adyen app and shuttle
+
 ## Writing a plugin
 
 This is a collection of notes that, I hope, will eventually expand to a guide to creating plugins for foodsoft.
