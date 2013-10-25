@@ -1,7 +1,5 @@
 Some features are only interesting for a number of foodcoops (like online payments); and some functionality is independent of the rest of foodsoft, but would be nice to have (like a wiki). These are candidates for foodsoft plugins.
 
-At the moment, there are no plugins, but some work is being done.
-
 ## Existing plugins
 
 None at this moment.
