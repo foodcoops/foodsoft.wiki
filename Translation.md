@@ -5,7 +5,7 @@ Adapting software for multiple languages consists of three areas:
 2. **Localisation** (l10n) - supporting different number formats, currencies, date representations, etc.
 
 ## Translators
-You can work on translations using [localeapp](http://www.localeapp.com/) in [project 4867](http://www.localeapp.com/projects/4867) ([sign up](http://www.localeapp.com/users/sign_up) to edit). Translation updates from localeapp become almost immediately visible on a [special foodsoft installation](https://foodsoft-translation.herokuapp.com/) - you might need to wait a couple of seconds and reload to see your changes. Login with `admin`/`secret`.
+You can work on translations using [localeapp](http://www.localeapp.com/) in [project 4867](http://www.localeapp.com/projects/4867) ([sign up](http://www.localeapp.com/users/sign_up) to edit). Translation updates from localeapp become almost immediately visible on a [special foodsoft installation](https://foodsoft-translation.herokuapp.com/) - you might need to wait a couple of seconds and reload to see your changes. Login with `admin`/`secret`. Changing the language is possible in the user profile, but also by appending `?locale=hu` (or whatever your two-letter language code is) to the url.
 
 Translating software can be tricky, as texts are often very short, sometimes with an unclear context. Please read the [translation notes](Translation-notes), and feel free to add to them.
 
