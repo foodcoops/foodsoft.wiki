@@ -1,4 +1,7 @@
-_This is a collection of notes that, I hope, will eventually expand to a guide to creating plugins for foodsoft._
+_This is a collection of notes that, I hope, will eventually expand to a guide to creating [[Plugins]] for foodsoft._
+
+
+## Creating a new plugin
 
 In the foodsoft root directory, generate a new plugin. We keep plugins in the "lib" directory, and their names are prefixed with "foodsoft_".
 ```
