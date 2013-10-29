@@ -24,7 +24,7 @@ There are two kinds of configuration options: foodcoop-specific ones (as defined
 
 To add a foodcoop-specific option, you don't need to do anything special - you can look at `FoodsoftConfig[:my_option]` to access it. Do handle the case when the option isn't present. And please document it in your plugin's "README.md".
 
-To add a Rails configuration option, however, you need to define it first.
+To add a Rails configuration option, however, you need to define it first. (See also [here](http://api.rubyonrails.org/classes/Rails/Engine.html)).
 
 Create a file "lib/foodsoft_myplugin/lib/foodsoft_myplugin/configuration.rb" defining the plugin's configuration options:
 
