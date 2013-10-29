@@ -2,6 +2,7 @@ Welcome to the foodsoft developer wiki! This is the place where you can get star
 
 For user documentation see [[Doku]] (at the moment only in german, sorry).
 
+* [[For foodcoops]] - start here if you're a foodcoop or want to start one
 * [[Developing Guidelines]]
 * [[Translation]] and how we manage that.
 * Who is actually using foodsoft - [[Users]] (includes info about forks)
