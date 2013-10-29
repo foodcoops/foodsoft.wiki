@@ -11,4 +11,4 @@ None at this moment.
 
 ## Creating a new plugin
 
-This is explained in [Plugin development].
+This is explained in [[Plugin development]].
