@@ -74,7 +74,7 @@ Foodsoft::Application.configure do
 end
 ```
 
-When you're writing a plugin that is to be included in foodsoft, please add such a section to the bottom of both the development sample and production environment configuration.
+When you're writing a plugin that is to be included in foodsoft, please add such a section to the bottom of both the development sample and production environment configuration. And in case of a foodcoop-specific option, please add a comment to "config/app_config.yml.SAMPLE" explaining the option and a note that this plugin needs to be enabled to use it.
 
 ### Adding to the navigation bar
 
