@@ -52,9 +52,9 @@ end
 Then, in "lib/foodsoft_myplugin/lib/foodsoft_myplugin.rb", include it in the engine:
 
 ```ruby
-require `foodsoft_myplugin/engine`
-require `foodsoft_myplugin/configuration`
-require `foodsoft_myplugin/railtie`
+require 'foodsoft_myplugin/engine'
+require 'foodsoft_myplugin/configuration'
+require 'foodsoft_myplugin/railtie'
 
 module FoodsoftMyplugin
   def self.configuration
