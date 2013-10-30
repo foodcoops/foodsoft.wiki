@@ -6,6 +6,7 @@ None at this moment.
 
 ## Plugins in development
 
+* [wiki](https://github.com/foodcoops/foodsoft/tree/plugin-move/lib/foodsoft_wiki) - foodsoft's wiki pages
 * [mollie](https://github.com/foodcoop-adam/foodsoft/tree/onlinepay/lib/foodsoft_mollie) - online payment for Dutch banks using iDEAL
 * [adyen](https://github.com/foodcoop-adam/foodsoft/tree/onlinepay/lib/foodsoft_adyen) - self-service PIN payment using Adyen app and shuttle
 
