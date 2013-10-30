@@ -7,7 +7,7 @@ For user documentation see [[Doku]] (at the moment only in german, sorry).
 * [[Translation]] and how we manage that.
 * [[Plugins]] (which are in development)
 * Who is actually using foodsoft - [[Users]] (includes info about forks)
-* Perhaps there is more, please see [Pages](_pages).
+* Perhaps there is more, please see [Pages](https://github.com/foodcoops/foodsoft/wiki/_pages).
 
 We are using mailing-lists to communicate:
 * [foodsoft-announce](http://foodsoft.51229.x6.nabble.com/foodsoft-announce-f4.html) for announcements interesting to foodcoops using foodsoft
