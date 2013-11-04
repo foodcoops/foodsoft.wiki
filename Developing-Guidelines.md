@@ -20,4 +20,4 @@ Foodsoft maintainers, please look at [[merging pull requests]].
 * **wontfix**: a feature which will not be implemented by the developers (but might be implemented by contributors nonetheless).
 * **bug**: broken functionality. Clear description of: attempted action, expected result and actual result.
 * **wiki**: feature is related to github or foodsoft wiki.
-* **plugin**: feature may be realized as a [plugin].
+* **plugin**: feature may be realized as a [[plugin]].
