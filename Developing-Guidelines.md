@@ -19,5 +19,5 @@ Foodsoft maintainers, please look at [[merging pull requests]].
 * **usability**: feature related to usability.
 * **wontfix**: a feature which will not be implemented by the developers (but might be implemented by contributors nonetheless).
 * **bug**: broken functionality. Clear description of: attempted action, expected result and actual result.
-* **wiki**: feature is related to github or foodsoft wiki. _(TODO how is this different from documentation?)_
+* **wiki**: feature is related to github or foodsoft wiki. _(TODO wouldn't this be a subset of documentation?)_
 * **plugin**: feature may be realized as a [[plugin|Plugins]].
