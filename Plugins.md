@@ -9,6 +9,7 @@ None at this moment.
 * [wiki](https://github.com/foodcoop-adam/foodsoft/tree/plugin-move/lib/foodsoft_wiki) - foodsoft's wiki pages
 * [mollie](https://github.com/foodcoop-adam/foodsoft/tree/onlinepay/lib/foodsoft_mollie) - online payment for Dutch banks using iDEAL
 * [adyen](https://github.com/foodcoop-adam/foodsoft/tree/onlinepay/lib/foodsoft_adyen) - self-service PIN payment using Adyen app and shuttle
+* [signup](https://github.com/foodcoop-adam/foodsoft/tree/plugin-signup/lib/foodsoft_signup) - allow prospective members to signup for an account, which is approved after membership fee payment
 
 ## Creating a new plugin
 
