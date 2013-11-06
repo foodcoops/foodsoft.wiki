@@ -11,6 +11,24 @@ None at this moment.
 * [adyen](https://github.com/foodcoop-adam/foodsoft/tree/onlinepay/lib/foodsoft_adyen) - self-service PIN payment using Adyen app and shuttle
 * [signup](https://github.com/foodcoop-adam/foodsoft/tree/plugin-signup/lib/foodsoft_signup) - allow prospective members to signup for an account, which is approved after membership fee payment
 
+## Installing a plugin
+
+* Add the plugin to your `Gemfile`
+  ```Gemfile
+  gem 'foodsoft_sayhi', path: 'path/to/foodsoft_sayhi'
+  ```
+* Run `bundle install` to make sure new dependencies are installed
+* Import database migrations: `rake railties:install:migrations` ([RoR guide](http://guides.rubyonrails.org/engines.html#engine-setup))
+* Run database migrations: `rake db:migrate`
+* Review the plugin's README, you may want to add foodcoop configuration options.
+
+### Updating
+
+When you've updated a foodsoft plugin, you need to run the following commands:
+* `bundle install`
+* `rake railties:install:migrations` (extra step for plugins)
+* `rake db:migrate`
+
 ## Creating a new plugin
 
 This is explained in [[Plugin development]].
