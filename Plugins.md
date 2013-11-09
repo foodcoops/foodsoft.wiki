@@ -28,7 +28,7 @@ When you've updated a foodsoft plugin, you need to run the following commands:
 * `bundle install`
 * `rake railties:install:migrations` (extra step for plugins)
 * `rake db:migrate`
-* in production, with plugins using [deface](http://rubygems.org/gems/deface), you may want to [precompile templates](https://github.com/spree/deface/blob/master/README.markdown#production--precompiling)
+* in production, with plugins using [deface](http://rubygems.org/gems/deface), you may want to [precompile templates](https://github.com/spree/deface/blob/master/README.markdown#production--precompiling) for performance
 
 ## Creating a new plugin
 
