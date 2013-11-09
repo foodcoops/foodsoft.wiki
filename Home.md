@@ -6,6 +6,7 @@ For user documentation see [[Doku]] (at the moment only in german, sorry).
 * [[Developing Guidelines]]
 * [[Translation]] and how we manage that.
 * [[Plugins]] (which are in development)
+* [[Deployment notes]]
 * Who is actually using foodsoft - [[Users]] (includes info about forks)
 * Perhaps there is more, please see [Pages](https://github.com/foodcoops/foodsoft/wiki/_pages).
 
