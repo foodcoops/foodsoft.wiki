@@ -90,3 +90,16 @@ class Engine << ::Rails::Engine
 end
 ```
 
+## Modifying an existing foodsoft view
+
+Adding a new controller and view is easy - just create it in the plugin as you would do in a rails application. But adding an element to an existing page is different. This can be done using [deface](http://rubygems.org/gems/deface).
+
+First add the dependency to your `foodsoft_sayhi.gemspec` file:
+```ruby
+s.add_dependency "deface", "~> 1.0.0"
+```
+and `require "deface"` it in your plugin's "lib/foodsoft_sayhi.rb". Now you can add overrides as explained in the deface documentation. We like to use the deface DSL.
+
+The signup plugin is a good example using deface.
+
+TODO expand this, incl. `erb[loud]`
