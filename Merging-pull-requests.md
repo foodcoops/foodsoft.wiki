@@ -19,8 +19,10 @@ Because we use localeapp to manage translations, maintainers need to take some c
 This makes sure that translation changes from localeapp are clearly distinguishable from merges. See also [this mailing list thread](http://foodsoft.51229.x6.nabble.com/Workflow-of-translations-if-adding-text-to-views-td58.html#none). Perhaps we can someday have a rake task or scripts to do this automatically.
 
 ## Plugins
-When merging a pull request for a plugin, there are some other considerations:
+When merging a pull request for a plugin, there are some other things to check and do:
 * It needs its own LICENSE file, unless it is equal to foodsoft's (GPL3).
 * A plugin's locales go into its own `config/locales/en.yml` ([see here](https://github.com/foodcoops/foodsoft/wiki/Plugin-development#i18n-and-translations)). After merging:
   1. Import this file into localeapp
   2. Pull the localeapp changes into foodsoft and commit them. This will copy the strings into foodsoft's texts, as well as any translations
+* Check that it is not enabled/included in the Gemfile, unless it's a default plugin (like the wiki).
+* There is no testing of plugins, yet. When in doubt, checkout and test locally with the plugin enabled.
