@@ -103,3 +103,7 @@ and `require "deface"` it in your plugin's "lib/foodsoft_sayhi.rb". Now you can 
 The signup plugin is a good example using deface.
 
 TODO expand this, incl. `erb[loud]`
+
+## I18n and translations
+The plugin has its own locale file in `lib/foodsoft_sayhi/config/locales/en.yml`.
+To integrate with localeapp, and to aid our translators, we put these strings into foodsoft's main texts in `config/locales`, and manage translations there. It is still important to keep the plugin's translations into its own file so that we can know which texts belong to plugins.
