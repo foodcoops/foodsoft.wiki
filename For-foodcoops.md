@@ -3,3 +3,5 @@ So you want to start a food cooperative? Or you're already part of one, but woul
 There are two ways of using foodsoft:
 * **hosted** - some of us would be happy to host a foodsoft environment for you, in [Germany](http://www.foodcoops.net/foodsoft-hosting/) and [The Netherlands](http://www.foodcoop.nl/). This option requires no technical knowledge, and can give you access to a shared database of suppliers and products.
 * **run your own** - you can run your own copy of foodsoft. This requires some technical knowledge on running and maintaining a Ruby on Rails website. This option gives more flexibility, as you can make your own changes to the code. See also [[Deployment notes]].
+
+See also [[Usage notes]].
