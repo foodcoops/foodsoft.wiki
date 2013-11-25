@@ -19,12 +19,10 @@ We're discussing about details on doing that [on our mailing list](http://foodso
 ## Foodsoft translation instance
 To aid translators, a foodsoft instance for translators is setup on [heroku](http://www.heroku.com/). At the moment this needs to be updated manually. From a clean tree, run `LOCALEAPP_KEY=1234567890abcdef script/heroku_deploy`. After some time, the instance is created/upated. See [script/heroku_deploy](https://github.com/foodcoops/foodsoft/blob/master/script/heroku_deploy) more more variables that can be set.
 
-## Local foodcoop-specific translations
-Foodcoops may use a slightly modified version of foodsoft. They need their own localeapp project and heroku app.
-* **foodcoop-adam** - [localeapp#4601](http://www.localeapp.com/projects/4601), [foodsoft-translation.herokuapp.com](http://foodsoft-translation.herokuapp.com) (login with `admin`/`secret`)
-
-
 ## Related links
 * Issues: [#84](https://github.com/foodcoops/foodsoft/issues/84) on i18n and English, [#31](https://github.com/foodcoops/foodsoft/issues/31) on cleaning i18n [wvengen/#1](https://github.com/wvengen/foodsoft/issues/1) on Dutch
 * [[Translation-notes]] and [[Translating-Templates]]
 * In old versions of foodsoft, the current language can be changed in application_controller.rb#147 (`I18n.locale = :en`).
+* Helpful online tools
+  * search in an [open source translation memory](http://littlesvr.ca/ostd/translatestring.php)
+  * [Google translate](http://translate.google.com/)
