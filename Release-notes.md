@@ -1,5 +1,4 @@
-
-# Foodsoft 3.2.0
+## Foodsoft 3.2.0
 (planned: December 2013)
 
 **TODO** - are there any backward-incompatible changes? multifoodcoop rake task? more?
@@ -12,5 +11,5 @@ It's been a year since the previous release. So much has changed, that it's a bi
 * Foodcoops can choose to use full names and emails instead of nicknames.
 * Upgrade to Rails 3.
 
-# Foodsoft 3.1.1
+## Foodsoft 3.1.1
 (20 July 2012)
