@@ -1,14 +1,18 @@
 Some features are only interesting for a number of foodcoops (like online payments); and some functionality is independent of the rest of foodsoft, but would be nice to have (like a wiki). These are candidates for foodsoft plugins.
 
-## Existing plugins
+## Bundled plugins
 
 * [wiki](https://github.com/foodcoop-adam/foodsoft/tree/plugin-move/lib/foodsoft_wiki) - foodsoft's wiki pages (enabled by default)
 
+## External plugins
+
+* [mollie](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_mollie) - online payment for Dutch banks using iDEAL
+* [adyen](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_adyen) - self-service PIN payment using Adyen app and shuttle
+* [signup](https://github.com/foodcoop-adam/foodsoft/tree/plugin-signup/lib/foodsoft_signup) - allow prospective members to signup for an account, which needs to be approved to become a full member
+
 ## Plugins in development
 
-* [mollie](https://github.com/foodcoop-adam/foodsoft/tree/onlinepay/lib/foodsoft_mollie) - online payment for Dutch banks using iDEAL
-* [adyen](https://github.com/foodcoop-adam/foodsoft/tree/onlinepay/lib/foodsoft_adyen) - self-service PIN payment using Adyen app and shuttle
-* [signup](https://github.com/foodcoop-adam/foodsoft/tree/plugin-signup/lib/foodsoft_signup) - allow prospective members to signup for an account, which needs to be approved to become a full member
+None at the moment.
 
 ## Installing a plugin
 
