@@ -6,7 +6,7 @@
 It's been a year since the previous release. Much has changed. Big changes have been:
 * Translations to English, Dutch and French.
 * Improved usability of delivery creation.
-* The possibility to extend foodsoft with plugins.
+* The possibility to extend foodsoft with plugins (the wiki is now optional).
 * Article search in the ordering screen.
 * Foodcoops can choose to use full names and emails instead of nicknames.
 * Foodcoops that don't use prepaid can set their minimum ordergroup balance below zero.
