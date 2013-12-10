@@ -2,7 +2,7 @@ Some features are only interesting for a number of foodcoops (like online paymen
 
 ## Bundled plugins
 
-* [wiki](https://github.com/foodcoop-adam/foodsoft/tree/plugin-move/lib/foodsoft_wiki) - foodsoft's wiki pages (enabled by default)
+* [wiki](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_wiki) - foodsoft's wiki pages (enabled by default)
 
 ## External plugins
 
