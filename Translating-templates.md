@@ -1,3 +1,5 @@
+_When you're familiar with i18n, you may want to skip to [foodsoft-specific notes](Translating-templates#foodsoft-specific-notes)._
+
 ## Basic
 
 Each locale has its own `<lang>.yml` file in `config/locales` (please see [existing files](https://github.com/foodcoops/foodsoft/tree/master/config/locales/)). Starting with plain text in the templates, e.g. in the file [app/views/home/\_start\_nav.haml](https://github.com/foodcoops/foodsoft/blob/f20ae890dd134cf5e8cf39b233cf7e18361048b6/app/views/home/_start_nav.haml#L2)
@@ -93,3 +95,27 @@ so that the translator can decide how to order the paragraphs. Here the translat
 
 Sometimes you may come across `raw t('.foo')`, which is the same thing as `t('.foo').html_safe`.
 I hope this is enough to get you going! And please feel free to expand this.
+
+
+## Foodsoft-specific notes
+
+So far, we've covered general Ruby on Rails i18n. Within foodsoft we're also using some things that are not part of the general practice.
+
+### `heading_helper`
+Some tables are pretty crowded with information. That means that the table headings cannot be too wide. That's why [`heading_helper`](https://github.com/foodcoops/foodsoft/blob/20bd86fe653c6a1185ca5e339bb8476eb720dc54/app/helpers/application_helper.rb#L83) was introduced. This basically calls `<modelclass>#human_attribute_name`; only when `short: true` is passed it uses an abbreviated version with the full name as `title` attribute. This is used, for example, in [articles/_articles.html.haml](https://github.com/foodcoops/foodsoft/blob/20bd86fe653c6a1185ca5e339bb8476eb720dc54/app/views/articles/_articles.html.haml#L14):
+
+    %th{:style => "width: 4em;"}= heading_helper Article, :unit_quantity, short: true
+
+with corresponding attribute translations in [config/locales/en.yml](https://github.com/foodcoops/foodsoft/blob/20bd86fe653c6a1185ca5e339bb8476eb720dc54/config/locales/en.yml#L24):
+
+    en:
+      activerecord:
+        attributes:
+          article:
+            unit_quantity: Unit quantity
+            unit_quantity_short: U.Q.
+
+resulting in the html code
+
+    <abbr title="Unit quantity">U.Q.</abbr>
+
