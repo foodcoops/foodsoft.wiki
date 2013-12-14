@@ -102,7 +102,9 @@ I hope this is enough to get you going! And please feel free to expand this.
 So far, we've covered general Ruby on Rails i18n. Within foodsoft we're also using some things that are not part of the general practice.
 
 ### `heading_helper`
-Some tables are pretty crowded with information. That means that the table headings cannot be too wide. That's why [`heading_helper`](https://github.com/foodcoops/foodsoft/blob/20bd86fe653c6a1185ca5e339bb8476eb720dc54/app/helpers/application_helper.rb#L83) was introduced. This basically calls `<modelclass>#human_attribute_name`; only when `short: true` is passed it uses an abbreviated version with the full name as `title` attribute. This is used, for example, in [articles/_articles.html.haml](https://github.com/foodcoops/foodsoft/blob/20bd86fe653c6a1185ca5e339bb8476eb720dc54/app/views/articles/_articles.html.haml#L14):
+Some tables are pretty crowded with information. That means that the table headings cannot be too wide. That's why [`heading_helper`](https://github.com/foodcoops/foodsoft/blob/20bd86fe653c6a1185ca5e339bb8476eb720dc54/app/helpers/application_helper.rb#L83) was introduced. Uses this in table headings and definition lists when you need a label for a model field.
+
+`heading_helper` basically calls `<modelclass>#human_attribute_name`; only when `short: true` is passed it uses an abbreviated version with the full name as `title` attribute. This is used, for example, in [articles/_articles.html.haml](https://github.com/foodcoops/foodsoft/blob/20bd86fe653c6a1185ca5e339bb8476eb720dc54/app/views/articles/_articles.html.haml#L14):
 
     %th{:style => "width: 4em;"}= heading_helper Article, :unit_quantity, short: true
 
