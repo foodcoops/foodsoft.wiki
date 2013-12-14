@@ -10,6 +10,13 @@ Some hints to help us obtain a clear, beautiful and consistent translation.
 * Be **consistent**, also with other people's translations (when it makes sense) - see the word list below. Some words point to concepts in the software, like _"workgroup"_ or _"household"_. While _"work group"_ may be more natural to British speakers, the concept as used here is written as one word.
   This is also valid for names. _"Foodsoft"_ is like that, always starting with a capital (because it is a name). Sometimes you may encounter the word with the 's' capitalised as well. This is old, and better be changed for consistency.
 
+## Conventions
+
+* `activerecord.models` contains names of concepts used throughout foodsoft, like "Orders" and "Articles". These need to be translated in a general way; where these concepts are used slightly differently, you may find it elsewhere with its own (similar) translation.
+* `activerecord.attributes` contains names of properties of the above models used throughout foodsoft. An "Article" contains a "price" and "unit". This also needs to be translated generally.
+  * Sometimes a short version of the attribute name is needed, for example in table headings. This is the attribute name with `_short` appended to it. Please translate it with about as many characters as the English text (the full attribute name is usually shown in the interface when hovering with the mouse over the abbreviation). [Unit quantity (U.Q.)](https://github.com/foodcoops/foodsoft/blob/20bd86fe653c6a1185ca5e339bb8476eb720dc54/config/locales/en.yml#L24) is an example.
+
+
 ## Word list
 Please use these terms where applicable. Note spelling. If something is capitalised here, capitalise it everywhere; if not, only where the language would normally use capitals. This list contains just singular forms, unless otherwise mentioned.
 
