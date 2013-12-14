@@ -71,7 +71,7 @@ Here two translation texts were used:
 
 Since `link_to()` returns html code, it should not be escaped. Still we want to include it in the``.nojs` translation, since different languages may have a different word order. As all the inputs here (`%{link}`) are completely fixed, it is safe to print it raw using `!=`.
 
-A more beautiful way to do this is using `html_safe`. I'll demonstrate that with a translation consisting of multiple paragraphs of text in [_modal_form.html.haml](https://github.com/foodcoops/foodsoft/blob/034f6a8f5c079bc00e9f155ff1672fbf0b42a970/app/views/invites/_modal_form.html.haml#L6) ([translation](https://github.com/foodcoops/foodsoft/blob/034f6a8f5c079bc00e9f155ff1672fbf0b42a970/config/locales/de/de.invites.yml#L9)):
+A more beautiful way to do this is using `html_safe`. I'll demonstrate that with a translation consisting of multiple paragraphs of text in [\_modal\_form.html.haml](https://github.com/foodcoops/foodsoft/blob/034f6a8f5c079bc00e9f155ff1672fbf0b42a970/app/views/invites/_modal_form.html.haml#L6) ([translation](https://github.com/foodcoops/foodsoft/blob/034f6a8f5c079bc00e9f155ff1672fbf0b42a970/config/locales/de/de.invites.yml#L9)):
 
     %p
       Hier kannst du eine Person in die Gruppe
