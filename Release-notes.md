@@ -1,8 +1,6 @@
 ## Foodsoft 3.2.0
 (planned: December 2013)
 
-**TODO** - are there any backward-incompatible changes? multifoodcoop rake task? more?
-
 It's been a year since the previous release. Much has changed. Big changes have been:
 * Translations to English, Dutch and French.
 * Improved usability of delivery creation.
@@ -10,7 +8,10 @@ It's been a year since the previous release. Much has changed. Big changes have 
 * Article search in the ordering screen.
 * Foodcoops can choose to use full names and emails instead of nicknames.
 * Foodcoops that don't use prepaid can set their minimum ordergroup balance below zero.
+* Group and article PDFs now show articles ordered but not received in grey.
 * Upgrade to Rails 3.
+
+When you upgrade, be sure to review [`config/app_config.yml.SAMPLE`](https://github.com/foodcoops/foodsoft/blob/9b92d6ff10f9e1010120cfe09a967a5d71f1cda6/config/app_config.yml.SAMPLE). When you're using the multiple foodcoops option, check your rake invocations as the syntax is now <tt>rake multicoops:run **TASK=**db:migrate</tt>
 
 ## Foodsoft 3.1.1
 (20 July 2012)
