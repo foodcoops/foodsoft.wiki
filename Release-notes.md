@@ -1,5 +1,5 @@
 ## Foodsoft 3.2.0
-(planned: December 2013)
+(16 December 2013)
 
 It's been a year since the previous release. Much has changed. Big changes have been:
 * Translations to English, Dutch and French.
