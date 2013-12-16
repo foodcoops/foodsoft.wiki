@@ -11,7 +11,7 @@ It's been a year since the previous release. Much has changed. Big changes have 
 * Group and article PDFs now show articles ordered but not received in grey.
 * Upgrade to Rails 3.
 
-When you upgrade, be sure to review [`config/app_config.yml.SAMPLE`](https://github.com/foodcoops/foodsoft/blob/9b92d6ff10f9e1010120cfe09a967a5d71f1cda6/config/app_config.yml.SAMPLE). When you're using the multiple foodcoops option, check your rake invocations as the syntax is now <tt>rake multicoops:run **TASK=**db:migrate</tt>
+When you upgrade, be sure to review [`config/app_config.yml.SAMPLE`](https://github.com/foodcoops/foodsoft/blob/9b92d6ff10f9e1010120cfe09a967a5d71f1cda6/config/app_config.yml.SAMPLE). When you're running multiple foodcoops from a single installation, check your rake invocations as the syntax is now <tt>rake multicoops:run **TASK=**db:migrate</tt>
 
 ## Foodsoft 3.1.1
 (20 July 2012)
