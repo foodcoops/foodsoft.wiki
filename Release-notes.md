@@ -1,3 +1,9 @@
+## Foodsoft 3.3.0
+
+* New improvements the stock section
+* Redesigned article edit dialog
+* 
+
 ## Foodsoft 3.2.0
 (16 December 2013)
 
