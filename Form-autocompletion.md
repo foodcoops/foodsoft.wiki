@@ -6,6 +6,7 @@ Most, if not all, browsers offer to a) provide autocompletion for form fields ba
   - browser doesn't fill in username&password
   - browser doesn't autocomplete password when entering a recognised username
   - browser doesn't save username&password on edit form
+  - browser may autocomplete other fields like surname
 * Login
   - browser doesn't offer username&password from create user form
   - browser offers to remember password on login
