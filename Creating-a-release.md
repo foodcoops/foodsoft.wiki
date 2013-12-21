@@ -1,5 +1,4 @@
 
-
 ## Steps
 * Plan
   * Select bugs to target
@@ -22,4 +21,5 @@
   * on mailing-list foodsoft-discuss@
   * on [Twitter](https://twitter.com/foodsoftdev)
   * update [freecode](https://freecode.com/projects/foodsoft)
-  * on other places, if you like!
+  * on other places, if you like
+* Celebrete!
