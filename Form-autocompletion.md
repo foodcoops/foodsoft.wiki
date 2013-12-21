@@ -27,6 +27,7 @@ Currently (end 2013), both autocompletion and password remembering is controlled
   * For foodsoft's [`user_form_fields`](https://github.com/foodcoops/foodsoft/blob/master/app/views/shared/_user_form_fields.html.haml), this means  `email`, then `nick` (when `use_nick` is not false), then `password` and `password_confirmation`.
 * When not desiring autocomplete, better use `autocomplete=off` on both the form and the desired fields.
   * Some report that if you do want autocompletion on some fields anyway, you can add `autocomplete=on` to these.
+* Even with autocompletion set to off, the browser may still decide to store username and password, depending on fields names (see Mozilla docs for some info).
 
 ## Browsers to test
 * Firefox
