@@ -24,4 +24,4 @@
   * on other places, if you like
 * Celebrate!
 
-See [#196](https://github.com/foodcoops/foodsoft/issues/196), [-dev announcement](http://foodsoft.51229.x6.nabble.com/upcoming-foodsoft-3-2-0-release-td288.html), [release announcement](http://foodsoft.51229.x6.nabble.com/Foodsoft-3-2-0-released-td314.html) for an example.
+Example: [#196](https://github.com/foodcoops/foodsoft/issues/196), [milestone](https://github.com/foodcoops/foodsoft/issues?milestone=2&state=closed), [-dev announcement](http://foodsoft.51229.x6.nabble.com/upcoming-foodsoft-3-2-0-release-td288.html), [release announcement](http://foodsoft.51229.x6.nabble.com/Foodsoft-3-2-0-released-td314.html).
