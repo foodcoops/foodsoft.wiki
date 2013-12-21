@@ -8,6 +8,7 @@ For user documentation see [[Doku]] (at the moment only in german, sorry).
 * [[Plugins]] (which are in development)
 * [[Deployment notes]]
 * Who is actually using foodsoft - [[Users]] (includes info about forks)
+* Notes on: [[Form autocompletion]]
 * Perhaps there is more, please see [Pages](https://github.com/foodcoops/foodsoft/wiki/_pages).
 
 We are using mailing-lists to communicate:
