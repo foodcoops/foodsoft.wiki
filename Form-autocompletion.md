@@ -1,5 +1,7 @@
 Most, if not all, browsers offer to a) provide autocompletion for form fields based on previous inputs, and b) offer to remember username and password. This can be very convenient. This can be very annoying when it happens at the wrong places (like filling in your password in an edit form for another user).
 
+Currently (end 2013), both autocompletion and password remembering is controlled with the autocompletion option. Browser support has subtle differences. [See](http://stackoverflow.com/questions/2530/how-do-you-disable-browser-autocomplete-on-web-form-field-input-tag) [these](http://stackoverflow.com/questions/582244/is-there-a-w3c-valid-way-to-disable-autocomplete-in-a-html-form) [answers](http://stackoverflow.com/questions/17719174/autocomplete-off-is-not-working-when-the-input-type-is-password-and-make-the) and [hacks](http://verysimple.com/2007/03/07/forcing-firefox-to-obey-autocompleteoff-for-password-fields/), as well as [Mozilla](https://developer.mozilla.org/en-US/docs/Mozilla/How_to_Turn_Off_Form_Autocompletion) and [Microsoft](http://msdn.microsoft.com/en-us/library/ms533032%28VS.85%29.aspx) notes.
+
 ## Desired behaviour
 
 * Create user
