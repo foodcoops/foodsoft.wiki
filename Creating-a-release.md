@@ -1,9 +1,9 @@
-
 ## Steps
 * Plan
+  * Create milestone
   * Select bugs to target
   * Pick freeze date, after which no big changes occur until release
-  * Pick release date
+  * Pick release date (and update milestone)
 * Communicate to mailing-list foodsoft-dev@
   * Timeline
   * Invite translators
@@ -22,4 +22,6 @@
   * on [Twitter](https://twitter.com/foodsoftdev)
   * update [freecode](https://freecode.com/projects/foodsoft)
   * on other places, if you like
-* Celebrete!
+* Celebrate!
+
+See [#196](https://github.com/foodcoops/foodsoft/issues/196) for an example.
