@@ -5,7 +5,7 @@ For user documentation see [[Doku]] (at the moment only in german, sorry).
 * [[For foodcoops]] - start here if you're a foodcoop or want to start one
 * [[Developing Guidelines]]
 * [[Translation]] and how we manage that.
-* [[Plugins]] (which are in development)
+* [[Plugins]]
 * [[Deployment notes]]
 * Who is actually using foodsoft - [[Users]] (includes info about forks)
 * Notes on: [[form autocompletion]]
