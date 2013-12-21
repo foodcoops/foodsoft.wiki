@@ -1,3 +1,19 @@
 [Foodsoft](https://github.com/foodcoops/foodsoft) is not the only piece of software that supports running a foodcoop. Here's a list of other options, some with overlapping functionality, others completely different.
 
 Please add here (or [mail](http://foodsoft.51229.x6.nabble.com/template/NamlServlet.jtp?macro=post_by_email_page&node=5) us) when you find something not listed!
+
+## Ordering & more
+* List at [cultivate.coop](http://cultivate.coop/wiki/Software)
+* [foodsoft (Potsdam)](https://github.com/foodcoop/foodsoft) - same name but different
+
+## Other
+
+
+## Listings of "our" foodsoft
+[freecode](http://freecode.com/projects/foodsoft) |
+[ohloh](http://www.ohloh.net/p/foodsoft) |
+[ShareMe](http://shareme.com/details/foodsoft.html) |
+[software.informer](http://foodsoft.software.informer.com/) |
+[Sourceforge](http://sourceforge.net/projects/foodsoft/) |
+[AB-archive](http://dev-foodcoops-net.ab-archive.net/software/foodsoft.html) |
+[cultivate.coop](http://cultivate.coop/wiki/Software)
