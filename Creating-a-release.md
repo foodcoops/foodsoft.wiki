@@ -1,0 +1,25 @@
+
+
+## Steps
+* Plan
+  * Select bugs to target
+  * Pick freeze date, after which no big changes occur until release
+  * Pick release date
+* Communicate to mailing-list foodsoft-dev@
+  * Timeline
+  * Invite translators
+  * Invite testers
+  * Ask if there are important things to include in the release notes
+* Merge, test, check, double check
+  * Start writing [[release notes]]
+* At release date
+  * Merge in last localeapp changes (review them)
+  * Make sure tests are ok (Travis CI)
+  * Finalise release notes and update[`CHANGELOG.md`](https://github.com/foodcoops/foodsoft/blob/master/CHANGELOG.md)
+  * Bump [`VERSION`](https://github.com/foodcoops/foodsoft/blob/master/VERSION)
+  * Tag
+* Announce
+  * on mailing-list foodsoft-discuss@
+  * on [Twitter](https://twitter.com/foodsoftdev)
+  * update [freecode](https://freecode.com/projects/foodsoft)
+  * on other places, if you like!
