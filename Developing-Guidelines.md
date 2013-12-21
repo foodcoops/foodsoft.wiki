@@ -9,7 +9,7 @@ There are some guidelines for contributions:
   * You're free to work on non-internationalised texts in your branches, but they need to be when you're doing the pull request.
 * Please merge last changes on foodsoft master to your feature branch just before submitting a pull request.
 
-Foodsoft maintainers, please look at [[merging pull requests]].
+Foodsoft maintainers, please look at [[merging pull requests]] and [[creating a release]].
 
 ## Issue labels
 * **documentation**: issues regarding documentation of the development workflow or the actual product.
