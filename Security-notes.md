@@ -3,6 +3,7 @@ Web programming can be tricky - there are many ways in which attackers can find 
 Some notes and links.
 
 ## Lists
+* [Rails security guide](http://guides.rubyonrails.org/security.html) (Rails guide)
 * [Rails cheat sheet](https://www.owasp.org/index.php/Ruby_on_Rails_Cheatsheet) at OWASP
 * [Rails insecure defaults](http://blog.codeclimate.com/blog/2013/03/27/rails-insecure-defaults/) (2013)
 
