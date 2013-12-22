@@ -25,7 +25,7 @@ Currently (end 2013), both autocompletion and password remembering is controlled
 
 * Make sure to put the username field just before the password field.
   * For foodsoft's [`user_form_fields`](https://github.com/foodcoops/foodsoft/blob/master/app/views/shared/_user_form_fields.html.haml), this means  `email`, then `nick` (when `use_nick` is not false), then `password` and `password_confirmation`.
-* When not desiring autocomplete, set `autocomplete=off` the desired fields.
+* When not desiring autocomplete, set `autocomplete=off` the desired fields or forms.
 
 ## Browsers to test
 * Firefox
