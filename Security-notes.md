@@ -8,6 +8,7 @@ Some notes and links.
 
 ## Specific issues
 * [Don't pass](http://brakemanscanner.org/docs/warning_types/redirect/index.html) arbitrary URLs to `redirect_to`
+* Don't put config in code - [not the `secret_token`](http://daniel.fone.net.nz/blog/2013/05/20/a-better-way-to-manage-the-rails-secret-token/) (we do now)
 
 ## Check!
 * [Brakeman](http://brakemanscanner.org/) security scanner for Rails source code
