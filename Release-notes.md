@@ -2,6 +2,7 @@
 
 * New improvements the stock section
 * Redesigned article edit dialog
+* Work nicely with browsers remembering passwords
 * 
 
 ## Foodsoft 3.2.1
