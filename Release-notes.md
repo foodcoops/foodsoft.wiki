@@ -4,6 +4,11 @@
 * Redesigned article edit dialog
 * 
 
+## Foodsoft 3.2.1
+(30 December 2013)
+
+* Security hotfix. Existing users could leverage admin privileges.
+
 ## Foodsoft 3.2.0
 (16 December 2013)
 
