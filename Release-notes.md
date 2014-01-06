@@ -3,6 +3,10 @@
 * New improvements the stock section
 * Redesigned article edit dialog
 * Work nicely with browsers remembering passwords
+* Add RSS feed for wiki updates (navigate to Wiki -> All pages)
+* Clearer error message when a wiki page contains a syntax error
+* More graceful response on access denied errors
+* Added some missing translations
 * 
 
 ## Foodsoft 3.2.1
