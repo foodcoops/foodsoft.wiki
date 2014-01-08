@@ -2,6 +2,7 @@
 
 * New improvements the stock section
 * Redesigned article edit dialog
+* Do not offer to add deleted articles in the balancing screen
 * Work nicely with browsers remembering passwords
 * Add RSS feed for wiki updates (navigate to Wiki -> All pages)
 * Clearer error message when a wiki page contains a syntax error
