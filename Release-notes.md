@@ -1,20 +1,24 @@
 ## Foodsoft 3.3.0
 
-* New improvements the stock section
-* Redesigned article edit dialog
-* Do not offer to add deleted articles in the balancing screen
-* Fix broken password update form
-* Work nicely with browsers remembering passwords
-* Add RSS feed for wiki updates (navigate to Wiki -> All pages)
-* Clearer error message when a wiki page contains a syntax error
-* More graceful response on access denied errors
-* Added some missing translations
+* New improvements the stock section.
+* Redesigned article edit dialog.
+* Do not offer to add deleted articles in the balancing screen.
+* Work nicely with browsers remembering passwords.
+* Add RSS feed for wiki updates (navigate to Wiki -> All pages).
+* Clearer error message when a wiki page contains a syntax error.
+* More graceful response on access denied errors.
+* Added some missing translations.
 * 
+
+## Foodsoft 3.2.2
+(10 Jan 2014)
+
+* Bugfix: fix broken password reset form.
 
 ## Foodsoft 3.2.1
 (30 December 2013)
 
-* Security hotfix. Existing users could leverage admin privileges.
+* Security hotfix: existing users could leverage admin privileges.
 
 ## Foodsoft 3.2.0
 (16 December 2013)
