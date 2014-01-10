@@ -9,7 +9,7 @@ Some features are only interesting for a number of foodcoops (like online paymen
 * [mollie](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_mollie) - online payment for Dutch banks using iDEAL
 * [adyen](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_adyen) - self-service PIN payment using Adyen app and shuttle
 * [signup](https://github.com/foodcoop-adam/foodsoft/tree/plugin-signup/lib/foodsoft_signup) - allow prospective members to signup for an account, which needs to be approved to become a full member
-* vokomokum - integration with [Vokomokum](http://www.vokomokum.nl/)'s existing system 
+* [vokomokum](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_vokomokum) - integration with [Vokomokum](http://www.vokomokum.nl/)'s existing system 
 
 ## Plugins in development
 
