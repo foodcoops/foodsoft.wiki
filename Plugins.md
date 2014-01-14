@@ -12,6 +12,7 @@ Some features are only interesting for a number of foodcoops (like online paymen
 
 ## Plugins in development
 
+* [messages](https://github.com/foodcoops/foodsoft/pull/249) - foodsoft's messaging system (will be enabled by default)
 * [vokomokum](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_vokomokum) - integration with [Vokomokum](http://www.vokomokum.nl/) accounts and finances
 
 ## Installing a plugin
