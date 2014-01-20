@@ -1,6 +1,7 @@
 ## Foodsoft 3.3.0
 
 * New improvements the stock section.
+* New receive screen for redistributing articles when the order is closed.
 * Redesigned article edit dialog.
 * Do not offer to add deleted articles in the balancing screen.
 * Work nicely with browsers remembering passwords.
@@ -8,6 +9,7 @@
 * Clearer error message when a wiki page contains a syntax error.
 * More graceful response on access denied errors.
 * Added some missing translations.
+* Other small fixes.
 * 
 
 ## Foodsoft 3.2.2
