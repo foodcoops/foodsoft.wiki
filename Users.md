@@ -4,31 +4,41 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
   <tr>
     <th>Name</th>
     <th>City</th>
+    <th>Hosted by</th>
     <th>Fork (if any)</th>
     <th></th>
   </tr>
   <tr>
     <td><a href="http://coops.bombina.net/wiki/Bei%C3%9Fwat!">Beißwat!</a></td>
     <td>Rostock, DE</td>
+    <td>self</td>
     <td><a href="https://github.com/foodcoop-rostock/foodsoft">foodcoop-rostock</a></td>
     <td></td>
   </tr>
   <tr>
     <td><a href="http://www.foodcoopamsterdam.nl/">FoodCoop Amsterdam</a></td>
     <td>Amsterdam, NL</td>
+    <td>self</td>
     <td><a href="https://github.com/foodcoop-adam/foodsoft">foodcoop-adam</a></td>
     <td><a href="https://github.com/foodcoop-adam/foodsoft/wiki">wiki</a></td>
   </tr>
   <tr>
     <td><a href="http://d4net.nl/voedlink">Voedlink</a></td>
     <td>Amsterdam, NL</td>
+    <td>foodcoop.nl</td>
     <td><a href="https://github.com/foodcoop-adam/foodsoft">foodcoop-adam</a></td>
     <td></td>
   </tr>
   <tr>
     <td><a href="http://www.klappertopf.at/">Klappertopf</a></td>
     <td>Vienna, AT</td>
+    <td>self</td>
     <td></td>
+  </tr>
+  <tr>
+    <td><a href="http://www.dspeis.org/">d'speis</a></td>
+    <td>Vienna, AT</td>
+    <td>foodcoops.net</td>
     <td></td>
   </tr>
 </table>
