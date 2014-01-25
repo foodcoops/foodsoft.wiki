@@ -34,11 +34,13 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
     <td>Vienna, AT</td>
     <td>self</td>
     <td></td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="http://www.dspeis.org/">d'speis</a></td>
     <td>Vienna, AT</td>
     <td>foodcoops.net</td>
+    <td></td>
     <td></td>
   </tr>
 </table>
