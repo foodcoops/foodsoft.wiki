@@ -25,4 +25,10 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
     <td><a href="https://github.com/foodcoop-adam/foodsoft">foodcoop-adam</a></td>
     <td></td>
   </tr>
+  <tr>
+    <td><a href="http://www.klappertopf.at/">Klappertopf</a></td>
+    <td>Vienna, AT</td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>
