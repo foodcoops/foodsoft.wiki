@@ -9,13 +9,13 @@ Some features are only interesting for a number of foodcoops (like online paymen
 * [mollie](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_mollie) - online payment for Dutch banks using iDEAL
 * [adyen](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_adyen) - self-service online payment, as well as  PIN payment using Adyen app and shuttle
 * [signup](https://github.com/foodcoop-adam/foodsoft/tree/plugin-signup/lib/foodsoft_signup) - allow prospective members to signup for an account, which needs to be approved to become a full member
+* [userinfo](https://github.com/foodcoop-adam/foodsoft/tree/beta/lib/foodsoft_userinfo) - Simple component to use foodsoft authentication in other systems (phpBB provided).
 
 ## Plugins in development
 
 * [messages](https://github.com/foodcoops/foodsoft/pull/249) - foodsoft's messaging system (will be enabled by default)
 * [vokomokum](https://github.com/foodcoop-adam/foodsoft/tree/beta/lib/foodsoft_vokomokum) - integration with [Vokomokum](http://www.vokomokum.nl/) accounts and finances
 * [current_orders](https://github.com/foodcoop-adam/foodsoft/tree/beta/lib/foodsoft_current_orders) - New screens working on all orders that are closed but not settled.
-* [userinfo](https://github.com/foodcoop-adam/foodsoft/tree/beta/lib/foodsoft_userinfo) - Simple component to use foodsoft authentication in other systems.
 
 ## Installing a plugin
 
