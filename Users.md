@@ -30,6 +30,20 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
     <td></td>
   </tr>
   <tr>
+    <td><a href="http://www.fcschinke09.de">FC Schinke09</a></td>
+    <td>Kreuzberg, DE</td>
+    <td>foodcoops.net</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://4haeuserprojekt.wordpress.com/">4-Häuser-Projekt</a></td>
+    <td>Tübingen, DE</td>
+    <td>foodcoops.net</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="http://www.foodcoopamsterdam.nl/">FoodCoop Amsterdam</a></td>
     <td>Amsterdam, NL</td>
     <td>self</td>
