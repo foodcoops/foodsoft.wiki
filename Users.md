@@ -44,6 +44,13 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
     <td>only for veggies</td>
   </tr>
   <tr>
+    <td><a href="https://www.facebook.com/pages/Voko-Maastricht/183065355063798">Voko Maastricht</a></td>
+    <td>Maastricht, NL</td>
+    <td>foodcoops.net</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="http://www.klappertopf.at/">Klappertopf</a></td>
     <td>Vienna, AT</td>
     <td>self</td>
