@@ -50,4 +50,11 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
     <td></td>
     <td></td>
   </tr>
+  <tr>
+    <td><a href="http://foodkoop.spektral.at/">Krautkoopf</a></td>
+    <td>Graz, AT</td>
+    <td>foodcoops.net</td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>
