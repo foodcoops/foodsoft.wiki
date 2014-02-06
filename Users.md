@@ -16,6 +16,13 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
     <td></td>
   </tr>
   <tr>
+    <td><a href="http://www.dickesbee.org/">Dickes Bee</a></td>
+    <td>Berlin, DE</td>
+    <td>self</td>
+    <td>pretty old version</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="http://www.foodcoopamsterdam.nl/">FoodCoop Amsterdam</a></td>
     <td>Amsterdam, NL</td>
     <td>self</td>
