@@ -1,7 +1,7 @@
 ## Foodsoft 3.3.0
 
 * New improvements the stock section.
-* New receive screen for redistributing articles when the order is closed.
+* New receive screen for redistributing articles when the order is closed. Members with orders and finance permission are now able to change the amount received, and redistribute that over the members.
 * Redesigned article edit dialog.
 * Do not offer to add deleted articles in the balancing screen.
 * Work nicely with browsers remembering passwords.
