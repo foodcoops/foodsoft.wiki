@@ -10,6 +10,7 @@ Some features are only interesting for a number of foodcoops (like online paymen
 * [adyen](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_adyen) - self-service online payment, as well as  PIN payment using Adyen app and shuttle
 * [signup](https://github.com/foodcoop-adam/foodsoft/tree/plugin-signup/lib/foodsoft_signup) - allow prospective members to signup for an account, which needs to be approved to become a full member
 * [userinfo](https://github.com/foodcoop-adam/foodsoft/tree/beta/lib/foodsoft_userinfo) - Simple component to use foodsoft authentication in other systems (phpBB provided).
+* [mailall](https://github.com/foodcoop-adam/foodsoft/tree/beta/lib/foodsoft_mailall) - Adds a button on the user admin page to mail all users or a selection, and download a CSV.
 
 ## Plugins in development
 
