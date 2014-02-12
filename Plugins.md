@@ -16,7 +16,8 @@ Some features are only interesting for a number of foodcoops (like online paymen
 
 * [messages](https://github.com/foodcoops/foodsoft/pull/249) - foodsoft's messaging system (will be enabled by default)
 * [vokomokum](https://github.com/foodcoop-adam/foodsoft/tree/beta/lib/foodsoft_vokomokum) - integration with [Vokomokum](http://www.vokomokum.nl/) accounts and finances
-* [current_orders](https://github.com/foodcoop-adam/foodsoft/tree/beta/lib/foodsoft_current_orders) - New screens working on all orders that are closed but not settled.
+* [current_orders](https://github.com/foodcoop-adam/foodsoft/tree/beta/lib/foodsoft_current_orders) - new screens working on all "current" orders as if they were one.
+* [payorder](https://github.com/foodcoop-adam/foodsoft/tree/beta/lib/foodsoft_payorder) - allow members to pay directly after they've placed their order
 
 ## Installing a plugin
 
