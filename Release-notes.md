@@ -1,3 +1,11 @@
+## Foodsoft 4.0.0
+
+*Note:* when you value stability, please wait for foodsoft 4.1.0.
+
+This release has exactly the same functionality as foodsoft 3.3.0, but it uses a different version of the underlying framework, Ruby on Rails. It might have small issues here and there, please report it when you come across anything unusual.
+
+* Upgrade to Rails 4
+
 ## Foodsoft 3.3.0
 
 * New improvements the stock section.
@@ -8,9 +16,9 @@
 * Add RSS feed for wiki updates (navigate to Wiki -> All pages).
 * Clearer error message when a wiki page contains a syntax error.
 * More graceful response on access denied errors.
+* Touch devices are now better supported.
 * Added some missing translations.
 * Other small fixes.
-* 
 
 ## Foodsoft 3.2.2
 (10 Jan 2014)
