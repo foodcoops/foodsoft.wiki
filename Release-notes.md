@@ -11,7 +11,7 @@ This release has exactly the same functionality as foodsoft 3.3.0, but it uses a
 * New improvements the stock section.
 * New receive screen for redistributing articles when the order is closed. Members with orders and finance permission are now able to change the amount received, and redistribute that over the members. ([#222](https://github.com/foodcoops/foodsoft/pull/222))
 * Amounts received by ordergroups can now be edited directly in the ordergroup and article list. ([#255](https://github.com/foodcoops/foodsoft/pull/255))
-* Redesigned article edit dialog.
+* Redesigned article edit dialog. ([#218](https://github.com/foodcoops/foodsoft/pull/218))
 * Do not offer to add deleted articles in the balancing screen. ([#240](https://github.com/foodcoops/foodsoft/pull/240))
 * Work nicely with browsers remembering passwords. ([#231](https://github.com/foodcoops/foodsoft/pull/231))
 * Add RSS feed for wiki updates (navigate to Wiki -> All pages). ([#225](https://github.com/foodcoops/foodsoft/pull/225))
