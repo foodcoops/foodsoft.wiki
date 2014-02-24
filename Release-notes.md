@@ -4,7 +4,7 @@
 
 This release has exactly the same functionality as foodsoft 3.3.0, but it uses a different version of the underlying framework, Ruby on Rails. It might have small issues here and there, please report it when you come across anything unusual.
 
-* Upgrade to Rails 4
+* Upgrade to Rails 4 ([#214](https://github.com/foodcoops/foodsoft/issues/214))
 
 ## Foodsoft 3.3.0
 
