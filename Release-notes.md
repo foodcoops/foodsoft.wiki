@@ -13,7 +13,7 @@ This release has exactly the same functionality as foodsoft 3.3.0, but it uses a
 * Amounts received by ordergroups can now be edited directly in the ordergroup and article list. ([#255](https://github.com/foodcoops/foodsoft/pull/255))
 * Redesigned article edit dialog.
 * Do not offer to add deleted articles in the balancing screen. ([#240](https://github.com/foodcoops/foodsoft/pull/240))
-* Work nicely with browsers remembering passwords. ([#215](https://github.com/foodcoops/foodsoft/pull/215) [#224](https://github.com/foodcoops/foodsoft/pull/224) [#231](https://github.com/foodcoops/foodsoft/pull/231))
+* Work nicely with browsers remembering passwords. ([#231](https://github.com/foodcoops/foodsoft/pull/231))
 * Add RSS feed for wiki updates (navigate to Wiki -> All pages). ([#225](https://github.com/foodcoops/foodsoft/pull/225))
 * Clearer error message when a wiki page contains a syntax error. ([#229](https://github.com/foodcoops/foodsoft/pull/229) [#230](https://github.com/foodcoops/foodsoft/pull/230))
 * More graceful response on access denied errors. ([#237](https://github.com/foodcoops/foodsoft/pull/237) [#244](https://github.com/foodcoops/foodsoft/pull/244))
