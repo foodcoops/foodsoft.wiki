@@ -1,4 +1,5 @@
 ## Foodsoft 4.0.0
+(24 Feb 2014)
 
 *Note:* when you value stability, please wait for foodsoft 4.1.0.
 
@@ -7,6 +8,7 @@ This release has exactly the same functionality as foodsoft 3.3.0, but it uses a
 * Upgrade to Rails 4 ([#214](https://github.com/foodcoops/foodsoft/issues/214))
 
 ## Foodsoft 3.3.0
+(24 Feb 2014)
 
 * New improvements the stock section.
 * New receive screen for redistributing articles when the order is closed. Members with orders and finance permission are now able to change the amount received, and redistribute that over the members. ([#222](https://github.com/foodcoops/foodsoft/pull/222))
