@@ -92,8 +92,13 @@ end
 
 ## Modifying an existing foodsoft view
 
-Adding a new controller and view is easy - just create it in the plugin as you would do in a rails application. But adding an element to an existing page is different. This can be done using [deface](http://rubygems.org/gems/deface).
+Adding a new controller and view is easy - just create it in the plugin as you would do in a rails application. But adding an element to an existing page is different. This can be done in different ways.
 
+* [Deface](http://rubygems.org/gems/deface) - the most general way, you can modify any existing view. But since it hooks deep into the templating system, it may have an unintended issue here and there.
+* Add something to the flash in a controller hook
+* Add something using `content_for` in a controller hook
+
+### Deface
 First add the dependency to your `foodsoft_sayhi.gemspec` file:
 ```ruby
 s.add_dependency "deface", "~> 1.0.0"
@@ -103,6 +108,19 @@ and `require "deface"` it in your plugin's "lib/foodsoft_sayhi.rb". Now you can 
 The signup plugin is a good example using deface.
 
 TODO expand this, incl. `erb[loud]`
+
+
+## Controller hook: add to the flash
+
+TODO
+
+The signup plugin has an example.
+
+## Controller hook: `content_for_in_controllers`
+
+TODO
+
+The uservoice plugin is a good example.
 
 ## I18n and translations
 The plugin has its own locale file in `lib/foodsoft_sayhi/config/locales/en.yml`.
