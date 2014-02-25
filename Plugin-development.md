@@ -110,13 +110,13 @@ The signup plugin is a good example using deface.
 TODO expand this, incl. `erb[loud]`
 
 
-## Controller hook: add to the flash
+### Controller hook: add to the flash
 
 TODO
 
 The signup plugin has an example.
 
-## Controller hook: `content_for_in_controllers`
+### Controller hook: `content_for_in_controllers`
 
 TODO
 
