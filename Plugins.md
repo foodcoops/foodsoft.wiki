@@ -8,17 +8,17 @@ Some features are only interesting for a number of foodcoops (like online paymen
 
 * [mollie](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_mollie) - online payment for Dutch banks using iDEAL
 * [adyen](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_adyen) - self-service online payment, as well as  PIN payment using Adyen app and shuttle
-* [signup](https://github.com/foodcoop-adam/foodsoft/tree/plugin-signup/lib/foodsoft_signup) - allow prospective members to signup for an account, which needs to be approved to become a full member
-* [userinfo](https://github.com/foodcoop-adam/foodsoft/tree/beta/lib/foodsoft_userinfo) - Simple component to use foodsoft authentication in other systems (phpBB provided).
-* [mailall](https://github.com/foodcoop-adam/foodsoft/tree/beta/lib/foodsoft_mailall) - Adds a button on the user admin page to mail all users or a selection, and download a CSV.
-* [uservoice](https://github.com/foodcoop-adam/foodsoft/tree/beta/lib/foodsoft_uservoice) - [Uservoice](https://uservoice.com) integration
+* [signup](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_signup) - allow prospective members to signup for an account, which needs to be approved to become a full member
+* [userinfo](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_userinfo) - Simple component to use foodsoft authentication in other systems (phpBB provided).
+* [mailall](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_mailall) - Adds a button on the user admin page to mail all users or a selection, and download a CSV.
+* [uservoice](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_uservoice) - [Uservoice](https://uservoice.com) integration
 
 ## Plugins in development
 
 * [messages](https://github.com/foodcoops/foodsoft/pull/249) - foodsoft's messaging system (will be enabled by default)
-* [vokomokum](https://github.com/foodcoop-adam/foodsoft/tree/beta/lib/foodsoft_vokomokum) - integration with [Vokomokum](http://www.vokomokum.nl/) accounts and finances
-* [current_orders](https://github.com/foodcoop-adam/foodsoft/tree/beta/lib/foodsoft_current_orders) - new screens working on all "current" orders as if they were one.
-* [payorder](https://github.com/foodcoop-adam/foodsoft/tree/beta/lib/foodsoft_payorder) - allow members to pay directly after they've placed their order
+* [vokomokum](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_vokomokum) - integration with [Vokomokum](http://www.vokomokum.nl/) accounts and finances
+* [current_orders](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_current_orders) - new screens working on all "current" orders as if they were one.
+* [payorder](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_payorder) - allow members to pay directly after they've placed their order
 
 ## Installing a plugin
 
