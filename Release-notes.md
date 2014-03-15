@@ -1,5 +1,9 @@
 ## Foodsoft 4.1.0
+(pending)
 
+* ...
+* Cleanup email footer ([#269](https://github.com/foodcoops/foodsoft/pull/269))
+* Be more intelligent when parsing units (using [ruby-units](https://github.com/olbrich/ruby-units)) ([#272](https://github.com/foodcoops/foodsoft/pull/272))
 * Add order fax CSV in addition to PDF ([#270](https://github.com/foodcoops/foodsoft/pull/270))
 * Add configuration for default language ([#264](https://github.com/foodcoops/foodsoft/pull/264))
 * Make apple points optional ([#266](https://github.com/foodcoops/foodsoft/pull/266))
