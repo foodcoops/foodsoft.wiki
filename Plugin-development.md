@@ -79,11 +79,13 @@ class Engine << ::Rails::Engine
   end
 end
 ```
+When you want to add it at a specific position, see, for example, how the wiki plugin [does it](https://github.com/foodcoops/foodsoft/blob/master/lib/foodsoft_wiki/lib/foodsoft_wiki/engine.rb).
 
 Example of adding a second-level item (in the existing foodcoop submenu):
 ```ruby
 class Engine << ::Rails::Engine
   def navigation(primary, context)
+    return if primary[:foodcoop].nil?
     primary[:foodcoop].sub_navigation.items <<
       SimpleNavigation::Item.new(primary, :sayhi, I18n.t('sayhi.navigation.sayhi'), context.sayhi_path)
   end
