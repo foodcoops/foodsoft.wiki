@@ -92,6 +92,10 @@ class Engine << ::Rails::Engine
 end
 ```
 
+To place the item right after some other, you can look at the [messages plugin](https://github.com/foodcoops/foodsoft/blob/master/lib/foodsoft_messages/lib/foodsoft_messages/engine.rb).
+
+Please make sure the code still runs when a menu item doesn't exist - some foodcoops may choose to restructure their menu, or hide certain items alltogether.
+
 ## Modifying an existing foodsoft view
 
 Adding a new controller and view is easy - just create it in the plugin as you would do in a rails application. But adding an element to an existing page is different. This can be done in different ways.
