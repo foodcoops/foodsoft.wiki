@@ -20,50 +20,29 @@ When you run the rails server, you should see an unmodified foodsoft, but with t
 
 ## Adding a configuration option
 
-There are two kinds of configuration options: foodcoop-specific ones (as defined in "config/app_config.yml"), and Rails application configuration (which is defined in "config/application.rb", as well as in the environments). The latter can be specific to the (development/production/test) environment.
+There are two kinds of configuration options: foodcoop-specific ones (as defined in "config/app_config.yml"), and Rails application configuration (which is defined in "config/application.rb", as well as in the environments). In all but a few cases, you'd probably want to use foodcoop-specific ones. For Rails configuration options, read on at the bottom.
 
 To add a foodcoop-specific option, you don't need to do anything special - you can look at `FoodsoftConfig[:my_option]` to access it. Do handle the case when the option isn't present. And please document it in your plugin's "README.md".
 
-To add a Rails configuration option, however, you need to define it first. (See also [here](http://api.rubyonrails.org/classes/Rails/Engine.html)).
+When adding a configuration option, please document it in the plugin's README.
 
-Create a file "lib/foodsoft_myplugin/lib/foodsoft_myplugin/configuration.rb" defining the plugin's configuration options:
+### `enabled?`
 
-```ruby
-module FoodsoftMyplugin
-  class Configuration
-    def initialize
-      @my_option = 'The Default'
-    end
-    attr_accessor :my_option
-  end
-end
-```
+Since different foodcoops may want to use different plugins, it would be nice if plugins can be loaded without doing anything. Then when a configuration option is set, the plugin could start to do its work.
 
-Then, in "lib/foodsoft_myplugin/lib/foodsoft_myplugin.rb", include it in the engine:
+For that, we defined the `enabled?` method in `lib/foodsoft_myplugin/lib/foodsoft_myplugin.rb`. A basic example would be:
 
 ```ruby
-require 'foodsoft_myplugin/engine'
-require 'foodsoft_myplugin/configuration'
+require '...'
 
 module FoodsoftMyplugin
-  def self.configuration
-    @configuration ||= FoodsoftMyplugin::Configuration.new
+  def self.enabled?
+    FoodsoftConfig[:use_myplugin]
   end
 end
 ```
 
-Now you can set the option in foodsoft's "config/application.rb", or, for example, in "config/environments/production.rb". Please surround this with a test to see if the plugin is defined - so that the same configuration can be used when the plugin is disabled too:
-
-```ruby
-Foodsoft::Application.configure do
-  # Myplugin configuration
-  if defined? FoodsoftMyplugin
-    config.my_option = 'Something Else'
-  end
-end
-```
-
-When you're writing a plugin that is to be included in foodsoft, please add such a section to the bottom of both the development sample and production environment configuration. And in case of a foodcoop-specific option, please add a comment to "config/app_config.yml.SAMPLE" explaining the option and a note that this plugin needs to be enabled to use it.
+Then in your hooks and deface overrides, you can add a check on `FoodsoftMyplugin.enabled?` to do its thing or not.
 
 ## Adding to the navigation bar
 
@@ -131,3 +110,47 @@ The uservoice plugin is a good example.
 ## I18n and translations
 The plugin has its own locale file in `lib/foodsoft_sayhi/config/locales/en.yml`.
 To integrate with localeapp, and to aid our translators, we put these strings into foodsoft's main texts in `config/locales`, and manage translations there. It is still important to keep the plugin's translations into its own file so that we can know which texts belong to plugins.
+
+
+## Adding a Rails configuration option
+
+To add a Rails configuration option, however, you need to define it first. (See also [here](http://api.rubyonrails.org/classes/Rails/Engine.html)).
+
+Create a file "lib/foodsoft_myplugin/lib/foodsoft_myplugin/configuration.rb" defining the plugin's configuration options:
+
+```ruby
+module FoodsoftMyplugin
+  class Configuration
+    def initialize
+      @my_option = 'The Default'
+    end
+    attr_accessor :my_option
+  end
+end
+```
+
+Then, in "lib/foodsoft_myplugin/lib/foodsoft_myplugin.rb", include it in the engine:
+
+```ruby
+require 'foodsoft_myplugin/engine'
+require 'foodsoft_myplugin/configuration'
+
+module FoodsoftMyplugin
+  def self.configuration
+    @configuration ||= FoodsoftMyplugin::Configuration.new
+  end
+end
+```
+
+Now you can set the option in foodsoft's "config/application.rb", or, for example, in "config/environments/production.rb". Please surround this with a test to see if the plugin is defined - so that the same configuration can be used when the plugin is disabled too:
+
+```ruby
+Foodsoft::Application.configure do
+  # Myplugin configuration
+  if defined? FoodsoftMyplugin
+    config.my_option = 'Something Else'
+  end
+end
+```
+
+When you're writing a plugin that is to be included in foodsoft, please add such a section to the bottom of both the development sample and production environment configuration. 
