@@ -2,6 +2,9 @@
 (pending)
 
 * ...
+* Add pdf configuration options for fontsize, pagesize and -breaks ([#274](https://github.com/foodcoops/foodsoft/pull/274))
+* Performance improvement: zero quantities are not stored anymore, which is especially noticable in large order lists. ([#273](https://github.com/foodcoops/foodsoft/pull/273))
+* The potentially dangerous 'settle directly' button was moved to the order's balancing screen. ([#276](https://github.com/foodcoops/foodsoft/pull/276))
 * Extract message system to plugin ([#271](https://github.com/foodcoops/foodsoft/pull/271))
 * Cleanup email footer ([#269](https://github.com/foodcoops/foodsoft/pull/269))
 * Be more intelligent when parsing units during shared database sync (using [ruby-units](https://github.com/olbrich/ruby-units)) ([#272](https://github.com/foodcoops/foodsoft/pull/272))
