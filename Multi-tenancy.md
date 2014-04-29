@@ -10,6 +10,6 @@ Role-based multi-tenancy prepares the way to
 * extract statistics over multiple foodcoops (e.g. popular articles, turnover).
 
 ## Links
-* [milia](https://github.com/dsaronin/milia) - gem providing multi-tenancy for Rails4+devise
+* there are [multiple gems](https://www.ruby-toolbox.com/categories/Multitenancy) providing multitenancy, e.g. [milia](https://github.com/dsaronin/milia), [acts_as_tentant](https://github.com/ErwinM/acts_as_tenant)
 * [Multi-tenanting Ruby on Rails Applications on Heroku](http://railscraft.tumblr.com/post/21403448184/multi-tenanting-ruby-on-rails-applications-on-heroku)
 * [Railscast on multi-tenancy with scopes](http://railscasts.com/episodes/388-multitenancy-with-scopes) (paid)
