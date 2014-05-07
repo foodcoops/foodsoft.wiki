@@ -21,3 +21,7 @@ Foodsoft maintainers, please look at [[merging pull requests]] and [[creating a 
 * **bug**: broken functionality. Clear description of: attempted action, expected result and actual result.
 * **wiki**: feature is related to github or foodsoft wiki. _(TODO wouldn't this be a subset of documentation?)_
 * **plugin**: feature may be realized as a [[plugin|Plugins]].
+
+## Hints & links
+* Use existing [gems](http://rubygems.org/), find them at [toolbox](https://www.ruby-toolbox.com/).
+* Follow the [Rails style guide](https://github.com/bbatsov/rails-style-guide) (yes, we can improve here!).
