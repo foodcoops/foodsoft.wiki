@@ -5,8 +5,10 @@
 * Add pdf configuration options for fontsize, pagesize and -breaks ([#274](https://github.com/foodcoops/foodsoft/pull/274))
 * Performance improvement: zero quantities are not stored anymore, which is especially noticable in large order lists. ([#273](https://github.com/foodcoops/foodsoft/pull/273))
 * The potentially dangerous 'settle directly' button was moved to the order's balancing screen. ([#276](https://github.com/foodcoops/foodsoft/pull/276))
+* New screen to view all transactions ([#285](https://github.com/foodcoops/foodsoft/pull/285))
 * Extract message system to plugin ([#271](https://github.com/foodcoops/foodsoft/pull/271))
 * Cleanup email footer ([#269](https://github.com/foodcoops/foodsoft/pull/269))
+* Use member language when sending mails ([71a922a](https://github.com/foodcoops/foodsoft/commit/71a922a034f8d8b5f7d4025b0c710c10f214b6d8))
 * Be more intelligent when parsing units during shared database sync (using [ruby-units](https://github.com/olbrich/ruby-units)) ([#272](https://github.com/foodcoops/foodsoft/pull/272))
 * Add order fax CSV in addition to PDF ([#270](https://github.com/foodcoops/foodsoft/pull/270))
 * Add configuration for default language ([#264](https://github.com/foodcoops/foodsoft/pull/264))
@@ -14,6 +16,7 @@
 * Allow 500 items per page ([#265](https://github.com/foodcoops/foodsoft/pull/265))
 * Cleaner and expanded show supplier view ([#262](https://github.com/foodcoops/foodsoft/pull/262))
 * External database user-interface tweaks ([#261](https://github.com/foodcoops/foodsoft/pull/261))
+* Cleanup form for creating a new order ([#263](https://github.com/foodcoops/foodsoft/pull/263)
 * Don't wrap around number when displaying currency ([bb9269](https://github.com/foodcoops/foodsoft/commit/bb9269f755e2ba340e548a59ba8d011a1ab79278))
 * Fix sort order in orders overview ([8853b3](https://github.com/foodcoops/foodsoft/commit/8853b3efdb75d97692a104f90ff6f831d424db5a))
 
