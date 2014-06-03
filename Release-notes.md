@@ -1,5 +1,5 @@
 ## Foodsoft 4.1.0
-(pending)
+(24 June 2014)
 
 * ...
 * Add pdf configuration options for fontsize, pagesize and -breaks ([#274](https://github.com/foodcoops/foodsoft/pull/274))
