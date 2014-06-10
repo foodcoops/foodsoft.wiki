@@ -7,7 +7,6 @@ For user documentation see [[Doku]] (at the moment only in german, sorry).
 * [[Translation]] and how we manage that.
 * [[Plugins]]
 * [[Deployment notes]]
-* What needs [[Testing]]
 * Who is actually using foodsoft - [[Users]] (includes info about forks)
 * Notes on: [[security notes]], [[form autocompletion]], [[multi-tenancy]], [[other foodcoop software]]
 * Perhaps there is more, please see [Pages](https://github.com/foodcoops/foodsoft/wiki/_pages).
