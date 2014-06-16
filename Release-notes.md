@@ -8,6 +8,7 @@
 * New screen to view all transactions ([#285](https://github.com/foodcoops/foodsoft/pull/285))
 * Extract message system to plugin ([#271](https://github.com/foodcoops/foodsoft/pull/271))
 * Cleanup email footer ([#269](https://github.com/foodcoops/foodsoft/pull/269))
+* Cleanup website footer ([#295](https://github.com/foodcoops/foodsoft/pull/295))
 * Use member language when sending mails ([71a922a](https://github.com/foodcoops/foodsoft/commit/71a922a034f8d8b5f7d4025b0c710c10f214b6d8))
 * Be more intelligent when parsing units during shared database sync (using [ruby-units](https://github.com/olbrich/ruby-units)) ([#272](https://github.com/foodcoops/foodsoft/pull/272))
 * Give articles that will be ordered but have a shortage a different colour ([#293](https://github.com/foodcoops/foodsoft/pull/293))
