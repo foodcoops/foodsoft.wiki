@@ -1,7 +1,6 @@
 ## Foodsoft 4.1.0
 (24 June 2014)
 
-* ...
 * Add pdf configuration options for fontsize, pagesize and -breaks ([#274](https://github.com/foodcoops/foodsoft/pull/274))
 * Performance improvement: zero quantities are not stored anymore, which is especially noticable in large order lists. ([#273](https://github.com/foodcoops/foodsoft/pull/273))
 * The potentially dangerous 'settle directly' button was moved to the order's balancing screen. ([#276](https://github.com/foodcoops/foodsoft/pull/276))
