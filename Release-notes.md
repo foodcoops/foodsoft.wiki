@@ -18,6 +18,7 @@
 * Cleaner and expanded show supplier view ([#262](https://github.com/foodcoops/foodsoft/pull/262))
 * External database user-interface tweaks ([#261](https://github.com/foodcoops/foodsoft/pull/261))
 * Cleanup form for creating a new order ([#263](https://github.com/foodcoops/foodsoft/pull/263)
+* Fix member ordering on Internet Explorer 11+ ([ca3cfc4](https://github.com/foodcoops/foodsoft/commit/ca3cfc48b1627e847f3052175979a7a24d7eef01))
 * Don't wrap around number when displaying currency ([bb9269](https://github.com/foodcoops/foodsoft/commit/bb9269f755e2ba340e548a59ba8d011a1ab79278))
 * Fix sort order in orders overview ([8853b3](https://github.com/foodcoops/foodsoft/commit/8853b3efdb75d97692a104f90ff6f831d424db5a))
 
