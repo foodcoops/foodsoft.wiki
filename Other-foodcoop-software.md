@@ -10,10 +10,11 @@ Please add here (or [mail](http://foodsoft.51229.x6.nabble.com/template/NamlServ
 
 
 ## Listings of "our" foodsoft
-[freecode](http://freecode.com/projects/foodsoft) |
+[Sourceforge](http://sourceforge.net/projects/foodsoft/) |
+[fsf](http://directory.fsf.org/wiki/Foodsoft) |
 [ohloh](http://www.ohloh.net/p/foodsoft) |
 [ShareMe](http://shareme.com/details/foodsoft.html) |
 [software.informer](http://foodsoft.software.informer.com/) |
-[Sourceforge](http://sourceforge.net/projects/foodsoft/) |
 [AB-archive](http://dev-foodcoops-net.ab-archive.net/software/foodsoft.html) |
-[cultivate.coop](http://cultivate.coop/wiki/Software)
+[cultivate.coop](http://cultivate.coop/wiki/Software) |
+[freecode](http://freecode.com/projects/foodsoft)
