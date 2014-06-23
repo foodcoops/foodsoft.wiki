@@ -4,7 +4,7 @@ So you're using [Foodsoft](https://github.com/foodcoops/foodsoft). You're having
 When you're a member of a foodcoop that uses Foodsoft, your first contact point is your very own foodcoop. Or, if your foodcoop has one, the IT, systems or ordering workgroup. When you want to find out more on your own, please feel free to continue reading. Or if you just want to send us a message, contact the [mailing-list](http://foodsoft.51229.x6.nabble.com/template/NamlServlet.jtp?macro=post_by_email_page&node=5) or [foodsoft@foodcoop.nl](mailto:foodsoft@foodcoop.nl).
 
 ## Foodcoop groups
-When you're using Foodsoft in your foodcoop, you can get help at:
+When you're using Foodsoft in your foodcoop, or interested to do so, you can get help at:
 * How to get started - [[for foodcoops|For foodcoops]]
 * User documentation: [[German|Doku]]
 * [[Usage notes]]
