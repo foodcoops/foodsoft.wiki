@@ -1,6 +1,6 @@
 Welcome to the foodsoft developer wiki! This is the place where you can get started to contribute to foodsoft.
 
-**Question**? Go to [[support|Support]].
+**Question**? [[Go to support|Support]].
 
 Read **user documentation** in [[German|Doku]].
 
