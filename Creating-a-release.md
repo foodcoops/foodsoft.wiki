@@ -21,7 +21,7 @@
 * Announce
   * on mailing-list foodsoft-discuss@
   * on [Twitter](https://twitter.com/foodsoftdev)
-  * update [freecode](https://freecode.com/projects/foodsoft)
+  * on [sourceforge news](https://sourceforge.net/p/foodsoft/news/)
   * on other places, if you like
 * Celebrate!
 
