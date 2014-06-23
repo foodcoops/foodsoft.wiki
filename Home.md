@@ -4,6 +4,8 @@ Welcome to the foodsoft developer wiki! This is the place where you can get star
 
 Read **user documentation** in [[German|Doku]].
 
+***
+
 * [[For foodcoops]] - start here if you're a foodcoop or want to start one
 * [[Developing Guidelines]]
 * [[Translation]] and how we manage that.
