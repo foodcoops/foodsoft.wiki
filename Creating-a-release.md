@@ -18,7 +18,7 @@
   * Bump [`VERSION`](https://github.com/foodcoops/foodsoft/blob/master/VERSION)
   * Tag `vX.Y.Z`
   * Update tag `latest-release` (for download links)
-  * Update version to `vX.Y.99`, commit with message _continue development after release_ to `master`
+  * Bump to `vX.Y.99`, commit with message _continue development after release_ to `master`
 * Announce
   * on mailing-list foodsoft-discuss@
   * on [Twitter](https://twitter.com/foodsoftdev)
