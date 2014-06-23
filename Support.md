@@ -18,4 +18,4 @@ If you're running a Foodsoft installation, you may find this useful:
 * See also previous section.
 
 ## Foodsoft developers
-You'll know your way around on this wiki, I suppose. A good starting point is the [README](https://github.com/foodcoops/foodsoft) :)
+You'll know your way around on this wiki, I suppose. A good starting point is the [README](https://github.com/foodcoops/foodsoft/blob/master/README.md) :)
