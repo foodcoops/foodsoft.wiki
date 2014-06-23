@@ -16,7 +16,8 @@
   * Make sure tests are ok (Travis CI)
   * Finalise release notes and update[`CHANGELOG.md`](https://github.com/foodcoops/foodsoft/blob/master/CHANGELOG.md)
   * Bump [`VERSION`](https://github.com/foodcoops/foodsoft/blob/master/VERSION)
-  * Tag
+  * Tag `vX.Y.Z`
+  * Update tag `latest-release` (for download links)
 * Announce
   * on mailing-list foodsoft-discuss@
   * on [Twitter](https://twitter.com/foodsoftdev)
