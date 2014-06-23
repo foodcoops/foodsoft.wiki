@@ -1,5 +1,7 @@
 The main documents for running foodsoft in production are kept in the source tree: [setup production](https://github.com/foodcoops/foodsoft/blob/master/doc/SETUP_PRODUCTION.md) and [deployment](https://github.com/foodcoops/foodsoft/blob/master/doc/DEPLOYMENT.md). But they contain hardly anything useful right now. Please add your notes to this page, and eventually they might end up in a coherent document in the aforementioned links.
 
+Foodcoop-adam's [deployment notes](https://github.com/foodcoop-adam/foodsoft/wiki/Deployment).
+
 Hosting environment
 -------------------
 * [mod_passenger](http://phusionpassenger.com/) is often used, with [RVM](http://rvm.io/) (foodcoop-adam's [install guide](https://github.com/foodcoop-adam/foodsoft/wiki/Deployment))
