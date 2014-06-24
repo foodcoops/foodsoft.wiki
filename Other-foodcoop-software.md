@@ -5,6 +5,8 @@ Please add here (or [mail](http://foodsoft.51229.x6.nabble.com/template/NamlServ
 ## Ordering & more
 * List at [cultivate.coop](http://cultivate.coop/wiki/Software)
 * [foodsoft (Potsdam)](https://github.com/foodcoop/foodsoft) - same name but different
+* [foodclub](https://foodclub.org/) - seemingly powerful but complex interface
+* [goodeggs](http://goodeggs.com/) - similar goal, pretty, not fully open source afaics
 
 ## Other
 
