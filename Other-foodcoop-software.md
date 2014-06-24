@@ -3,10 +3,11 @@
 Please add here (or [mail](http://foodsoft.51229.x6.nabble.com/template/NamlServlet.jtp?macro=post_by_email_page&node=5) us) when you find something not listed!
 
 ## Ordering & more
-* List at [cultivate.coop](http://cultivate.coop/wiki/Software)
-* [foodsoft (Potsdam)](https://github.com/foodcoop/foodsoft) - same name but different
-* [foodclub](https://foodclub.org/) - seemingly powerful but complex interface
-* [goodeggs](http://goodeggs.com/) - similar goal, pretty, not fully open source afaics
+* List at [cultivate.coop](http://cultivate.coop/wiki/Software).
+* [Foodsoft (Potsdam)](https://github.com/foodcoop/foodsoft) - same name but different.
+* Open food web - open source, based on Spree, overall pretty cool.
+* [Foodclub](https://foodclub.org/) - seemingly powerful but complex interface.
+* [Goodeggs](http://goodeggs.com/) - similar goal, pretty, not fully open source afaics.
 
 ## Other
 
