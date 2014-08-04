@@ -113,4 +113,11 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
     <td></td>
     <td></td>
   </tr>
+<tr>
+    <td><a href="http://gaset.tetaneutral.net/">GASET</a></td>
+    <td>Toulouse, FR</td>
+    <td>tetaneutral.net</td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>
