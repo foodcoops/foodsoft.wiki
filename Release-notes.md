@@ -1,8 +1,9 @@
 ## Foodsoft 4.2.0
 (future)
 
-* Synchronisation improvements ([#287](https://github.com/foodcoops/foodsoft/pull/287))
 * Allow foodcoops to configure their settings ([#298](https://github.com/foodcoops/foodsoft/pull/298))
+* Allow foodcoops to add a CSS style ([#306](https://github.com/foodcoops/foodsoft/pull/306))
+* Synchronisation improvements: category matching + full assortment sync ([#287](https://github.com/foodcoops/foodsoft/pull/287))
 * Fix strange characters in text mails (don't escape HTML) ([0b08d46](https://github.com/foodcoops/foodsoft/commit/0b08d461fa8d2e9e78aeb5fc5ed037415e901e29))
 * Allow to set page break options for each document ([790a6b1](https://github.com/foodcoops/foodsoft/commit/790a6b19723f8a395c0d668d719b94c2b6af644f))
 * Allow to receive >200 articles ([#305](https://github.com/foodcoops/foodsoft/pull/305))
