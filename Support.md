@@ -6,7 +6,7 @@ When you're a member of a foodcoop that uses Foodsoft, your first contact point 
 ## Foodcoop groups
 When you're using Foodsoft in your foodcoop, or interested to do so, you can read more at:
 * How to get started - [[for foodcoops|For foodcoops]]
-* User documentation: [[German|Doku]]
+* User documentation: [[German|Doku]], [English&Dutch for foodcoop-adam's version](http://foodcoop-adam.github.io/)
 * [[Usage notes]]
 * Mailinglist: [foodsoft-discuss](http://foodsoft.51229.x6.nabble.com/foodsoft-discuss-f5.html) ([subscribe](http://foodsoft.51229.x6.nabble.com/template/NamlServlet.jtp?macro=subscribe&node=5), [post](http://foodsoft.51229.x6.nabble.com/template/NamlServlet.jtp?macro=post_by_email_page&node=5))
 * [Issues](https://github.com/foodcoops/foodsoft/issues) and bugs: [search](https://github.com/foodcoops/foodsoft/search?type=Issues) or [report a new one](https://github.com/foodcoops/foodsoft/issues/new).
