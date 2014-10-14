@@ -12,10 +12,11 @@
 * Merge, test, check, double check
   * Start writing [[release notes]]
 * At release date
-  * Merge in last localeapp changes (review them)
+  * Merge in last localeapp changes (review them) and commit with message "_localeapp roundtrip_"
   * Make sure tests are ok (Travis CI)
   * Finalise release notes and update[`CHANGELOG.md`](https://github.com/foodcoops/foodsoft/blob/master/CHANGELOG.md)
   * Bump [`VERSION`](https://github.com/foodcoops/foodsoft/blob/master/VERSION)
+  * Commit with message "_Bumped new version: X.Y.Z_"
   * Tag `vX.Y.Z`
   * Update tag `latest-release` (for download links)
   * Bump VERSION file to `vX.Y.99`, commit with message "_continue development after release_" to `master`.
