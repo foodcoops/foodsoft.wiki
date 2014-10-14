@@ -21,7 +21,7 @@
   * Update tag `latest-release` (for download links)
   * Bump VERSION file to `vX.Y.99`, commit with message "_continue development after release_" to `master`.
 * Announce
-  * on mailing-list foodsoft-discuss@
+  * on mailing-list foodsoft-announce@
   * on [Twitter](https://twitter.com/foodsoftdev)
   * on [sourceforge news](https://sourceforge.net/p/foodsoft/news/)
   * on other places, if you like
