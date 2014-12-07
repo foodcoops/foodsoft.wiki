@@ -32,6 +32,10 @@ wie nicht jemand diese Bestellung manuell 'beendet'. Letzteres ist auch
 unumkehrbar, also Vorsicht. ist eine Bestellung beendet gibt es auch die
 Faxvorlagen, Sortiermatrix und anderes zum Download.
 
+## Order
+
+![](http://robertbuzink.com/external/Foodsoft_Orders_help.jpg)
+
 ## Abrechnen
 
 Beendete Bestellungen wollen abgerechnet werden. Das geht im Bereich
