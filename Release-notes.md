@@ -1,3 +1,12 @@
+## Foodsoft 4.3.0
+
+* Allow admins to login as a different user ([#323](https://github.com/foodcoops/foodsoft/pull/323))
+* Hide message preferences when messages are disabled([618856](https://github.com/foodcoops/foodsoft/commit/6188567931027531c5b8466174d288b2c22e6f2f))
+* Allow to specify an order schedule for new orders ([#329](https://github.com/foodcoops/foodsoft/pull/329))
+* Allow to configure how many weeks tasks are scheduled upfront ([#324](https://github.com/foodcoops/foodsoft/pull/324))
+* Allow account balance to become really large or small ([#332](https://github.com/foodcoops/foodsoft/issues/322))
+* Plugins moved to a new directory ([#330](https://github.com/foodcoops/foodsoft/pull/330))
+
 ## Foodsoft 4.2.0
 (14 Oct 2014)
 
