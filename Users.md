@@ -1,4 +1,4 @@
-Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ currently using foodsoft? This is probably not an exhaustive list, but please add yourself if you are!
+Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ currently using foodsoft? Please add yourself if you are!
 
 <table>
   <tr>
@@ -121,3 +121,5 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
     <td></td>
   </tr>
 </table>
+
+This is most probably not an exhaustive list.
