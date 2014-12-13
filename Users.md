@@ -48,7 +48,7 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
     <td>Amsterdam, NL</td>
     <td>self</td>
     <td><a href="https://github.com/foodcoop-adam/foodsoft">foodcoop-adam</a></td>
-    <td><a href="https://github.com/foodcoop-adam/foodsoft/wiki">wiki</a></td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="http://voedlink.nl/">Voedlink</a></td>
@@ -62,7 +62,7 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
     <td>Amsterdam, NL</td>
     <td>foodcoop.nl</td>
     <td><a href="https://github.com/foodcoop-adam/foodsoft">foodcoop-adam</a></td>
-    <td>only for veggies (planned)</td>
+    <td>only for fresh</td>
   </tr>
   <tr>
     <td><a href="http://www.voedselcollectief.nl/">Voedselcollectief Eindhoven</a></td>
@@ -113,7 +113,7 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
     <td></td>
     <td></td>
   </tr>
-<tr>
+  <tr>
     <td><a href="http://gaset.tetaneutral.net/">GASET</a></td>
     <td>Toulouse, FR</td>
     <td>tetaneutral.net</td>
