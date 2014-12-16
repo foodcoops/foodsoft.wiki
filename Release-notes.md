@@ -1,6 +1,6 @@
 ## Foodsoft 4.3.0
 
-* Cleanup groups in user profile screen ([1e3c5b](https://github.com/foodcoops/foodsoft/commit/1e3c5b7a95f6fb3256eec7aa96b170e19ef5c5e9))
+* Cleanup groups in user profile screen ([bf6a31](https://github.com/foodcoops/foodsoft/commit/bf6a31a03288c37d20f67a714e83d638fb80c98a))
 * Allow admins to login as a different user ([#323](https://github.com/foodcoops/foodsoft/pull/323))
 * Hide message preferences when messages are disabled ([618856](https://github.com/foodcoops/foodsoft/commit/6188567931027531c5b8466174d288b2c22e6f2f))
 * Allow to specify an order schedule for new orders ([#329](https://github.com/foodcoops/foodsoft/pull/329))
