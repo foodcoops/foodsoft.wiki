@@ -1,5 +1,6 @@
 ## Foodsoft 4.3.0
 
+* Allow to edit address from user profile ([#332](https://github.com/foodcoops/foodsoft/pull/332))
 * Cleanup groups in user profile screen ([bf6a31](https://github.com/foodcoops/foodsoft/commit/bf6a31a03288c37d20f67a714e83d638fb80c98a))
 * Allow admins to login as a different user ([#323](https://github.com/foodcoops/foodsoft/pull/323))
 * Hide message preferences when messages are disabled ([618856](https://github.com/foodcoops/foodsoft/commit/6188567931027531c5b8466174d288b2c22e6f2f))
