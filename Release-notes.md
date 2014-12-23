@@ -1,4 +1,5 @@
 ## Foodsoft 4.3.0
+(30 Dec 2014)
 
 * Allow to edit address from user profile ([#332](https://github.com/foodcoops/foodsoft/pull/332))
 * Cleanup groups in user profile screen ([bf6a31](https://github.com/foodcoops/foodsoft/commit/bf6a31a03288c37d20f67a714e83d638fb80c98a))
