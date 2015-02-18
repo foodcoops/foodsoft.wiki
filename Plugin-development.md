@@ -5,7 +5,7 @@ _This is a collection of notes that, I hope, will eventually expand to a guide t
 
 In the foodsoft root directory, generate a new plugin. We keep plugins in the "lib" directory, and their names are prefixed with "foodsoft_".
 ```
-rails plugin new plugins/foodsoft_myplugin --full --skip-gemfile
+rails plugin new plugins/myplugin --full --skip-gemfile
 ```
 The `--full` option indicates that we're not only creating a rails [plugin](http://guides.rubyonrails.org/plugins.html), but also an [engine](http://guides.rubyonrails.org/engines.html), which can define new views and controllers.
 
@@ -13,7 +13,7 @@ Now modify the generated files, at least: "foodsoft_myplugin.gemspec" and "READM
 
 To enable the plugin for foodsoft, add the following line to foodsoft's "Gemfile":
 ```Gemfile
-gem 'foodsoft_myplugin', path: 'plugins/foodsoft_myplugin'
+gem 'foodsoft_myplugin', path: 'plugins/myplugin'
 ```
 When you run the rails server, you should see an unmodified foodsoft, but with the knowledge that the new plugin code is being loaded.
 
@@ -30,7 +30,7 @@ When adding a configuration option, please document it in the plugin's README.
 
 Since different foodcoops may want to use different plugins, it would be nice if plugins can be loaded without doing anything. Then when a configuration option is set, the plugin could start to do its work.
 
-For that, we defined the `enabled?` method in `plugins/foodsoft_myplugin/lib/foodsoft_myplugin.rb`. A basic example would be:
+For that, we defined the `enabled?` method in `plugins/myplugin/lib/foodsoft_myplugin.rb`. A basic example would be:
 
 ```ruby
 require '...'
@@ -58,7 +58,7 @@ class Engine << ::Rails::Engine
   end
 end
 ```
-When you want to add it at a specific position, see, for example, how the wiki plugin [does it](https://github.com/foodcoops/foodsoft/blob/master/plugins/foodsoft_wiki/lib/foodsoft_wiki/engine.rb).
+When you want to add it at a specific position, see, for example, how the wiki plugin [does it](https://github.com/foodcoops/foodsoft/blob/master/plugins/wiki/lib/foodsoft_wiki/engine.rb).
 
 Example of adding a second-level item (in the existing foodcoop submenu):
 ```ruby
@@ -71,7 +71,7 @@ class Engine << ::Rails::Engine
 end
 ```
 
-To place the item right after some other, you can look at the [messages plugin](https://github.com/foodcoops/foodsoft/blob/master/plugins/foodsoft_messages/lib/foodsoft_messages/engine.rb).
+To place the item right after some other, you can look at the [messages plugin](https://github.com/foodcoops/foodsoft/blob/master/plugins/messages/lib/foodsoft_messages/engine.rb).
 
 Please make sure the code still runs when a menu item doesn't exist - some foodcoops may choose to restructure their menu, or hide certain items alltogether.
 
@@ -108,7 +108,7 @@ TODO
 The uservoice plugin is a good example.
 
 ## I18n and translations
-The plugin has its own locale file in `plugins/foodsoft_sayhi/config/locales/en.yml`.
+The plugin has its own locale file in `plugins/sayhi/config/locales/en.yml`.
 To integrate with localeapp, and to aid our translators, we put these strings into foodsoft's main texts in `config/locales`, and manage translations there. It is still important to keep the plugin's translations into its own file so that we can know which texts belong to plugins.
 
 
@@ -116,7 +116,7 @@ To integrate with localeapp, and to aid our translators, we put these strings in
 
 To add a Rails configuration option, however, you need to define it first. (See also [here](http://api.rubyonrails.org/classes/Rails/Engine.html)).
 
-Create a file "plugins/foodsoft_myplugin/lib/foodsoft_myplugin/configuration.rb" defining the plugin's configuration options:
+Create a file "plugins/myplugin/lib/foodsoft_myplugin/configuration.rb" defining the plugin's configuration options:
 
 ```ruby
 module FoodsoftMyplugin
@@ -129,7 +129,7 @@ module FoodsoftMyplugin
 end
 ```
 
-Then, in "plugins/foodsoft_myplugin/lib/foodsoft_myplugin.rb", include it in the engine:
+Then, in "plugins/myplugin/lib/foodsoft_myplugin.rb", include it in the engine:
 
 ```ruby
 require 'foodsoft_myplugin/engine'
