@@ -2,7 +2,7 @@ Welcome to the foodsoft developer wiki! This is the place where you can get star
 
 **Question**? Get [[support|Support]].
 
-Read **user documentation** in [[German|Doku]].
+Read **user documentation** in [[German|Doku]] or [French](http://gaset.tetaneutral.net/doc/index.html).
 
 ***
 
