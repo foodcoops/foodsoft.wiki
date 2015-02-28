@@ -1,3 +1,17 @@
+## Foodsoft 4.4.0
+
+* Allow to add text to login page using wiki
+* Add expansion variables for footer and wiki pages
+* Show only suppliers with articles for new orders ([#347]https://github.com/foodcoops/foodsoft/pull/347))
+* Show recipients of messages ([#354](https://github.com/foodcoops/foodsoft/pull/354))
+* Allow to open an order based on a previous one ([#348](https://github.com/foodcoops/foodsoft/pull/348))
+* Improve header and footer in PDFs
+* Get rid of last empty page in PDFs
+* Add [uservoice](http://uservoice.com) plugin for gathering user feedback ([#333](https://github.com/foodcoops/foodsoft/pull/333))
+* Fix message mails not always being delivered by setting sender ([#349](https://github.com/foodcoops/foodsoft/pull/349))
+* Fix sync when unit has no name ([#337](https://github.com/foodcoops/foodsoft/issues/337))
+* Fix updating profile when user has no ordergroup 
+
 ## Foodsoft 4.3.0
 (30 Dec 2014)
 
