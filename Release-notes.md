@@ -1,6 +1,6 @@
 ## Foodsoft 4.4.0
 
-* Allow to add text to login page using wiki
+* Allow to add text to login page using wiki (edit `Public_frontpage`)
 * Add expansion variables for footer and wiki pages
 * Show only suppliers with articles for new orders ([#347](https://github.com/foodcoops/foodsoft/pull/347))
 * Show recipients of messages ([#354](https://github.com/foodcoops/foodsoft/pull/354))
