@@ -53,28 +53,28 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
   <tr>
     <td><a href="http://voedlink.nl/">Voedlink</a></td>
     <td>Amsterdam, NL</td>
-    <td>foodcoop.nl</td>
+    <td>voedselcollectief.org</td>
     <td><a href="https://github.com/foodcoop-adam/foodsoft">foodcoop-adam</a></td>
     <td></td>
   </tr>
   <tr>
     <td><a href="http://www.vokomokum.nl/">Vokomokum</a></td>
     <td>Amsterdam, NL</td>
-    <td>foodcoop.nl</td>
+    <td>voedselcollectief.org</td>
     <td><a href="https://github.com/foodcoop-adam/foodsoft">foodcoop-adam</a></td>
     <td>only for fresh</td>
   </tr>
   <tr>
     <td><a href="http://www.voedselcollectief.nl/">Voedselcollectief Eindhoven</a></td>
     <td>Eindhoven, NL</td>
-    <td>foodcoop.nl</td>
+    <td>voedselcollectief.org</td>
     <td><a href="https://github.com/foodcoop-adam/foodsoft">foodcoop-adam</a></td>
     <td></td>
   </tr>
   <tr>
     <td><a href="http://www.biteme.co.nl/foodconcepts/foodcoop/">Food:COOP:Noord</a></td>
     <td>Amsterdam, NL</td>
-    <td>foodcoop.nl</td>
+    <td>voedselcollectief.org</td>
     <td><a href="https://github.com/foodcoop-adam/foodsoft">foodcoop-adam</a></td>
     <td></td>
   </tr>
