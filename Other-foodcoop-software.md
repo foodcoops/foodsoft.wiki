@@ -8,6 +8,7 @@ Please add here (or [mail](http://foodsoft.51229.x6.nabble.com/template/NamlServ
 * Open food web - open source, based on Spree, overall pretty cool.
 * [Foodclub](https://foodclub.org/) - seemingly powerful but complex interface.
 * [Goodeggs](http://goodeggs.com/) - similar goal, pretty, not fully open source afaics.
+* [Open Food Network](https://github.com/openfoodfoundation/openfoodnetwork) - Spree based
 * [Natural FoodCoop](https://github.com/StrategicDevelopment/FoodCoop) - young and pretty open source project
 
 ## Other
