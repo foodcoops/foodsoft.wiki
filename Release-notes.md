@@ -1,16 +1,22 @@
 ## Foodsoft 4.4.0
 
+* Let upload provide same functionality as shared database sync ([#113](https://github.com/foodcoops/foodsoft/issues/113), [#361](https://github.com/foodcoops/foodsoft/pull/361))
+* Read Excel and Openoffice spreadsheets in upload ([#113](https://github.com/foodcoops/foodsoft/issues/113), [#361](https://github.com/foodcoops/foodsoft/pull/361))
 * Allow to add text to login page using wiki (edit `Public_frontpage`)
 * Add expansion variables for footer and wiki pages
 * Show only suppliers with articles for new orders ([#347](https://github.com/foodcoops/foodsoft/pull/347))
 * Show recipients of messages ([#354](https://github.com/foodcoops/foodsoft/pull/354))
 * Allow to open an order based on a previous one ([#348](https://github.com/foodcoops/foodsoft/pull/348))
+* Allow to send message to people who ordered ([#350](https://github.com/foodcoops/foodsoft/pull/350))
+* Remember when user was last active ([#357](https://github.com/foodcoops/foodsoft/pull/357))
+* Use icons for permissions
 * Improve header and footer in PDFs
 * Get rid of last empty page in PDFs
 * Add [uservoice](http://uservoice.com) plugin for gathering user feedback ([#333](https://github.com/foodcoops/foodsoft/pull/333))
 * Fix message mails not always being delivered by setting sender ([#349](https://github.com/foodcoops/foodsoft/pull/349))
 * Fix sync when unit has no name ([#337](https://github.com/foodcoops/foodsoft/issues/337))
 * Fix updating profile when user has no ordergroup 
+* Fix deleted ordergroups being shown ([#362](https://github.com/foodcoops/foodsoft/issues/362))
 
 ## Foodsoft 4.3.0
 (30 Dec 2014)
