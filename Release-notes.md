@@ -1,9 +1,11 @@
 ## Foodsoft 4.4.0
+(15 May 2015)
 
 * Let upload provide same functionality as shared database sync ([#113](https://github.com/foodcoops/foodsoft/issues/113), [#361](https://github.com/foodcoops/foodsoft/pull/361))
 * Read Excel and Openoffice spreadsheets in upload ([#113](https://github.com/foodcoops/foodsoft/issues/113), [#361](https://github.com/foodcoops/foodsoft/pull/361))
 * Allow to add text to login page using wiki (edit `Public_frontpage`)
 * Add expansion variables for footer and wiki pages
+* Enable editing of recurring tasks ([#152](https://github.com/foodcoops/foodsoft/issues/152))
 * Show only suppliers with articles for new orders ([#347](https://github.com/foodcoops/foodsoft/pull/347))
 * Show recipients of messages ([#354](https://github.com/foodcoops/foodsoft/pull/354))
 * Allow to open an order based on a previous one ([#348](https://github.com/foodcoops/foodsoft/pull/348))
