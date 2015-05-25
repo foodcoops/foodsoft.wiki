@@ -2,6 +2,8 @@
 
 Please add here (or [mail](http://foodsoft.51229.x6.nabble.com/template/NamlServlet.jtp?macro=post_by_email_page&node=5) us) when you find something not listed!
 
+See also [food-dashboard](https://github.com/ouisharelabs/food-dashboard).
+
 ## Ordering & more
 * List at [cultivate.coop](http://cultivate.coop/wiki/Software).
 * [Foodsoft (Potsdam)](https://github.com/foodcoop/foodsoft) - same name but different.
