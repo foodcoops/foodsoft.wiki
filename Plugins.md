@@ -4,7 +4,7 @@ Some features are only interesting for a number of foodcoops (like online paymen
 
 * [wiki](https://github.com/foodcoops/foodsoft/tree/master/plugins/wiki) - foodsoft's wiki pages (enabled by default)
 * [messages](https://github.com/foodcoops/foodsoft/tree/master/plugins/messages) - foodsoft's messaging system (enabled by default)
-* [uservoice](https://github.com/foodcoop-adam/foodsoft/tree/master/plugins/uservoice) - [Uservoice](https://uservoice.com) integration
+* [uservoice](https://github.com/foodcoops/foodsoft/tree/master/plugins/uservoice) - [Uservoice](https://uservoice.com) integration
 
 ## External plugins
 
