@@ -22,7 +22,7 @@ When you run the rails server, you should see an unmodified foodsoft, but with t
 
 There are two kinds of configuration options: foodcoop-specific ones (as defined in "config/app_config.yml"), and Rails application configuration (which is defined in "config/application.rb", as well as in the environments). In all but a few cases, you'd probably want to use foodcoop-specific ones. For Rails configuration options, read on at the bottom.
 
-To add a foodcoop-specific option, you don't need to do anything special - you can look at `FoodsoftConfig[:my_option]` to access it. Do handle the case when the option isn't present. And please document it in your plugin's "README.md".
+To add a foodcoop-specific option, you don't need to do anything special - you can look at `FoodsoftConfig[:my_option]` to access it. Do handle the case when the option isn't present. 
 
 When adding a configuration option, please document it in the plugin's README.
 
