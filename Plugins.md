@@ -2,8 +2,9 @@ Some features are only interesting for a number of foodcoops (like online paymen
 
 ## Bundled plugins
 
-* [wiki](https://github.com/foodcoops/foodsoft/tree/master/lib/foodsoft_wiki) - foodsoft's wiki pages (enabled by default)
-* [messages](https://github.com/foodcoops/foodsoft/tree/master/lib/foodsoft_messages) - foodsoft's messaging system (enabled by default)
+* [wiki](https://github.com/foodcoops/foodsoft/tree/master/plugins/wiki) - foodsoft's wiki pages (enabled by default)
+* [messages](https://github.com/foodcoops/foodsoft/tree/master/plugins/messages) - foodsoft's messaging system (enabled by default)
+* [uservoice](https://github.com/foodcoop-adam/foodsoft/tree/master/plugins/uservoice) - [Uservoice](https://uservoice.com) integration
 
 ## External plugins
 
@@ -12,7 +13,6 @@ Some features are only interesting for a number of foodcoops (like online paymen
 * [signup](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_signup) - allow prospective members to signup for an account, which needs to be approved to become a full member
 * [userinfo](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_userinfo) - Simple component to use foodsoft authentication in other systems (phpBB provided).
 * [mailall](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_mailall) - Adds a button on the user admin page to mail all users or a selection, and download a CSV.
-* [uservoice](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_uservoice) - [Uservoice](https://uservoice.com) integration
 
 ## Plugins in development
 
