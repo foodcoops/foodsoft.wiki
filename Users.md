@@ -12,7 +12,7 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
     <td><a href="http://coops.bombina.net/wiki/Bei%C3%9Fwat!">Beißwat!</a></td>
     <td>Rostock, DE</td>
     <td>self</td>
-    <td><a href="https://github.com/foodcoop-rostock/foodsoft">foodcoop-rostock</a></td>
+    <td><a href="https://github.com/foodcoop-rostock/foodsoft">rostock</a></td>
     <td></td>
   </tr>
   <tr>
@@ -117,4 +117,4 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
 
 This is most probably not an exhaustive list.
 
-In the past, Foodsoft has been used by: <a href="http://www.voedselcollectief.org/">Voedselcollectief Eindhoven</a>.
+In the past Foodsoft was also used by: <a href="http://www.voedselcollectief.org/">Voedselcollectief Eindhoven</a>.
