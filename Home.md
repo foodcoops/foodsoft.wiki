@@ -4,6 +4,8 @@ Welcome to the foodsoft developer wiki! This is the place where you can get star
 
 Read **user documentation** in [[German|Doku]] or [French](http://gaset.tetaneutral.net/doc/index.html).
 
+Interested to see [[who's using|Users]] Foodsoft?
+
 ***
 
 * [[For foodcoops]] - start here if you're a foodcoop or want to start one
