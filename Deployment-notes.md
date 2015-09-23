@@ -1,6 +1,8 @@
-The main documents for running foodsoft in production are kept in the source tree: [setup production](https://github.com/foodcoops/foodsoft/blob/master/doc/SETUP_PRODUCTION.md) and [deployment](https://github.com/foodcoops/foodsoft/blob/master/doc/DEPLOYMENT.md). But they contain hardly anything useful right now. Please add your notes to this page, and eventually they might end up in a coherent document in the aforementioned links.
+To run Foodsoft on a virtual machine, you can use the [Turnkey Linux Foodsoft appliance](http://www.turnkeylinux.org/foodsoft) (an ISO). [Using Docker](https://github.com/foodcoops/foodsoft/blob/master/doc/SETUP_DOCKER.md) is also a possibility, but this has been used mostly for development.
 
-Foodcoop-adam's [deployment notes](https://github.com/foodcoop-adam/foodsoft/wiki/Deployment).
+You can also deploy the Foodsoft code to an existing machine, which is explained in [setup production](https://github.com/foodcoops/foodsoft/blob/master/doc/SETUP_PRODUCTION.md) and [deployment](https://github.com/foodcoops/foodsoft/blob/master/doc/DEPLOYMENT.md). It's a start.
+
+See also foodcoop-adam's [deployment notes](https://github.com/foodcoop-adam/foodsoft/wiki/Deployment).
 
 Hosting environment
 -------------------
