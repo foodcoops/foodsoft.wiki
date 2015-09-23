@@ -1,4 +1,4 @@
-To run Foodsoft on a virtual machine, you can use the [Turnkey Linux Foodsoft appliance](http://www.turnkeylinux.org/foodsoft) (an ISO). [Using Docker](https://github.com/foodcoops/foodsoft/blob/master/doc/SETUP_DOCKER.md) is also a possibility, but this has been used mostly for development.
+To run Foodsoft on a virtual machine, you can use the [Turnkey Linux Foodsoft appliance](http://www.turnkeylinux.org/foodsoft) ([install help](http://www.turnkeylinux.org/docs/installation-appliances-virtualbox)). [Using Docker](https://github.com/foodcoops/foodsoft/blob/master/doc/SETUP_DOCKER.md) is also a possibility, but this has been used mostly for development.
 
 You can also deploy the Foodsoft code to an existing machine, which is explained in [setup production](https://github.com/foodcoops/foodsoft/blob/master/doc/SETUP_PRODUCTION.md) and [deployment](https://github.com/foodcoops/foodsoft/blob/master/doc/DEPLOYMENT.md). It's a start.
 
