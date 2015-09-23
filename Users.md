@@ -25,63 +25,56 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
   <tr>
     <td><a href="http://tu-ess.do-coop.net/">TU-ESS</a></td>
     <td>Berlin, DE</td>
-    <td>foodcoops.net</td>
+    <td>foodcoops</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td><a href="http://www.fcschinke09.de">FC Schinke09</a></td>
     <td>Kreuzberg, DE</td>
-    <td>foodcoops.net</td>
+    <td>foodcoops</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td><a href="https://4haeuserprojekt.wordpress.com/">4-Häuser-Projekt</a></td>
     <td>Tübingen, DE</td>
-    <td>foodcoops.net</td>
+    <td>foodcoops</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td><a href="http://www.foodcoopamsterdam.nl/">FoodCoop Amsterdam</a></td>
     <td>Amsterdam, NL</td>
-    <td>self</td>
-    <td><a href="https://github.com/foodcoop-adam/foodsoft">foodcoop-adam</a></td>
+    <td>fcadam</td>
+    <td><a href="https://github.com/foodcoop-adam/foodsoft">adam</a></td>
     <td></td>
   </tr>
   <tr>
     <td><a href="http://voedlink.nl/">Voedlink</a></td>
     <td>Amsterdam, NL</td>
-    <td>voedselcollectief.org</td>
-    <td><a href="https://github.com/foodcoop-adam/foodsoft">foodcoop-adam</a></td>
+    <td>fcadam</td>
+    <td><a href="https://github.com/foodcoop-adam/foodsoft">adam</a></td>
     <td></td>
   </tr>
   <tr>
     <td><a href="http://www.vokomokum.nl/">Vokomokum</a></td>
     <td>Amsterdam, NL</td>
-    <td>voedselcollectief.org</td>
-    <td><a href="https://github.com/foodcoop-adam/foodsoft">foodcoop-adam</a></td>
-    <td>only for fresh</td>
-  </tr>
-  <tr>
-    <td><a href="http://www.voedselcollectief.nl/">Voedselcollectief Eindhoven</a></td>
-    <td>Eindhoven, NL</td>
-    <td>voedselcollectief.org</td>
-    <td><a href="https://github.com/foodcoop-adam/foodsoft">foodcoop-adam</a></td>
+    <td>fcadam</td>
+    <td><a href="https://github.com/foodcoop-adam/foodsoft">adam</a>+</td>
     <td></td>
   </tr>
   <tr>
-    <td><a href="http://www.biteme.co.nl/foodconcepts/foodcoop/">Food:COOP:Noord</a></td>
+    <td><a href="http://www.foodcoopnoord.nl/">Foodcoop Noord</a></td>
     <td>Amsterdam, NL</td>
-    <td>voedselcollectief.org</td>
-    <td><a href="https://github.com/foodcoop-adam/foodsoft">foodcoop-adam</a></td>
+    <td>fcadam</td>
+    <td><a href="https://github.com/foodcoop-adam/foodsoft">adam</a></td>
     <td></td>
   </tr>
   <tr>
     <td><a href="https://www.facebook.com/pages/Voko-Maastricht/183065355063798">Voko Maastricht</a></td>
     <td>Maastricht, NL</td>
-    <td>foodcoops.net</td>
+    <td>foodcoops</td>
     <td></td>
     <td></td>
   </tr>
@@ -95,31 +88,33 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
   <tr>
     <td><a href="http://www.speis.org/">d'speis</a></td>
     <td>Vienna, AT</td>
-    <td>foodcoops.net</td>
+    <td>foodcoops</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td><a href="http://foodkoop.spektral.at/">Krautkoopf</a></td>
     <td>Graz, AT</td>
-    <td>foodcoops.net</td>
+    <td>foodcoops</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td><a href="http://foodcoop-comedor.ch/">Comedor</a></td>
     <td>Zürich, CH</td>
-    <td>foodcoops.net</td>
+    <td>foodcoops</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td><a href="http://gaset.tetaneutral.net/">GASET</a></td>
     <td>Toulouse, FR</td>
-    <td>tetaneutral.net</td>
+    <td>self</td>
     <td></td>
     <td></td>
   </tr>
 </table>
 
 This is most probably not an exhaustive list.
+
+In the past, Foodsoft has been used by: <a href="http://www.voedselcollectief.org/">Voedselcollectief Eindhoven</a>.
