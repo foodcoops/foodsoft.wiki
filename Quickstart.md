@@ -3,7 +3,7 @@ Ihr habt Erfolgreich die Foodsoft aufgesetzt (bekommen) und wollt loslegen? Supe
 ## Gruppen und Rechte
 
 Zuerst müssen Bestellgruppen erstellt werden. Sie repräsentieren eine Famile, eine WG, einen Haushalt. Jede Bestellgruppe
-bestellt auf eigenes virtuelles Konto. Aus dem Konto ergibt sich auch
+bestellt auf ein eigenes virtuelles Konto. Aus dem Konto ergibt sich auch
 ein Guthaben, was bei der Bestellung geprüft wird. Die Foodsoft ist
 also ein prepaid system.
 
@@ -29,7 +29,7 @@ Zugriff auf eine externe Artikeldatenbank, die jede Woche aktualisiert wird.
 Für jeden Lieferant können Bestellungen angelegt werden. Die haben einen
 Anfangs- und Endzeitpunkt, aber bestellen können die Gruppen solange,
 wie nicht jemand diese Bestellung manuell 'beendet'. Letzteres ist auch
-unumkehrbar, also Vorsicht. ist eine Bestellung beendet gibt es auch die
+unumkehrbar, also Vorsicht. Ist eine Bestellung beendet gibt es auch die
 Faxvorlagen, Sortiermatrix und anderes zum Download.
 
 ## Order
