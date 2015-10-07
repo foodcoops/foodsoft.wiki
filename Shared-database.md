@@ -33,5 +33,5 @@ After you've imported the article, press the <tt>edit</tt> button. Enter 500g in
 
 And this keeps working during synchronization: when you synchronize, Foodsoft keeps your existing unit, and recomputes the unit quantity and price.
 
-![](https://cloud.githubusercontent.com/assets/503804/10350686/bd918c58-6d45-11e5-9343-2ce60af17fb3.jpg)
+![](https://cloud.githubusercontent.com/assets/503804/10350835/9008964a-6d46-11e5-99ce-e9aa1008e84f.jpg)
 
