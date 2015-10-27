@@ -86,7 +86,7 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
     <td></td>
   </tr>
   <tr>
-    <td>(living group + friends)</td>
+    <td>(living group)</td>
     <td>Amsterdam, NL</td>
     <td>fcadam</td>
     <td><a href="https://github.com/foodcoop-adam/foodsoft">adam</a></td>
