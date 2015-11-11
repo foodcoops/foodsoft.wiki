@@ -14,6 +14,8 @@ Some features are only interesting for a number of foodcoops (like online paymen
 * [userinfo](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_userinfo) - Simple component to use foodsoft authentication in other systems (phpBB provided).
 * [mailall](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_mailall) - Adds a button on the user admin page to mail all users or a selection, and download a CSV.
 
+## External scripts
+* [FoodCoopOrderer](https://github.com/mgieseking/FoodCoopOrderer) - Import from webshops and export to webshops running an [ecoinform webshop](http://ecoinform.de/Beispiel%20Shops.35.html)
 ## Plugins in development
 
 * [vokomokum](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_vokomokum) - integration with [Vokomokum](http://www.vokomokum.nl/) accounts and finances
