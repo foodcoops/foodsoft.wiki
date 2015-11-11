@@ -13,14 +13,17 @@ Some features are only interesting for a number of foodcoops (like online paymen
 * [signup](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_signup) - allow prospective members to signup for an account, which needs to be approved to become a full member
 * [userinfo](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_userinfo) - Simple component to use foodsoft authentication in other systems (phpBB provided).
 * [mailall](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_mailall) - Adds a button on the user admin page to mail all users or a selection, and download a CSV.
-* [vokomokum](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_vokomokum) - integration with [Vokomokum](http://www.vokomokum.nl/) accounts and finances
-* [current_orders](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_current_orders) - new screens working on all "current" orders as if they were one.
-* [payorder](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_payorder) - allow members to pay directly after they've placed their order
+
 
 ## External scripts
 
 * [FoodCoopOrderer](https://github.com/mgieseking/FoodCoopOrderer) - Import from webshops and export to webshops running an [ecoinform webshop](http://ecoinform.de/Beispiel%20Shops.35.html)
+
+
 ## Plugins in development
+* [vokomokum](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_vokomokum) - integration with [Vokomokum](http://www.vokomokum.nl/) accounts and finances
+* [current_orders](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_current_orders) - new screens working on all "current" orders as if they were one.
+* [payorder](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_payorder) - allow members to pay directly after they've placed their order
 
 
 ## Installing a plugin
