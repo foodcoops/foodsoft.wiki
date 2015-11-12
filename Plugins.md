@@ -4,6 +4,7 @@ Some features are only interesting for a number of foodcoops (like online paymen
 
 * [wiki](https://github.com/foodcoops/foodsoft/tree/master/plugins/wiki) - foodsoft's wiki pages (enabled by default)
 * [messages](https://github.com/foodcoops/foodsoft/tree/master/plugins/messages) - foodsoft's messaging system (enabled by default)
+* [current_orders](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_current_orders) - new screens working on all "current" orders as if they were one.
 * [uservoice](https://github.com/foodcoops/foodsoft/tree/master/plugins/uservoice) - [Uservoice](https://uservoice.com) integration
 
 ## External plugins
@@ -22,7 +23,6 @@ Some features are only interesting for a number of foodcoops (like online paymen
 
 ## Plugins in development
 * [vokomokum](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_vokomokum) - integration with [Vokomokum](http://www.vokomokum.nl/) accounts and finances
-* [current_orders](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_current_orders) - new screens working on all "current" orders as if they were one.
 * [payorder](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_payorder) - allow members to pay directly after they've placed their order
 
 
