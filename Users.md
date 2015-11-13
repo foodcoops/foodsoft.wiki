@@ -100,6 +100,13 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
     <td></td>
   </tr>
   <tr>
+    <td><a href="http://www.foodcoop1040.at/">Vorratskammer</a></td>
+    <td>Vienna, AT</td>
+    <td>self</td>
+    <td><a href="https://github.com/foodcoop1040/foodsoft"> foodcoop1040 </a></td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="http://www.speis.org/">d'speis</a></td>
     <td>Vienna, AT</td>
     <td>foodcoops</td>
