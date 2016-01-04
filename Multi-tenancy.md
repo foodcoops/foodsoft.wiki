@@ -1,6 +1,6 @@
 [Foodsoft](https://github.com/foodcoops/foodsoft) has a multicoops feature, which allows different foodcoops to run on a single Foodsoft installation. This is generally called multi-tenancy. In the foodcoop configuration `config/app_config.yml` the multicoops feature can be enabled with the `multi_coop_install` parameter, giving each foodcoop its own configuration key.
 
-To illustrate this, here is an abridged `config/app_config.yml` showcasing how configuration works:
+To illustrate this, here is an abridged `config/app_config.yml` showing how configuration works:
 
 ```yaml
 default: &defaults
