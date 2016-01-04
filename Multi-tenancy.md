@@ -44,7 +44,7 @@ _This section is for developers._
 
 This is called schema-based multi-tenancy, where each tenant (foodcoop) has its own database. There are [pros and cons](http://railscraft.tumblr.com/post/21403448184/multi-tenanting-ruby-on-rails-applications-on-heroku) for both the schema- and role-based approach.
 
-The [multishared](https://github.com/foodcoop-adam/foodsoft/tree/feature-group_order_ajax-adam/lib/foodsoft_multishared) plugin brings role-based multi-tenancy to foodsoft, adding a `scope` column to several models. This is far from polished, though.
+The [multishared](https://github.com/foodcoop-adam/foodsoft/tree/feature-group_order_ajax-adam/lib/foodsoft_multishared) plugin was an experiment to bring role-based multi-tenancy to foodsoft, adding a `scope` column to several models. This is far from polished, but worked. In practice, something like [Open Food Network](https://github.com/openfoodfoundation/openfoodnetwork) may be more suitable here.
 
 Role-based multi-tenancy prepares the way to
 * allow different foodcoops to work together, e.g. sharing orders;
