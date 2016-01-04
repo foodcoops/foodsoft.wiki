@@ -37,11 +37,11 @@ production:
 
 With this, visiting https://app.foodcoops.test/ will redirect to _Yummy Coop_'s Foodsoft at https://app.foodcoops.test/yummycoop/, while _Bread and Butter_'s Foodsoft is reachable at https://app.foodcoops.test/breand-and-butter/.
 
-### Rake tasks
+#### Rake tasks
 
 To run rake tasks for multiple coops - e.g. `rake db:migrate` after upgrading Foodsoft -, you can use `rake multicoops:run TASK=db:migrate` (or whatever task you want to run). Running a task for a single coop can be done using something like `rake multicoops:run_single FOODCOOP=yummycoop TASK=db:migrate:status`. Please note that you don't need to change your cronjobs (they run for all coops [by default](https://github.com/foodcoops/foodsoft/blob/master/config/schedule.rb)).
 
-### Shared database
+#### Shared database
 
 If you're running multiple foodcoops on a single server, Foodsoft's [shared database feature](https://github.com/foodcoops/foodsoft/wiki/Shared-database) may be interesting to you.
 
