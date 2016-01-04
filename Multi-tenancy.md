@@ -1,5 +1,42 @@
 [Foodsoft](https://github.com/foodcoops/foodsoft) has a multicoops feature, which allows different foodcoops to run on a single Foodsoft installation. This is generally called multi-tenancy. In the foodcoop configuration `config/app_config.yml` the multicoops feature can be enabled with the `multi_coop_install` parameter, giving each foodcoop its own configuration key.
 
+To illustrate this, here is an abridged `config/app_config.yml` showcasing how configuration works:
+
+```yaml
+default: &defaults
+  multi_coop_install: true   # need to set this to `true` for the multicoops feature
+  default_scope: yummycoop   # redirect to this coop when none is specified in the url
+  # other settings common to all coops, like the mailer configuration
+  protocol: https
+  host: app.foodcoops.test
+
+yummycoop:
+  # use defaults as a template, then override settings specific for this coop
+  <<: *defaults
+  name: Yummy Coop
+  homepage: http://yummycoop.test/
+  help_url: https://yummecoop.test/foodsoft-help/
+  # each coop needs to have its own database
+  database:
+    database: fs_yummycoop
+    username: fs_yummycoop
+    password: v3rys1cret  
+
+bread-and-butter:
+  <<: *defaults
+  name: Bread and Butter
+  database:
+    database: fs_breadbutter
+    username: fs_breadbutter
+    password: s0meth1ng3lse
+
+# environment setting needed for starting the webserver
+production:
+  <<: *defaults
+```
+
+With this, visiting https://app.foodcoops.test/ will redirect to _Yummy Coop_'s Foodsoft at https://app.foodcoops.test/yummycoop/, while _Bread and Butter_'s Foodsoft is reachable at https://app.foodcoops.test/breand-and-butter/.
+
 
 ## Different approaches
 
