@@ -6,6 +6,7 @@ Some features are only interesting for a number of foodcoops (like online paymen
 * [messages](https://github.com/foodcoops/foodsoft/tree/master/plugins/messages) - foodsoft's messaging system (enabled by default)
 * [current_orders](https://github.com/foodcoop-adam/foodsoft/tree/master/lib/foodsoft_current_orders) - new screens working on all "current" orders as if they were one.
 * [uservoice](https://github.com/foodcoops/foodsoft/tree/master/plugins/uservoice) - [Uservoice](https://uservoice.com) integration
+* [documents](https://github.com/foodcoops/foodsoft/tree/master/plugins/documents) - sharing files and documents
 
 ## External plugins
 
