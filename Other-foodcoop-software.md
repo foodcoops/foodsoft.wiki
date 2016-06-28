@@ -19,8 +19,6 @@ See also [food-dashboard](https://github.com/ouisharelabs/food-dashboard).
 [Sourceforge](http://sourceforge.net/projects/foodsoft/) |
 [fsf](http://directory.fsf.org/wiki/Foodsoft) |
 [ohloh](http://www.ohloh.net/p/foodsoft) |
-[ShareMe](http://shareme.com/details/foodsoft.html) |
 [software.informer](http://foodsoft.software.informer.com/) |
-[AB-archive](http://dev-foodcoops-net.ab-archive.net/software/foodsoft.html) |
 [cultivate.coop](http://cultivate.coop/wiki/Software) |
 [freecode](http://freecode.com/projects/foodsoft) | [trendradar](http://www.trendradar.org/de/case/foodsoft/)
