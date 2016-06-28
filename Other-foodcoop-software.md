@@ -23,4 +23,4 @@ See also [food-dashboard](https://github.com/ouisharelabs/food-dashboard).
 [software.informer](http://foodsoft.software.informer.com/) |
 [AB-archive](http://dev-foodcoops-net.ab-archive.net/software/foodsoft.html) |
 [cultivate.coop](http://cultivate.coop/wiki/Software) |
-[freecode](http://freecode.com/projects/foodsoft)
+[freecode](http://freecode.com/projects/foodsoft) | [trendradar](http://www.trendradar.org/de/case/foodsoft/)
