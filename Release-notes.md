@@ -1,4 +1,6 @@
 ## Foodsoft 4.5.0
+(28 June 2016)
+
 * Improve Docker setup. ([#399](https://github.com/foodcoops/foodsoft/issues/399))
 * Speedup generation of most PDFs ([#433](https://github.com/foodcoops/foodsoft/issues/433))
 * New plugin for working with current orders (closed but not finished) ([#373](https://github.com/foodcoops/foodsoft/issues/373))
