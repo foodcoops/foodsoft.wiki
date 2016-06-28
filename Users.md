@@ -148,6 +148,13 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
     <td></td>
     <td></td>
   </tr>
+  <tr>
+    <td>Coop Noded</td>
+    <td>Northern Israel</td>
+    <td>fcadam</td>
+    <td><a href="https://github.com/foodcoop-adam/foodsoft">adam</a></td>
+    <td></td>
+  </tr>
 </table>
 
 This is most probably not an exhaustive list.
