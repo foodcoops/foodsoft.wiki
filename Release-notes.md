@@ -1,3 +1,9 @@
+## Foodsoft 4.5.1
+(12 August 2016)
+
+* Fix adding articles in the delivery and receive screens ([d06a9e](https://github.com/foodcoops/foodsoft/commit/d06a9ed3f06d2cb282b7e7724d7b67812c410b61))
+* Fix overview of all wiki pages ([bd22da](https://github.com/foodcoops/foodsoft/commit/bd22da50a667e5fff515377711ac687435be8098))
+
 ## Foodsoft 4.5.0
 (28 June 2016)
 
