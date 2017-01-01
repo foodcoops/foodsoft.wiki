@@ -11,6 +11,7 @@ See also [food-dashboard](https://github.com/ouisharelabs/food-dashboard).
 * [Goodeggs](http://goodeggs.com/) - similar goal, pretty, not fully open source afaics.
 * [Open Food Network](https://github.com/openfoodfoundation/openfoodnetwork) - Spree based
 * [Natural FoodCoop](https://github.com/StrategicDevelopment/FoodCoop) - young and pretty open source project
+* [FoodCoopShop](https://github.com/foodcoopshop/foodcoopshop) - Austrian software solution for foodcoops
 
 ## Other
 
