@@ -86,7 +86,7 @@ Adding a new controller and view is easy - just create it in the plugin as you w
 ### Deface
 First add the dependency to your `foodsoft_sayhi.gemspec` file:
 ```ruby
-s.add_dependency "deface", "~> 1.0.0"
+s.add_dependency "deface", "~> 1.0"
 ```
 and `require "deface"` it in your plugin's "lib/foodsoft_sayhi.rb". Now you can add overrides as explained in the deface documentation. We like to use the deface DSL.
 
