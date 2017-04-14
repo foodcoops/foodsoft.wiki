@@ -1,5 +1,5 @@
 ## Foodsoft 4.5.2
-(pending)
+(14 April 2017)
 
 * The messages plugin can now receive replies by email when setup ([#459](https://github.com/foodcoops/foodsoft/pull/459))
 * Add _Copy_ button for settled orders ([#383](https://github.com/foodcoops/foodsoft/issues/383))
