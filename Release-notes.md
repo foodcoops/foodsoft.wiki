@@ -3,7 +3,7 @@
 
 * The messages plugin can now receive replies by email when setup ([#459](https://github.com/foodcoops/foodsoft/pull/459))
 * Add _Copy_ button for settled orders ([#383](https://github.com/foodcoops/foodsoft/issues/383))
-* Fix to not send messages to deleted users ([462](https://github.com/foodcoops/foodsoft/pull/462)
+* Fix to not send messages to deleted users ([462](https://github.com/foodcoops/foodsoft/pull/462))
 * Fix to allow adding an invoice to finished orders ([925727](https://github.com/foodcoops/foodsoft/commit/925727d3ae8122c50af0f8dfd5b2039f7eeb37a7))
 * Fix to make sure new periodic tasks aren't done ([#454](https://github.com/foodcoops/foodsoft/pull/454))
 * Fixes for several security vulnerabilities
