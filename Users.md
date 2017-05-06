@@ -164,6 +164,8 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
   </tr>
 </table>
 
+And there are many more at [foodcoops.at](https://foodcoops.at/)!
+
 This is most probably not an exhaustive list.
 
 In the past Foodsoft was also used by: <a href="http://www.voedselcollectief.nl/">Voedselcollectief Eindhoven</a>.
