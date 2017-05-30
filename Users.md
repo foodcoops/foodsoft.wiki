@@ -37,13 +37,6 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
     <td></td>
   </tr>
   <tr>
-    <td><a href="http://foodanger.de">Foodanger</a></td>
-    <td>Pommelsbrunn, DE</td>
-    <td>foodcoops</td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
     <td><a href="http://www.foodcoopamsterdam.nl/">FoodCoop Amsterdam</a></td>
     <td>Amsterdam, NL</td>
     <td>fcadam</td>
@@ -102,12 +95,12 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
   <tr>
     <td><a href="http://www.speis.org/">d'speis</a></td>
     <td>Vienna, AT</td>
-    <td>foodcoops</td>
+    <td>fc.at</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
-    <td><a href="http://foodkoop.spektral.at/">Krautkoopf</a></td>
+    <td><a href="http://krautkoopf.at/">Krautkoopf</a></td>
     <td>Graz, AT</td>
     <td>foodcoops</td>
     <td></td>
@@ -154,6 +147,13 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
     <td>self</td>
     <td>old version</td>
     <td>(ended)</td>
+  </tr>
+  <tr>
+    <td><a href="http://foodanger.de">Foodanger</a></td>
+    <td>Pommelsbrunn, DE</td>
+    <td>foodcoops</td>
+    <td></td>
+    <td>(site gone)</td>
   </tr>
   <tr>
     <td><a href="https://www.foodcoop-sb.de/">Foodcoop Saarbrücken</a></td>
