@@ -162,6 +162,20 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
     <td></td>
     <td>(site gone)</td>
   </tr>
+  <tr>
+    <td>Radieschen</td>
+    <td>Halle, DE</td>
+    <td>foodcoops</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Schalottchen</td>
+    <td>Halle, DE</td>
+    <td>foodcoops</td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>
 
 And there are many more at [foodcoops.at](https://foodcoops.at/)!
