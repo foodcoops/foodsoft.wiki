@@ -10,13 +10,12 @@ Interested to see [[who's using|Users]] Foodsoft?
 
 ***
 
-* [[For foodcoops]] - start here if you're a foodcoop or want to start one
+* [Get going](https://foodcoops.github.io/foodsoft-hosting/) using Foodsoft
 * [[Developing Guidelines]]
 * [[Translation]] and how we manage that.
 * [[Plugins]]
 * [[Deployment notes]]
-* Who is actually using foodsoft - [[Users]] (includes info about forks)
-* Notes on: [[security notes]], [[form autocompletion]], [[multi-tenancy]], [[other foodcoop software]]
+* Notes on: [supplier/article design](https://github.com/foodcoop-adam/foodcoop-adam.github.io/blob/developer-docs/design_diagrams/foodsoft_article_relation_current_v3.pdf), [full domain model](https://github.com/foodcoop-adam/foodcoop-adam.github.io/blob/developer-docs/design_diagrams/201404-generated_erd_v3.pdf), [[security notes]], [[form autocompletion]], [[multi-tenancy]], [[other foodcoop software]]
 * Perhaps there is more, please see [Pages](https://github.com/foodcoops/foodsoft/wiki/_pages).
 
 We are using mailing-lists to communicate:
