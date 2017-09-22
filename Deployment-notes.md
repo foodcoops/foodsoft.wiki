@@ -1,14 +1,25 @@
-To run Foodsoft on a virtual machine, you can use the [Turnkey Linux Foodsoft appliance](http://www.turnkeylinux.org/foodsoft) ([install help](http://www.turnkeylinux.org/docs/installation-appliances-virtualbox)). [Using Docker](https://github.com/foodcoops/foodsoft/blob/master/doc/SETUP_DOCKER.md) is also a possibility, but this has been used mostly for development.
+As the [production docs](https://github.com/foodcoops/foodsoft/blob/master/doc/SETUP_PRODUCTION.md) mention, documentation is not very abundant. This wiki page gives some pointers.
 
-You can also deploy the Foodsoft code to an existing machine, which is explained in [setup production](https://github.com/foodcoops/foodsoft/blob/master/doc/SETUP_PRODUCTION.md) and [deployment](https://github.com/foodcoops/foodsoft/blob/master/doc/DEPLOYMENT.md) (using Capistrano). It's a start. There also an [ansible role](https://github.com/debops-contrib/ansible-foodsoft).
+If you'd like to run Foodsoft in production, you most likely want to start a food cooperative or are already part of one. You've seen Foodsoft, and are ready to start using it. [Read about the options](https://foodcoops.github.io/foodsoft-hosting/). This page is about running Foodsoft yourself.
 
-See also foodcoop-adam's [deployment notes](https://github.com/foodcoop-adam/foodsoft/wiki/Deployment).
+Some different options are discussed here, then there are some general remarks to think about.
 
-Hosting environment
--------------------
-* [mod_passenger](http://phusionpassenger.com/) is often used, with [RVM](http://rvm.io/) (foodcoop-adam's [install guide](https://github.com/foodcoop-adam/foodsoft/wiki/Deployment))
-* On Dreamhost, [this may be useful](http://blog.micahchalmer.net/blog/2012/dreamhost-shared-hosting-rbenv)
+## Docker
 
-Sending mail
-------------
+This is currently the recommended deployment method. We're working on getting the [`Dockerfile`](https://github.com/foodcoops/foodsoft/blob/master/Dockerfile) fully ready. You can also learn from the [foodcoops.net setup](https://github.com/foodcoops/foodcoops.net) that is currently being setup (work in progress, though).
+
+Foodsoft's [`SETUP_DOCKER`](https://github.com/foodcoops/foodsoft/blob/master/doc/SETUP_DOCKER.md) document  may also be interesting, though that is focused on a development setup (currently not fully up-to-date).
+
+## Shared and dedicated hosting
+
+Foodsoft is also being run on a webserver without a virtual machine. This could be on a shared host (like Dreamhost, [like this](http://blog.micahchalmer.net/blog/2012/dreamhost-shared-hosting-rbenv)), or a dedicated physical or virtual server. A good option is [Passenger](http://phusionpassenger.com/) with [RVM](http://rvm.io/) (see, for example, foodcoop-adam's [install guide](https://github.com/foodcoop-adam/foodsoft/wiki/Deployment))
+
+There also an [ansible role](https://github.com/debops-contrib/ansible-foodsoft) if you need automated setup.
+
+## Turnkey Linux Foodsoft appliance
+
+To run Foodsoft on a virtual machine, you can use the [Turnkey Linux Foodsoft appliance](http://www.turnkeylinux.org/foodsoft) ([install help](http://www.turnkeylinux.org/docs/installation-appliances-virtualbox)). This is relatively easy, but currently only provides an older version of Foodsoft.
+
+## On sending mail
+
 Foodsoft needs to send emails (at the very least, to reset passwords). With all the spam-combat-techniques, it can be challenging to run your own internet-facing mail server, it may be easier to use your internet access/service provider's (or Google, if you use GMail). [Read more here](http://foodsoft.51229.x6.nabble.com/Re-VM-appliance-I-can-download-td863i20.html#a900).
