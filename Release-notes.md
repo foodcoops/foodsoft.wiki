@@ -14,6 +14,7 @@
 * Better support for running Foodsoft in a sub-path ([#500](https://github.com/foodcoops/foodsoft/pull/500))
 * Sort workgroup tasks by name ([#487](https://github.com/foodcoops/foodsoft/pull/487))
 * Allow plugins to create links to financial transactions ([#517](https://github.com/foodcoops/foodsoft/pull/517))
+* The license has been changed to AGPL ([#513](https://github.com/foodcoops/foodsoft/pull/513)).
 * Fix foodcoop price calculation when changed in database ([#506](https://github.com/foodcoops/foodsoft/pull/506))
 * Fix to notify users of tasks ([#494](https://github.com/foodcoops/foodsoft/pull/494))
 * Fix to not show deleted users in forms ([#486](https://github.com/foodcoops/foodsoft/pull/486))
