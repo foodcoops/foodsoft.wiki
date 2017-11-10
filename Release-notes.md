@@ -1,19 +1,26 @@
 ## Foodsoft 4.6
-(expected for end of 2017)
+(10 November 2017)
 
+* Foodsoft can now be used in the Spanish language ([3b18dc](https://github.com/foodcoops/foodsoft/commit/3b18dc75325a4a7d504dccbb29bf103af7cf72d2))
 * A [Docker image](https://hub.docker.com/r/foodcoops/foodsoft/) for production use ([#482](https://github.com/foodcoops/foodsoft/pull/482), [#497](https://github.com/foodcoops/foodsoft/pull/497))
 * Allow to send order PDF automatically on specified closing time ([#488](https://github.com/foodcoops/foodsoft/pull/488), [#495](https://github.com/foodcoops/foodsoft/pull/495), [#515](https://github.com/foodcoops/foodsoft/pull/515))
 * The [documents plugin](https://github.com/foodcoops/foodsoft/blob/master/plugins/documents/README.md) is now included by default ([#514](https://github.com/foodcoops/foodsoft/pull/514))
 * A [new plugin](https://github.com/foodcoops/foodsoft/blob/master/plugins/discourse/README.md) to integrate login with [Discourse](https://www.discourse.org/) forum software ([#478](https://github.com/foodcoops/foodsoft/pull/478), [#502](https://github.com/foodcoops/foodsoft/pull/502))
 * Improved user-interface for selecting who to send a message to ([#506](https://github.com/foodcoops/foodsoft/pull/506))
+* You can now create a wiki page called `Dashboard` to show on top of the dashboard ([#519](https://github.com/foodcoops/foodsoft/pull/519).
+* A new view for showing unpaid invoices ([#520](https://github.com/foodcoops/foodsoft/pull/520))
+* User, supplier, ordergroups and invoices can now receive custom fields in the app configuration ([#516](https://github.com/foodcoops/foodsoft/pull/516))
 * Cleaner message replies when received by email ([#504](https://github.com/foodcoops/foodsoft/pull/504))
 * Better support for running Foodsoft in a sub-path ([#500](https://github.com/foodcoops/foodsoft/pull/500))
 * Sort workgroup tasks by name ([#487](https://github.com/foodcoops/foodsoft/pull/487))
+* Allow plugins to create links to financial transactions ([#517](https://github.com/foodcoops/foodsoft/pull/517))
 * Fix foodcoop price calculation when changed in database ([#506](https://github.com/foodcoops/foodsoft/pull/506))
 * Fix to notify users of tasks ([#494](https://github.com/foodcoops/foodsoft/pull/494))
 * Fix to not show deleted users in forms ([#486](https://github.com/foodcoops/foodsoft/pull/486))
 * Fix to include stock articles in groups document ([#478](https://github.com/foodcoops/foodsoft/pull/478))
 * ...
+
+Please note that support for deployment with Capistrano has been removed ([#491](https://github.com/foodcoops/foodsoft/issues/491)).
 
 ## Foodsoft 4.5.2
 (14 April 2017)
