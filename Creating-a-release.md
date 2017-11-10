@@ -15,11 +15,12 @@
   * Merge in last localeapp changes (review them) and commit with message "_localeapp roundtrip_"
   * Make sure tests are ok (Travis CI)
   * Finalise release notes and update[`CHANGELOG.md`](https://github.com/foodcoops/foodsoft/blob/master/CHANGELOG.md)
-  * Bump [`VERSION`](https://github.com/foodcoops/foodsoft/blob/master/VERSION)
+  * Bump [`VERSION`](https://github.com/foodcoops/foodsoft/blob/master/VERSION) (use `X.Y.Z` version number)
   * Commit with message "_Bumped new version: X.Y.Z_"
   * Tag `vX.Y.Z`
   * Update tag `latest-release` (for download links)
   * Bump VERSION file to `vX.Y.99`, commit with message "_continue development after release_" to `master`.
+  * Check tags `latest-release`, `X.Y.Z` and `X.Y` are building on [Docker](https://hub.docker.com/r/foodcoops/foodsoft/builds/)
 * Announce
   * on mailing-list foodsoft-announce@
   * on [Twitter](https://twitter.com/foodsoftdev)
