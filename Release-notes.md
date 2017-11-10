@@ -1,7 +1,7 @@
 ## Foodsoft 4.6
 (10 November 2017)
 
-* Foodsoft can now be used in the Spanish language ([3b18dc](https://github.com/foodcoops/foodsoft/commit/3b18dc75325a4a7d504dccbb29bf103af7cf72d2))
+* Foodsoft can now be used in the Spanish language ([3b18dc](https://github.com/foodcoops/foodsoft/commit/3b18dc75325a4a7d504dccbb29bf103af7cf72d2), [#525](https://github.com/foodcoops/foodsoft/pull/525))
 * A [Docker image](https://hub.docker.com/r/foodcoops/foodsoft/) for production use ([#482](https://github.com/foodcoops/foodsoft/pull/482), [#497](https://github.com/foodcoops/foodsoft/pull/497))
 * Allow to send order PDF automatically on specified closing time ([#488](https://github.com/foodcoops/foodsoft/pull/488), [#495](https://github.com/foodcoops/foodsoft/pull/495), [#515](https://github.com/foodcoops/foodsoft/pull/515))
 * The [documents plugin](https://github.com/foodcoops/foodsoft/blob/master/plugins/documents/README.md) is now included by default ([#514](https://github.com/foodcoops/foodsoft/pull/514))
@@ -18,7 +18,6 @@
 * Fix to notify users of tasks ([#494](https://github.com/foodcoops/foodsoft/pull/494))
 * Fix to not show deleted users in forms ([#486](https://github.com/foodcoops/foodsoft/pull/486))
 * Fix to include stock articles in groups document ([#478](https://github.com/foodcoops/foodsoft/pull/478))
-* ...
 
 Please note that support for deployment with Capistrano has been removed ([#491](https://github.com/foodcoops/foodsoft/issues/491)).
 
