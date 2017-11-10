@@ -7,7 +7,7 @@
 * The [documents plugin](https://github.com/foodcoops/foodsoft/blob/master/plugins/documents/README.md) is now included by default ([#514](https://github.com/foodcoops/foodsoft/pull/514))
 * A [new plugin](https://github.com/foodcoops/foodsoft/blob/master/plugins/discourse/README.md) to integrate login with [Discourse](https://www.discourse.org/) forum software ([#478](https://github.com/foodcoops/foodsoft/pull/478), [#502](https://github.com/foodcoops/foodsoft/pull/502))
 * Improved user-interface for selecting who to send a message to ([#506](https://github.com/foodcoops/foodsoft/pull/506))
-* You can now create a wiki page called `Dashboard` to show on top of the dashboard ([#519](https://github.com/foodcoops/foodsoft/pull/519).
+* You can now create a wiki page called _Dashboard_ to show on top of the dashboard ([#519](https://github.com/foodcoops/foodsoft/pull/519))
 * A new view for showing unpaid invoices ([#520](https://github.com/foodcoops/foodsoft/pull/520))
 * User, supplier, ordergroups and invoices can now receive custom fields in the app configuration ([#516](https://github.com/foodcoops/foodsoft/pull/516))
 * Cleaner message replies when received by email ([#504](https://github.com/foodcoops/foodsoft/pull/504))
