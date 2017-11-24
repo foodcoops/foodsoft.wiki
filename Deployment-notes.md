@@ -6,9 +6,7 @@ Some different options are discussed here, then there are some general remarks t
 
 ## Docker
 
-This is currently the recommended deployment method. We're working on getting the [`Dockerfile`](https://github.com/foodcoops/foodsoft/blob/master/Dockerfile) fully ready. You can also learn from the [foodcoops.net setup](https://github.com/foodcoops/foodcoops.net) that is currently being setup (work in progress, though).
-
-Foodsoft's [`SETUP_DOCKER`](https://github.com/foodcoops/foodsoft/blob/master/doc/SETUP_DOCKER.md) document  may also be interesting, though that is focused on a development setup (currently not fully up-to-date).
+This is currently the recommended deployment method. Foodsoft's [`SETUP_DOCKER`](https://github.com/foodcoops/foodsoft/blob/master/doc/SETUP_DOCKER.md) document explains the details. You can also learn from the [foodcoops.net setup](https://github.com/foodcoops/foodcoops.net) that is currently being setup (work in progress, though).
 
 ## Shared and dedicated hosting
 
