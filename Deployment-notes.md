@@ -21,3 +21,5 @@ To run Foodsoft on a virtual machine, you can use the [Turnkey Linux Foodsoft ap
 ## On sending mail
 
 Foodsoft needs to send emails (at the very least, to reset passwords). With all the spam-combat-techniques, it can be challenging to run your own internet-facing mail server, it may be easier to use your internet access/service provider's (or Google, if you use GMail). [Read more here](http://foodsoft.51229.x6.nabble.com/Re-VM-appliance-I-can-download-td863i20.html#a900).
+
+## [Howto](https://github.com/foodcoops/foodsoft/wiki/FoodSoft-auf-Uberspace-installieren) deploy the Foodsoft on a german shared webhosting service
