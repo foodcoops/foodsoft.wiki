@@ -5,7 +5,7 @@ When you're a member of a foodcoop that uses Foodsoft, your first contact point 
 
 ## Foodcoop groups
 When you're using Foodsoft in your foodcoop, or interested to do so, you can read more at:
-* How to get started - [[for foodcoops|For foodcoops]]
+* How to get started: see [hosting](https://foodcoops.github.io/foodsoft-hosting/)
 * User documentation: [[German|Doku]], [English&Dutch for foodcoop-adam's version](http://foodcoop-adam.github.io/)
 * Read more about the [[shared database]]
 * [[Usage notes]]
