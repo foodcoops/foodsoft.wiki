@@ -6,7 +6,7 @@ Some different options are discussed here, then there are some general remarks t
 
 ## Docker
 
-This is currently the recommended deployment method. Foodsoft's [`SETUP_DOCKER`](https://github.com/foodcoops/foodsoft/blob/master/doc/SETUP_DOCKER.md) document explains the details. You can also learn from the [foodcoops.net setup](https://github.com/foodcoops/foodcoops.net) and [preliminary vokomokum setup](https://github.com/vokomokum/vkmk-deploy).
+This is currently the recommended deployment method. Foodsoft's [`SETUP_PRODUCTION`](https://github.com/foodcoops/foodsoft/blob/master/doc/SETUP_PRODUCTION.md) document explains the details. You can also learn from the [foodcoops.net setup](https://github.com/foodcoops/foodcoops.net) and [preliminary vokomokum setup](https://github.com/vokomokum/vkmk-deploy).
 
 ## Shared and dedicated hosting
 
