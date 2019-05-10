@@ -5,7 +5,7 @@ Adapting software for multiple languages consists of three areas:
 2. **Localisation** (l10n) - supporting different number formats, currencies, date representations, etc.
 
 ## Translators
-You can work on translations using [crowdin](http://www.crowdin.com/) in [the foodsoft project](https://crowdin.com/project/foodsoft) ([sign up](https://crowdin.com/join) to edit). Translation updates can be [seen directly here](https://app.foodcoops.net/latest/demo/login?locale=ach) with an account, and they can also be edited in-place ([in-context localization](https://crowdin.com/page/in-context-localization). (Note that you may need to disable some tracking protection for login to work here, sorry for that.)
+You can work on translations using [crowdin](http://www.crowdin.com/) in [the foodsoft project](https://crowdin.com/project/foodsoft) ([sign up](https://crowdin.com/join) to edit). Translation updates can be [seen directly here](https://app.foodcoops.net/latest/demo/login?locale=ach) with an account, and they can also be edited in-place ([in-context localization](https://crowdin.com/page/in-context-localization)). (Note that you may need to disable some tracking protection for login to work here, sorry for that.)
 
 Translating software can be tricky, as texts are often very short, sometimes with an unclear context. Please read the [translation notes](Translation-notes), and feel free to add to them.
 
