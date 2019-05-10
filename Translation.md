@@ -5,21 +5,18 @@ Adapting software for multiple languages consists of three areas:
 2. **Localisation** (l10n) - supporting different number formats, currencies, date representations, etc.
 
 ## Translators
-You can work on translations using [localeapp](http://www.localeapp.com/) in [project 4867](http://www.localeapp.com/projects/4867) ([sign up](http://www.localeapp.com/users/sign_up) to edit). Translation updates from localeapp used to become almost immediately visible on a special foodsoft installation, but not at this time. Changing the language is possible in the user profile, but also by appending `?locale=hu` (or whatever your two-letter language code is) to the url.
+You can work on translations using [crowdin](http://www.crowdin.com/) in [the foodsoft project](https://crowdin.com/project/foodsoft) ([sign up](https://crowdin.com/join) to edit). Translation updates can be [seen directly here](https://app.foodcoops.net/latest/demo/login?locale=ach) with an account, and they can also be edited in-place ([in-context localization](https://crowdin.com/page/in-context-localization). (Note that you may need to disable some tracking protection for login to work here, sorry for that.)
 
 Translating software can be tricky, as texts are often very short, sometimes with an unclear context. Please read the [translation notes](Translation-notes), and feel free to add to them.
 
 ## Developers
-Translations live in the files `config/locales/:lang.yml`. For some hints on moving from texts in templates to internationalized texts, please see [translating templates](Translating-Templates).
+**note** we've recently moved from localeapp to crowdin, this section is a work in progress.
 
-When adding a translation, please add them to localeapp too. This can be done by adding the keys manually (using `localeapp` or the web interface), or re-importing the whole file (but DO CHECK that you don't overwrite updated translations in localeapp!!!). Then pull changes so that the files contain what is returned from localeapp, which may have different whitespace and such than your edit. We'd like to keep it clean.
+Translations live in the files `config/locales/:lang.yml`. and plugins have their own counterparts. For some hints on moving from texts in templates to internationalized texts, please see [translating templates](Translating-Templates).
 
-We're discussing about details on doing that [on our mailing list](http://foodsoft.51229.x6.nabble.com/Workflow-of-translations-if-adding-text-to-views-td58.html). **TODO** this need to be smoothed out in a no-fail step-by-step flow
+When adding a new string, it should appear in crowdin as well (if not, we may need to change some settings). When translations are added in the the source, they probably need to be imported in crowdin as well. This can be done by adding the keys manually (using the crowdin web interface), or re-importing the whole file (but DO CHECK that you don't overwrite updated translations!!). Then pull changes so that the files contain what is returned from crowdin, which may have different whitespace and such than your edit. We'd like to keep it clean.
 
-## Foodsoft translation instance
-**This section is outdated.** If we want this again, let's add it to the [foodcoops.net setup](https://github.com/foodcoops/foodcoops.net/).
-
-To aid translators, a foodsoft instance for translators is setup on [heroku](http://www.heroku.com/). At the moment this needs to be updated manually. From a clean tree, run `LOCALEAPP_KEY=1234567890abcdef script/heroku_deploy`. After some time, the instance is created/upated. See [script/heroku_deploy](https://github.com/foodcoops/foodsoft/blob/master/script/heroku_deploy) more more variables that can be set.
+In the past, we've discussed about our previous workflow using localeapp [on our mailing list](http://foodsoft.51229.x6.nabble.com/Workflow-of-translations-if-adding-text-to-views-td58.html).
 
 ## Related links
 * Issues: [#84](https://github.com/foodcoops/foodsoft/issues/84) on i18n and English, [#31](https://github.com/foodcoops/foodsoft-archive/issues/31) on cleaning i18n [foodcoop-adam#1](https://github.com/foodcoop-adam/foodsoft/issues/1) on Dutch
