@@ -24,7 +24,7 @@ The rows shown here are examples. When there is an "x" in the first column, the 
 
 You should double-check if the decimal separator of your choice (example: 1.5&nbsp;l vs. 1,5&nbsp;l) is correctly handled.
 
-See also the well readable [implementation in sharedlists][foodsoft-format-implementation-sharedlists] or [in foodsoft][foodsoft-format-implementation-foodsoft].
+See also the [implementation in sharedlists][foodsoft-format-implementation-sharedlists] or [in foodsoft][foodsoft-format-implementation-foodsoft].
 
 ## Other formats
 
