@@ -1,4 +1,4 @@
-The [[SharedDatabase|shared database]] supports [several file formats][sharedlists-formats] for automatic article synchronization via FTP or e-mail. Alternatively, the foodsoft [can parse][foodsoft-format-implementation-foodsoft] manually uploaded article lists from files that match the foodsoft format.
+The [[SharedDatabase|shared database]] supports [several file formats][sharedlists-formats] for automatic article synchronization via FTP or e-mail. Alternatively, the foodsoft [can parse][foodsoft-format-implementation-foodsoft] manually uploaded article lists from files that match the [foodsoft format](#user-content-format-foodsoft).
 
 [sharedlists-formats]: https://github.com/foodcoops/sharedlists/blob/master/lib/article_import.rb#L8 
 [foodsoft-format-implementation-foodsoft]: https://github.com/foodcoops/foodsoft/blob/master/lib/foodsoft_file.rb#L4
