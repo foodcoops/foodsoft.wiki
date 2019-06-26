@@ -6,7 +6,6 @@ See also [food-dashboard](https://github.com/ouisharelabs/food-dashboard).
 
 ## Ordering & more
 * List at [cultivate.coop](http://cultivate.coop/wiki/Software).
-* [Foodsoft (Potsdam)](https://github.com/foodcoop/foodsoft) - same name but different.
 * [Foodclub](https://foodclub.org/) - seemingly powerful but complex interface.
 * [Goodeggs](http://goodeggs.com/) - similar goal, pretty, not fully open source afaics.
 * [Open Food Network](https://github.com/openfoodfoundation/openfoodnetwork) - Spree based
