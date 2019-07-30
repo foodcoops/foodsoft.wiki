@@ -8,6 +8,10 @@ Some different options are discussed here, then there are some general remarks t
 
 This is currently the recommended deployment method. Foodsoft's [`SETUP_PRODUCTION`](https://github.com/foodcoops/foodsoft/blob/master/doc/SETUP_PRODUCTION.md) document explains the details. You can also learn from the [foodcoops.net setup](https://github.com/foodcoops/foodcoops.net) and [preliminary vokomokum setup](https://github.com/vokomokum/vkmk-deploy).
 
+## YunoHost
+
+A [YunoHost](https://yunohost.org/) package is being maintained and available for use. YunoHost is a project that works to make self-hosting more accessible. Please learn more about this package over at [the repository](https://github.com/YunoHost-Apps/foodsoft_ynh) and the [forum thread](https://forum.yunohost.org/t/community-app-foodsoft-software-to-manage-a-non-profit-food-coop/8615).
+
 ## Shared and dedicated hosting
 
 Foodsoft is also being run on a webserver without a virtual machine. This could be on a shared host (like Dreamhost, [like this](http://blog.micahchalmer.net/blog/2012/dreamhost-shared-hosting-rbenv)), or a dedicated physical or virtual server. A good option is [Passenger](http://phusionpassenger.com/) with [RVM](http://rvm.io/) (see, for example, foodcoop-adam's [install guide](https://github.com/foodcoop-adam/foodsoft/wiki/Deployment))
