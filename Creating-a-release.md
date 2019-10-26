@@ -6,7 +6,8 @@
   * Pick release date (and update milestone)
 * Communicate to mailing-list foodsoft-dev@
   * Timeline
-  * Invite translators (and make sure Crowdin is up-to-date, `crowdin upload -b master --tree`)
+  * Invite translators
+    (and make sure Crowdin is up-to-date, `crowdin upload -b master --tree`)
   * Invite testers
   * Ask if there are important things to include in the release notes
 * Merge, test, check, double check
