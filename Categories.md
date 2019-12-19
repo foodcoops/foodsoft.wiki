@@ -9,6 +9,7 @@
 * Codex Alimentarius' [Classification of Foods and Animal Feeds (pdf)](http://www.codexalimentarius.org/download/standards/41/CXA_004_1993e.pdf) (from [list](http://www.codexalimentarius.org/standards/list-of-standards/en/?provide=standards&orderField=fullReference&sort=asc&num1=CAC/MISC))
 * Dutch general list of products: [NEVO tabel](http://nevo-online.rivm.nl/) (also includes nutritional info)
 * [OpenFoodFacts taxonomies](http://en.wiki.openfoodfacts.org/Global_taxonomies)
+* [Amazon categorization rules (2010)](https://images-na.ssl-images-amazon.com/images/G/01/rainier/help/icg/grocery_item_classification_guide.html#dc_grocery_fruits-and-vegetables)
 
 ----
 
