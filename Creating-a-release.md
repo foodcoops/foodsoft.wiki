@@ -7,13 +7,13 @@
 * Communicate to mailing-list foodsoft-dev@
   * Timeline
   * Invite translators
-    (and make sure Crowdin is up-to-date, `crowdin upload -b master --tree`)
+    (and make sure Crowdin is up-to-date - should be automatic, but if not: `crowdin upload -b master --tree`)
   * Invite testers
   * Ask if there are important things to include in the release notes
 * Merge, test, check, double check
   * Start writing [[release notes]]
 * At release date
-  * Make sure translations are up-to-date in the source tree (run `bin/crowdin-pull`)
+  * Merge any new translations in the source tree (run `script/crowdin-pull`, commit changes but not new files)
   * Make sure tests are ok (Travis CI)
   * Finalise release notes and update[`CHANGELOG.md`](https://github.com/foodcoops/foodsoft/blob/master/CHANGELOG.md)
   * Bump [`VERSION`](https://github.com/foodcoops/foodsoft/blob/master/VERSION) (use `X.Y.Z` version number)
