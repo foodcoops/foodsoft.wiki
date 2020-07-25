@@ -1,3 +1,35 @@
+## Foodsoft 4.7
+(upcoming)
+
+* Add download for articles
+* Add search to balancing page (#651)
+* Fix to not allow changes to settled orders (#614)
+* Fix to improve ordering on smaller screens (#668)
+* Fix to not show deleted shared suppliers
+* Fix for anchor links in wiki
+* Fix to show private messages in index pages (#106)
+* Fix to only show started orders in member ordering
+* Allow to copy articles (#541)
+* Allow making public messages private (#625)
+* Allow reverting financial transactions ([ff76fa](https://github.com/foodcoops/foodsoft/commit/ff76fa60c037dc5f5f69ee18f7677c5a723466d5))
+* Send mails to suppliers in the default language
+* Do not show deleted users as group members (#587)
+* Show associated group when sending messages (#559)
+* CSV download for ordergroups ([71fd6f](https://github.com/foodcoops/foodsoft/commit/71fd6f2a244566f97af7982cb170abdba4d12283))
+* Speedup sync ([#610](https://github.com/foodcoops/foodsoft/pull/610))
+* Improve usability when ordering ([#552](https://github.com/foodcoops/foodsoft/pull/552))
+* Show the sitemap on the Wiki index
+* Better support for a pickup day, including PDFs with all orders and a pickups role
+* Add financial types and classes (TODO shortly explain what it is used for)
+* Add bank accounts, including importing transactions
+* Add financial links (TODO shortly explain what it is used for)
+* Allow creating transactions for ordergroups with a custom field ([a3defc](https://github.com/foodcoops/foodsoft/commit/a3defc54632f77ae4349370b0c0f1793c47df942))
+* Add polls plugins
+* Folders for the documents plugins ([dc94e9](https://github.com/foodcoops/foodsoft/commit/dc94e9813811cc9eb7d9b7a29a6eac93a37c293d))
+* Allow moving of documents
+* New printer job queue plugin, to easily print documents from within Foodsoft
+* Initial work an API, so that external applications can work with Foodsoft
+
 ## Foodsoft 4.6
 (10 November 2017)
 
