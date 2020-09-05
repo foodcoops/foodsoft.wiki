@@ -24,8 +24,9 @@
 * Add bank accounts, including importing transactions
 * Add financial links (TODO shortly explain what it is used for)
 * Allow creating transactions for ordergroups with a custom field ([a3defc](https://github.com/foodcoops/foodsoft/commit/a3defc54632f77ae4349370b0c0f1793c47df942))
-* Add polls plugins
-* Folders for the documents plugins ([dc94e9](https://github.com/foodcoops/foodsoft/commit/dc94e9813811cc9eb7d9b7a29a6eac93a37c293d))
+* Allow more than 20 page versions in the wiki
+* Add polls plugin
+* Folders for the documents plugin ([dc94e9](https://github.com/foodcoops/foodsoft/commit/dc94e9813811cc9eb7d9b7a29a6eac93a37c293d))
 * Allow moving of documents
 * New printer job queue plugin, to easily print documents from within Foodsoft
 * Initial work an API, so that external applications can work with Foodsoft
