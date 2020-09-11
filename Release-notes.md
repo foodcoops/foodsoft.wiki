@@ -20,6 +20,7 @@
 * Improve usability when ordering ([#552](https://github.com/foodcoops/foodsoft/pull/552))
 * Show the sitemap on the Wiki index
 * Better support for a pickup day, including PDFs with all orders and a pickups role
+* Add transport costs per order, which can be distributed over members
 * Add financial types and classes (TODO shortly explain what it is used for)
 * Add bank accounts, including importing transactions
 * Add financial links (TODO shortly explain what it is used for)
