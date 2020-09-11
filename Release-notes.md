@@ -1,5 +1,8 @@
-## Foodsoft 4.7
+## Foodsoft 4.8
 (upcoming)
+
+## Foodsoft 4.7.0
+(11 September 2020)
 
 * Add download for articles
 * Add search to balancing page (#651)
