@@ -11,7 +11,7 @@
   * Invite testers
   * Ask if there are important things to include in the release notes
 * Merge, test, check, double check
-  * Start writing [[release notes]]
+* Start writing [[release notes]]
 * At release date
   * Merge any new translations in the source tree (run `script/crowdin-pull`, commit changes but not new files)
   * Make sure tests are ok (GitHub actions)
