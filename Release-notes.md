@@ -1,6 +1,12 @@
 ## Foodsoft 4.8
 (upcoming)
 
+## Foodsoft 4.7.2
+(upcoming)
+
+To be reviewed:
+* Fix setting the ArticlePrice only for one order ([#778](https://github.com/foodcoops/foodsoft/pull/778))
+
 ## Foodsoft 4.7.1
 (upcoming)
 
@@ -10,10 +16,6 @@
 * Move from Travis CI to GitHub Actions ([9b092ee](https://github.com/foodcoops/foodsoft/commit/9b092ee362df8a46854d8dc42125963f86dadf2f))
 * Fix database seeds ([#774](https://github.com/foodcoops/foodsoft/issues/774))
 * Fix searching in external database ([4043433](https://github.com/foodcoops/foodsoft/commit/4043433539f34b880bec8826d2f29f9137412ef4))
-
-To be reviewed:
-* Fix setting the ArticlePrice only for one order ([#778](https://github.com/foodcoops/foodsoft/pull/778))
-
 
 ## Foodsoft 4.7.0
 (11 September 2020)
