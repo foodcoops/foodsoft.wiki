@@ -4,6 +4,8 @@
 ## Foodsoft 4.7.2
 (upcoming)
 
+* Improve isolation of multi-coop installs ([b22dda4](https://github.com/foodcoops/foodsoft/commit/b22dda4638570d202944c0dcd11c0dae434cacff))
+
 To be reviewed:
 * Fix setting the ArticlePrice only for one order ([#778](https://github.com/foodcoops/foodsoft/pull/778))
 
