@@ -18,6 +18,7 @@
   * Finalise release notes and update[`CHANGELOG.md`](https://github.com/foodcoops/foodsoft/blob/master/CHANGELOG.md)
   * Bump [`VERSION`](https://github.com/foodcoops/foodsoft/blob/master/VERSION) (use `X.Y.Z` version number)
   * Commit with message "_Bumped new version: X.Y.Z_"
+  * Optionally, tag `vX.Y.Z-rc[0-9]*` if you would like to test the release candidate with [Docker](https://hub.docker.com/r/foodcoops/foodsoft/builds/).
   * Tag `vX.Y.Z`
   * Update tag `latest-release` (for download links)
   * Bump VERSION file to `vX.Y.99`, commit with message "_continue development after release_" to `master`.
