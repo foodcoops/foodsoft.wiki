@@ -21,6 +21,7 @@
   * Optionally, tag `vX.Y.Z-rc[0-9]*` if you would like to test the release candidate with [Docker](https://hub.docker.com/r/foodcoops/foodsoft/builds/).
   * Tag `vX.Y.Z`
   * Update tag `latest-release` (for download links)
+  * Remove the image that is tagged with the obsolete `release-latest` tag (see foodcoops/foodsoft#796). Afterwards, remove this note.
   * Bump VERSION file to `vX.Y.99`, commit with message "_continue development after release_" to `master`.
   * Check tags `latest-release`, `X.Y.Z` and `X.Y` are building on [Docker](https://hub.docker.com/r/foodcoops/foodsoft/builds/)
 * Announce
