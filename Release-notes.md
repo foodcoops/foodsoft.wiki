@@ -1,6 +1,8 @@
 ## Foodsoft 4.8
 (upcoming)
 
+Please note that some attachments may now start to be stored in `storage/`. When making a backup or transferring data from one host to another, please make sure to include this. Note that when using Docker, a named volume will be created, unless you mount another volume at `/usr/src/app/storage`.
+
 ## Foodsoft 4.7.2
 (upcoming)
 
