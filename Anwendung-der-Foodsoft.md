@@ -35,13 +35,15 @@ Das Dashboard, also die Seite, die dir nach dem Login angezeigt wird, und die ü
 
 Je nach Breite deines Displays bzw. Browser-Fensters sieht das Menü so
 
-![](Foodsoft%20Dokumentation%202021-03-17_html_fd18282a414e86c3.png) oder so
+![](https://ibb.co/MsdqJQ4)
 
-![](Foodsoft%20Dokumentation%202021-03-17_html_ce1ebf6c3c3d8560.png)
+oder so
+
+![](https://ibb.co/g3F9MR2gg)
 
 und auf den eingekreisten Button geklickt so aus:
 
-![](Foodsoft%20Dokumentation%202021-03-17_html_5f0c36305f0bc94a.png)
+![](https://ibb.co/rxWRPsj)
 
 ## <a name="__RefHeading___Toc5554_198503286"></a><font style="font-size: 16pt" size="4">Menüstruktur</font>
 
