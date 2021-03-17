@@ -1,18 +1,18 @@
-# <a name="__RefHeading___Toc2272_2930000392"></a>Einleitung
+# Einleitung
 
 Eine Foodcoop (Lebensmittelkooperative) ist der Zusammenschluss von Personen und Haushalten, die selbstorganisiert bevorzugt biologische Produkte direkt von lokalen Bauernhöfen, Gärtnereien, Bäckereien, Imkereien etc. beziehen. Viele der Foodcoops sind Mitglied der IG Foodcoops, mehr Infos dazu auf [https://foodcoops.at](https://foodcoops.at/).
 
 Die Foodsoft dient dazu, die Verwaltungsaufgaben für Foodcoops zu vereinfachen und zu automatisieren. Mit der Foodsoft können Informationen ausgetauscht, Mails an Mitglieder und Gruppen versendet, Mitglieder, ProduzentInnen bzw. LieferantInnen, Bestellungen, Aufgaben, Konten, Finanzen, Rechnungen, Artikel und das Lager verwaltet werden, sowie Links zu eigenen und anderen Seiten hinterlegt werden. Bei der Anwendung handelt es sich um eine Webanwendung, die mit jedem Web-Browser aufrufbar sein sollte. Momentan funktioniert die Anwendung nur auf Desktop Rechnern und Laptops einwandfrei. Die Funktionalität für Mobil Geräte ist noch eingeschränkt, soll aber in Zukunft verbessert werden.
 
-# <a name="__RefHeading___Toc2703_198503286"></a>Foodsoft Aufruf und Anmeldung
+# Foodsoft Aufruf und Anmeldung
 
-Grundsätzlich wird die Applikation über einen Web-Browser wie Firefox, Chrome, Internet-Explorer o.ä. aufgerufen über die URL [https://app.foodcoops.at/](https://app.foodcoops.at/)<foodcoopname>
+Grundsätzlich wird die Applikation über einen Web-Browser wie Firefox, Chrome, Internet-Explorer o.ä. aufgerufen über die URL [https://app.foodcoops.at/](https://app.foodcoops.at/)foodcoopname
 
 Am besten funktioniert die Foodsoft auf einem PC oder Laptop. Für Smartphones ist sie derzeit nicht perfekt geeignet, an einer Foodsoft App wird gearbeitet (Stand Februar 2021). Fürs Bestellen gibt es einen Trick, der weiter unten beschrieben ist.
 
 Für den Login ist eine Emailadresse und ein Passwort erforderlich. Beides solltest du von deiner Foodcoop erfahren, die einen Zugang für dich angelegt hat.
 
-# <a name="__RefHeading___Toc2270_2930000392"></a>Startseite (“Dashboard”)
+# Startseite (“Dashboard”)
 
 Das Dashboard, also die Seite, die dir nach dem Login angezeigt wird, und die über das Menü über den Eintrag „Dashboard“ erreichbar ist, beinhaltet folgende Bereiche, von oben nach unten:
 
@@ -26,7 +26,7 @@ Das Dashboard, also die Seite, die dir nach dem Login angezeigt wird, und die ü
 
 *   Meine Bestellgruppe: Guthaben, Letzte Transaktionen, Kontoauszug anzeigen
 
-# <a name="__RefHeading___Toc1354_1824384502"></a><a name="_lmcdyemq0xqv"></a>Navigation
+# Navigation
 
 Je nach Breite deines Displays bzw. Browser-Fensters sieht das Menü so
 
