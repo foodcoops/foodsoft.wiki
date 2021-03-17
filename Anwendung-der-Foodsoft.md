@@ -1,3 +1,8 @@
+# Inhalt
+
+Das Inhaltsverzeichnis muss leider händisch oder mit besonderen Tricks erstellt werden:
+https://stackoverflow.com/questions/18244417/how-do-i-create-some-kind-of-table-of-content-in-github-wiki/40428213 
+
 # Einleitung
 
 Eine Foodcoop (Lebensmittelkooperative) ist der Zusammenschluss von Personen und Haushalten, die selbstorganisiert bevorzugt biologische Produkte direkt von lokalen Bauernhöfen, Gärtnereien, Bäckereien, Imkereien etc. beziehen. Viele der Foodcoops sind Mitglied der IG Foodcoops, mehr Infos dazu auf [https://foodcoops.at](https://foodcoops.at/).
