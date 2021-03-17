@@ -281,17 +281,17 @@ Bestellen über Smartphone: Speichern-Button wieder sichtbar machen durch Deakti
 
 ...
 
-<a name="__RefHeading___Toc1410_1824384502"></a><a name="_xrlxxyhbfvpe"></a><font style="font-size: 16pt" size="4">Mindestbestellmengen</font>
+## <a name="__RefHeading___Toc1410_1824384502"></a><a name="_xrlxxyhbfvpe"></a><font style="font-size: 16pt" size="4">Mindestbestellmengen</font>
 
 ...
 
-<a name="__RefHeading___Toc1408_1824384502"></a><font style="font-size: 16pt" size="4">Gebindegrößen und Toleranz</font>
+## <a name="__RefHeading___Toc1408_1824384502"></a><font style="font-size: 16pt" size="4">Gebindegrößen und Toleranz</font>
 
 Manche LieferantInnen liefern keine einzelnen Packungen, sondern nur ganze Gebinde an, die wir aber unter uns aufteilen können. Ähnlich ist es bei Waren, die lose in einer Großpackung bestellt werden, aus der sich dann jede Bestellgruppe ihre bestellte Menge herausschöpft. Durch die Bestellungen der Bestellgruppe wird die Gebindegröße wahrscheinlich nicht genau erreicht. Beispiel: 28 Packungen wurden bestellt, es gibt 10 Packungen je Gebinde – daher werden nur 2 Gebinde, also 20 Packungen bestellt und viele Bestellgruppen gehen leer aus. Wenn sich aber jemand bereit erklärt hätte, in so einem Fall 2 Packungen zusätzlich zu nehmen, könnten 30 (also 3 Gebinde) bestellt werden. Das kann man mit der Toleranz angeben: Wie viele Einheiten würde man zusätzlich maximal nehmen, damit die Anzahl aufgeht? Achtung: Es wird nicht angezeigt, wie viel einem die Toleranzmenge kosten würde - ihr werdet nicht daran gehindert so euer Konto zu überziehen. Passt auf, dass ihr spätestens bei der Abrechnung genug Guthaben auf eurem Konto habt! Geht die Anzahl im Moment nicht auf, ist die Zeile rötlich eingefärbt und unter “Fehlend” wird angezeigt, wie viele Einheiten aktuell noch bis zum nächsten vollen Gebinde fehlen. Bei der Menge und Toleranz stehen jeweils zwei Zahlen (hier “0 + 0”): Die erste Zahl gibt die Anzahl Stück an, die man aktuell auch erhalten würde (für sich selbst). Die zweite könnte man zusätzlich bekommen, wenn sich die Bestellung verändert. Ich empfehle euch, einfach immer beide Zahlen zusammenzuzählen und nicht nach dem aktuellen Stand zu gehen, denn es kann sich ja immer noch was verändern.
 
 Beispiel: siehe Werners **Tutorial – Toleranzen.pdf**
 
-<a name="__RefHeading___Toc1406_1824384502"></a><a name="_vppvj05g2ska"></a><font style="font-size: 16pt" size="4">Pfand</font>
+## <a name="__RefHeading___Toc1406_1824384502"></a><a name="_vppvj05g2ska"></a><font style="font-size: 16pt" size="4">Pfand</font>
 
 Im Preis inkludiert, einsehbar nur mit besonderen Zugangsrechten über Menü Artikel.
 
@@ -317,7 +317,7 @@ Foodsoft Nachrichten sind in der Foodsoft unter Foodcoop > Nachrichten grundsät
 
 Foodsoft Nachrichten können nur aus reinem (unformattiertem) Text bestehen. Hyperlinks werden von den meisten EMailprogrammen automatisch erkannt und anklickbar dargestellt. Es sind keine Grafiken oder Anhänge wie PDF-Dateien möglich. Grafiken und PDF-Dokumente können jedoch im Bereich Foodcoop > Dokumente hochgeladen werden, und der Link darauf vesendet werden.
 
-<a name="__RefHeading___Toc1450_1824384502"></a><a name="_6wa1mt7hoywu"></a><font style="font-size: 16pt" size="4">Nachrichten empfangen und lesen</font>
+## <a name="__RefHeading___Toc1450_1824384502"></a><a name="_6wa1mt7hoywu"></a><font style="font-size: 16pt" size="4">Nachrichten empfangen und lesen</font>
 
 ...
 
@@ -327,13 +327,13 @@ Foodsoft Nachrichten können nur aus reinem (unformattiertem) Text bestehen. Hyp
 
 …
 
-<a name="__RefHeading___Toc2713_198503286"></a><font style="font-size: 16pt" size="4">Nachrichten Verfassen in der Foodsoft</font>
+## Nachrichten Verfassen in der Foodsoft
 
-<a name="__RefHeading___Toc1452_1824384502"></a><a name="_wziuxrc92764"></a><font color="#434343"><font style="font-size: 14pt" size="4">Nachricht an anderes Mitglied bzw. andere Mitglieder</font></font>
+## Nachricht an anderes Mitglied bzw. andere Mitglieder
 
 Teil des Namens (nicht Bestellgruppe) eingeben, Vorschläge abwarten (Bestellgruppe wird in Klammern angezeigt), auswählen. Mehrere EmpfängerInnen können ausgewählt werden.
 
-<a name="__RefHeading___Toc1456_1824384502"></a><a name="_r8fz7fu1lhdu"></a><font color="#434343"><font style="font-size: 14pt" size="4">Nachricht an Gruppe</font></font>
+## Nachricht an Gruppe
 
 Möglichkeiten:
 
@@ -345,11 +345,11 @@ Möglichkeiten:
 
 ...
 
-<a name="__RefHeading___Toc1454_1824384502"></a><a name="_fappa7kb5dq"></a><font color="#434343"><font style="font-size: 14pt" size="4">Nachricht an alle</font></font>
+## Nachricht an alle
 
 Nur in gut begründeten Fällen, Gefahr der Informationsüberforderung!
 
-<a name="__RefHeading___Toc1448_1824384502"></a><a name="_xlqs1l3i19se"></a><font style="font-size: 16pt" size="4">Antwort auf Nachrichten</font>
+## Antwort auf Nachrichten
 
 1.  Via Email aus dem Emailprogramm, der Emailapp oder dem Webmail:
 
@@ -361,7 +361,7 @@ Nur in gut begründeten Fällen, Gefahr der Informationsüberforderung!
 
 ...
 
-# <a name="__RefHeading___Toc1402_1824384502"></a><a name="_4e14e8oxh8fy"></a>Telefonnummern und Emailadressen
+# Telefonnummern und Emailadressen
 
 *   Von anderen Mitgliedern herausfinden: Foodsoft-Menü Foodcoop > Mitglieder
 
@@ -371,7 +371,7 @@ Nur in gut begründeten Fällen, Gefahr der Informationsüberforderung!
 
 *   Eigene Daten eingeben bzw. aktualisieren: Foodsoft-eigener Name > Profil bearbeiten
 
-# <a name="__RefHeading___Toc1400_1824384502"></a><a name="_4e14e8oxh8fy1"></a>Wiki Seiten für Informationssammlung
+# Wiki Seiten für Informationssammlung
 
 Das Foodsoft-Wiki ist eine Sammlung von Texten innerhalb der Foodsoft, die von allen Mitgliedern gelesen und auch bearbeitet werden können. Es eignet sich dazu, um Foodcoop-spezifische Informationen festzuhalten und strukturiert zu sammeln, sodass auch später hinzukommende Mitglieder sich einen Überblick verschaffen können, und es eine für alle leicht zugängliche, strukturierte Dokumentation der Foodcoop-spezifischen Informationen gibt.
 
@@ -383,7 +383,7 @@ Beispiele für möglich Inhalte sind:
 
 *   Vorstand: Personen, Sitzungs-Protokolle, ...
 
-# <a name="__RefHeading___Toc1398_1824384502"></a><a name="_4e14e8oxh8fy2"></a>Dokumentenablage
+# Dokumentenablage
 
 Beispiele:
 
@@ -393,6 +393,6 @@ Beispiele:
 
 *   ProduzentInnen Preislisten
 
-# <a name="__RefHeading___Toc2637_1127894789"></a>Umfragen
+# Umfragen
 
 ...
