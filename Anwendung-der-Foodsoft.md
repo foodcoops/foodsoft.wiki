@@ -329,11 +329,11 @@ Foodsoft Nachrichten können nur aus reinem (unformattiertem) Text bestehen. Hyp
 
 ## Nachrichten Verfassen in der Foodsoft
 
-## Nachricht an anderes Mitglied bzw. andere Mitglieder
+### Nachricht an anderes Mitglied bzw. andere Mitglieder
 
 Teil des Namens (nicht Bestellgruppe) eingeben, Vorschläge abwarten (Bestellgruppe wird in Klammern angezeigt), auswählen. Mehrere EmpfängerInnen können ausgewählt werden.
 
-## Nachricht an Gruppe
+### Nachricht an Gruppe
 
 Möglichkeiten:
 
@@ -345,7 +345,7 @@ Möglichkeiten:
 
 ...
 
-## Nachricht an alle
+### Nachricht an alle
 
 Nur in gut begründeten Fällen, Gefahr der Informationsüberforderung!
 
