@@ -2,4 +2,3 @@ Hier entsteht demnächst eine Dokumentation zur Nutzung der Foodsoft. Folgende S
 
 * [[Quickstart]]
 * [[Äpfel u. Birnen]]
-* [[Anwendung der Foodsoft]]
