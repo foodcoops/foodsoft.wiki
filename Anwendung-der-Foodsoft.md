@@ -38,7 +38,7 @@ und auf den eingekreisten Button geklickt so aus:
 
 ![](Foodsoft%20Dokumentation%202021-03-17_html_5f0c36305f0bc94a.png)
 
-<a name="__RefHeading___Toc5554_198503286"></a><font style="font-size: 16pt" size="4">Menüstruktur</font>
+## <a name="__RefHeading___Toc5554_198503286"></a><font style="font-size: 16pt" size="4">Menüstruktur</font>
 
 Das Menü enthält die Einträge und
 
@@ -98,15 +98,15 @@ Rechts oberhalb des Menüs gibt es noch die blau hinterlegten Links
 
 Rechts oben blauer Link mit deinem Namen.
 
-<a name="__RefHeading___Toc1356_1824384502"></a><a name="_wf78ulpwcpdl"></a><font style="font-size: 16pt" size="4">Profil bearbeiten: meine Kontaktdaten</font>
+## <a name="__RefHeading___Toc1356_1824384502"></a><a name="_wf78ulpwcpdl"></a><font style="font-size: 16pt" size="4">Profil bearbeiten: meine Kontaktdaten</font>
 
 Nach deinem ersten Login solltest du hier ein **neues Passwort setzen**. Weiters solltest du deine Telefonnummer eingeben, damit du für andere innerhalb der Foodcoop erreichbar bist. Unter Privatsphäre kannst du selbst einstellen, ob deine Telefonnummer und Emailadresse für andere Mitglieder sichtbar sind. Wenn nicht aktiviert, sind sie nur für Foodsoft AdministratorInnen sichtbar. Weiters kannst du einstellen, welche Art von Nachrichten du bekommst. Solange du in deiner Foodcoop aktiv bist, solltest du „Bekomme Nachrichten als E-Mails“ unbedingt aktiviert haben, damit du z.B. erfährst, wann es was zu bestellen gibt, wo Mithilfe benötigt wird, wann es Treffen gibt wo du dabei sein solltest. Schließlich kannst du noch die Sprache einstellen, in der die Foodsoft für dich angezeigt wird.
 
-<a name="__RefHeading___Toc5556_198503286"></a><font color="#434343"><font style="font-size: 14pt" size="4">Neue Mitglieder zur eigenen Bestellgruppe einladen</font></font>
+## <a name="__RefHeading___Toc5556_198503286"></a><font color="#434343"><font style="font-size: 14pt" size="4">Neue Mitglieder zur eigenen Bestellgruppe einladen</font></font>
 
 Unter Profil bearbeiten findst du rechts eine Auflistung aller Mitglieder deiner Bestellgruppe. Über „Neues Mitglied einladen“ kannst du andere Personen wie Familienmitglieder, WG-KollegInnen, NachbarInnen einladen, Teil deiner Bestellgruppe zu werden, indem du ihre Email eingibst. Sie bekommen dann einen eigenen Zugang zur Foodsoft.
 
-<a name="__RefHeading___Toc1414_1824384502"></a><a name="_dnlpiqx6yq6e"></a><font style="font-size: 16pt" size="4">Meine Bestellgruppe: Kontostand und Kontoauszug einsehen</font>
+## <a name="__RefHeading___Toc1414_1824384502"></a><a name="_dnlpiqx6yq6e"></a><font style="font-size: 16pt" size="4">Meine Bestellgruppe: Kontostand und Kontoauszug einsehen</font>
 
 In der Foodsoft hast du ein virtuelles Konto mit Guhaben. Im Kasten links siehst du
 
@@ -116,15 +116,15 @@ In der Foodsoft hast du ein virtuelles Konto mit Guhaben. Im Kasten links siehst
 
 *   Je nachdem ob deine Foodcoop Transaktionsklassen verwendet, kann es sein dass dein Kontostand noch in einzelne Teilbereiche aufgegliedert ist, z.B. für Bestellungen und Mitgliedsbeitrag. Die Summe der Teilbereiche sollten immer den Kontostand ergeben.
 
-<span style="font-weight: normal">Im rechten Bereich siehst du einen Kontoauszug. Nur abgerechnete Bestellungen scheinen hier auf.</span><span style="font-weight: normal"></span><span style="font-weight: normal"></span>
+Im rechten Bereich siehst du einen Kontoauszug. Nur abgerechnete Bestellungen scheinen hier auf.<
 
-<a name="__RefHeading___Toc1412_1824384502"></a><a name="_82bsxs1fro3b"></a><font style="font-size: 16pt" size="4">Zahlungsreferenz-Rechner</font>
+## <a name="__RefHeading___Toc1412_1824384502"></a><a name="_82bsxs1fro3b"></a><font style="font-size: 16pt" size="4">Zahlungsreferenz-Rechner</font>
 
 Wenn es in deiner Foodcoop eingerichtet ist, kannst du für Überweisungen für Foodsoft Guthaben und Foodcoop Mitgliedsbeiträge auf das Bankkonto deiner Foodcoop einen Zahlungsreferenz-Code verwenden. Damit werden deine Überweisungen automatisch deiner Bestellgruppe zugeordnet, und dein Guthaben in der Foodsoft aufgeladen. Du findest den Zahlungsreferenz-Rechner im Dropdownmenü deines Profilnamens.
 
 Beachte allerdings, dass eine Überweisung ein bis zwei Banktage dauert, bis sie am Konto eintrifft, und dass bei den meisten Banken die Foodsoft nicht eigenständig Zugriff auf das Bankkonto hat, sondern nur indem eine Bankkonto-Zeichnungsberechtigte deiner Foodcoop die Foodsoft manuell mit dem Bankkonto synchronisiert. Bei wenigen Banken kann sich die Foodsoft zweimal täglich automatisch die Bankdaten holen, siehe administrativer Teil: <span style="background: #c0c0c0">Bankkonto mit Foodsoft verknüpfen</span>.
 
-<font color="#434343"><font style="font-size: 14pt" size="4">Häufige Fehler bei Zahlungsreferenzcodes</font></font>
+## <font color="#434343"><font style="font-size: 14pt" size="4">Häufige Fehler bei Zahlungsreferenzcodes</font></font>
 
 Wenn du den Code abtippst, statt ihn zu kopieren (grundsätzlich nicht empfohlen weil zu fehleranfällig), achte bitte ganz genau darauf, dass jedes einzelne Zeichen korrekt ist:
 
@@ -136,9 +136,9 @@ Wenn du den Code abtippst, statt ihn zu kopieren (grundsätzlich nicht empfohlen
 
 *   Code unvollständig, weil Zeichen fehlen
 
-<a name="__DdeLink__3632_636969842"></a>Wenn der Code fehlerhafzt ist, wird er von der Foodosft nicht erkannt und dein Guthaben wird nicht automatisch aufgeladen. Ein Mitglied deiner Foodcoop mit Zugriff auf die Finanzverwaltung muss das händisch erledigen. Bitte erspare dir die Verzögerung und der Finanzverwaltung deiner Foodcoop den Aufwand, indem du dich um korrekte Zahlungsfeferenzcodes bemühst.
+<a name="__DdeLink__3632_636969842"></a>Wenn der Code fehlerhaft ist, wird er von der Foodosft nicht erkannt und dein Guthaben wird nicht automatisch aufgeladen. Ein Mitglied deiner Foodcoop mit Zugriff auf die Finanzverwaltung muss das händisch erledigen. Bitte erspare dir die Verzögerung und der Finanzverwaltung deiner Foodcoop den Aufwand, indem du dich um korrekte Zahlungsreferenzcodes bemühst.
 
-<a name="__RefHeading___Toc2715_198503286"></a><font color="#434343"><font style="font-size: 14pt" size="4">Beispiele für Zahlungsreferenzcodes</font></font>
+## <a name="__RefHeading___Toc2715_198503286"></a><font color="#434343"><font style="font-size: 14pt" size="4">Beispiele für Zahlungsreferenzcodes</font></font>
 
 Folgendes Beispiel ist für die Transaktionskürzel M für Mitgliedsbeitrag und G für Guthaben. <font color="#000000"><span style="text-decoration: none"><font face="Arial, serif"><font style="font-size: 11pt" size="2"><span style="font-style: normal"><span style="font-weight: normal">Die</span> </span></font></font></span></font><font color="#000000"><span style="text-decoration: none"><font face="Arial, serif"><font style="font-size: 11pt" size="2"><span style="font-style: normal"><span style="font-weight: normal">Buchstaben</span> </span></font></font></span></font><font color="#000000"><span style="text-decoration: none"><font face="Arial, serif"><font style="font-size: 11pt" size="2"><span style="font-style: normal"><span style="font-weight: normal">M und G können</span> </span></font></font></span></font><font color="#000000"><span style="text-decoration: none"><font face="Arial, serif"><font style="font-size: 11pt" size="2"><span style="font-style: normal"><span style="font-weight: normal">von den AdministratorInnen deiner Foodcoop</span></span></font></font></span></font><font color="#000000"><span style="text-decoration: none"><font face="Arial, serif"><font style="font-size: 11pt" size="2"><span style="font-style: normal"> <span style="font-weight: normal">frei definiert werden,</span> </span></font></font></span></font><font color="#000000"><span style="text-decoration: none"><font face="Arial, serif"><font style="font-size: 11pt" size="2"><span style="font-style: normal"><span style="font-weight: normal">M und G sind lediglich Empfehlungen.</span> </span></font></font></span></font>Der Code enthält zum einen deinen Benutzer und deine Bestellgruppe FSxxx.xxx, und zum anderen einen Betrag für Mitgliedsbeitrag (M…) und/oder Guthaben (G…):
 
