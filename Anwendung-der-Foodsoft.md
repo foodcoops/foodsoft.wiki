@@ -11,7 +11,7 @@ Die Foodsoft dient dazu, die Verwaltungsaufgaben für Foodcoops zu vereinfachen 
 
 # Foodsoft Aufruf und Anmeldung
 
-Grundsätzlich wird die Applikation über einen Web-Browser wie Firefox, Chrome, Internet-Explorer o.ä. aufgerufen über die URL [https://app.foodcoops.at/](https://app.foodcoops.at/)foodcoopname
+Grundsätzlich wird die Applikation über einen Web-Browser wie Firefox, Chrome, Internet-Explorer o.ä. aufgerufen über die URL [https://app.foodcoops.at/](https://app.foodcoops.at/)...Foodcoop-Name...
 
 Am besten funktioniert die Foodsoft auf einem PC oder Laptop. Für Smartphones ist sie derzeit nicht perfekt geeignet, an einer Foodsoft App wird gearbeitet (Stand Februar 2021). Fürs Bestellen gibt es einen Trick, der weiter unten beschrieben ist.
 
