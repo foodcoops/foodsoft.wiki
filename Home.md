@@ -19,8 +19,8 @@ Interested to see [[who's using|Users]] Foodsoft?
 * Perhaps there is more, please see [Pages](https://github.com/foodcoops/foodsoft/wiki/_pages).
 
 We are using mailing-lists to communicate:
-* [foodsoft-announce](http://foodsoft.51229.x6.nabble.com/foodsoft-announce-f4.html) for announcements interesting to foodcoops using foodsoft
-* [foodsoft-discuss](http://foodsoft.51229.x6.nabble.com/foodsoft-discuss-f5.html) for general discussions about running a coop and using foodsoft
-* [foodsoft-dev](http://foodsoft.51229.x6.nabble.com/foodsoft-dev-f2.html) for technical discussions about foodsoft and development
+* [foodsoft-announce](http://foodsoft.274.s1.nabble.com/foodsoft-announce-f4.html) for announcements interesting to foodcoops using foodsoft
+* [foodsoft-discuss](http://foodsoft.274.s1.nabble.com/foodsoft-discuss-f5.html) for general discussions about running a coop and using foodsoft
+* [foodsoft-dev](http://foodsoft.274.s1.nabble.com/foodsoft-dev-f2.html) for technical discussions about foodsoft and development
 
 When you're interested in multiple lists, it is not enough to subscribe to the top-level list; you need to subscribe to each one separately.
