@@ -10,7 +10,7 @@ Interested to see [[who's using|Users]] Foodsoft?
 
 ***
 
-* [Get going](https://foodcoops.github.io/foodsoft-hosting/) using Foodsoft
+* [Get going](https://foodcoops.net/foodsoft-hosting/) using Foodsoft
 * [[Developing Guidelines]]
 * [[Translation]] and how we manage that.
 * [[Plugins]]
