@@ -8,6 +8,10 @@ Some different options are discussed here, then there are some general remarks t
 
 This is currently the recommended deployment method. Foodsoft's [`SETUP_PRODUCTION`](https://github.com/foodcoops/foodsoft/blob/master/doc/SETUP_PRODUCTION.md) document explains the details. You can also learn from the [foodcoops.net setup](https://github.com/foodcoops/foodcoops.net) and [preliminary vokomokum setup](https://github.com/vokomokum/vkmk-deploy).
 
+## Co-op Cloud
+
+There is a recipe available on [git.coopcloud.tech/coop-cloud/foodsoft](https://git.coopcloud.tech/coop-cloud/foodsoft). More info on [coopcloud.tech](https://coopcloud.tech).
+
 ## YunoHost
 
 A [YunoHost](https://yunohost.org/) package is being maintained and available for use. YunoHost is a project that works to make self-hosting more accessible. Please learn more about this package over at [the repository](https://github.com/YunoHost-Apps/foodsoft_ynh) and the [forum thread](https://forum.yunohost.org/t/community-app-foodsoft-software-to-manage-a-non-profit-food-coop/8615).
