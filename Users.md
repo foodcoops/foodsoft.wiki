@@ -130,13 +130,6 @@ This is most probably not an exhaustive list.
     <td></td>
   </tr>
   <tr>
-    <td><a href="http://www.dickesbee.org/">Dickes Bee</a></td>
-    <td>Berlin, DE</td>
-    <td>self</td>
-    <td>old version</td>
-    <td>(ended)</td>
-  </tr>
-  <tr>
     <td><a href="https://www.foodcoop-sb.de/">Foodcoop Saarbrücken</a></td>
     <td>Saarbrücken, DE</td>
     <td>self</td>
