@@ -81,6 +81,13 @@ This is most probably not an exhaustive list.
     <td><a href="http://foodsoft.51229.x6.nabble.com/Total-amount-on-current-order-tp1151p1175.html">[1]</a></td>
   </tr>
   <tr>
+    <td><a href="https://foodcoophaarlem.nl/">Food coöp Haarlem Schalkwijk</a></td>
+    <td>Haarlem, NL</td>
+    <td>?</td>
+    <td>?</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="http://www.klappertopf.at/">Klappertopf</a></td>
     <td>Vienna, AT</td>
     <td>self</td>
