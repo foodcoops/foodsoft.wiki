@@ -16,7 +16,7 @@ Translations live in the files `config/locales/:lang.yml`. and plugins have thei
 
 When adding a new string, it should appear in crowdin as well (if not, we may need to change some settings). When translations are added in the source, they probably need to be imported in crowdin as well. This can be done by adding the keys manually (using the crowdin web interface), or re-importing the whole file (but DO CHECK that you don’t overwrite updated translations!!). Then pull changes so that the files contain what is returned from crowdin, which may have different whitespace and such than your edit. We’d like to keep it clean.
 
-In the past, we’ve discussed about our previous workflow using localeapp [on our mailing list](http://foodsoft.274.s1.nabble.com/Workflow-of-translations-if-adding-text-to-views-td58.html).
+In the past, we’ve discussed about our previous workflow using localeapp [on our forum](https://forum.foodcoops.net/t/workflow-of-translations-if-adding-text-to-views/237).
 
 ## Related links
 * Issues: [#84](https://github.com/foodcoops/foodsoft/issues/84) on i18n and English, [#31](https://github.com/foodcoops/foodsoft-archive/issues/31) on cleaning i18n [foodcoop-adam#1](https://github.com/foodcoop-adam/foodsoft/issues/1) on Dutch
