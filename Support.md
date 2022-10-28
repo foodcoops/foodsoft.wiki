@@ -9,13 +9,13 @@ When you're using Foodsoft in your foodcoop, or interested to do so, you can rea
 * User documentation: [[German|Doku]], [English&Dutch for foodcoop-adam's version](http://foodcoop-adam.github.io/)
 * Read more about the [[shared database]]
 * [[Usage notes]]
-* Mailinglist: [foodsoft-discuss](http://foodsoft.274.s1.nabble.com/foodsoft-discuss-f5.html) ([subscribe](http://foodsoft.274.s1.nabble.com/template/NamlServlet.jtp?macro=subscribe&node=5))
+* [Forum](https://forum.foodcoops.net)
 * [Issues](https://github.com/foodcoops/foodsoft/issues) and bugs: [search](https://github.com/foodcoops/foodsoft/search?type=Issues) or [report a new one](https://github.com/foodcoops/foodsoft/issues/new).
 
 ## System administrators
 If you're running a Foodsoft installation, you may find this useful:
 * [[Deployment notes]]
-* Threads on the mailing lists, e.g. [A](http://foodsoft.274.s1.nabble.com/Running-foodsoft-in-production-tp545.html), [B](http://foodsoft.274.s1.nabble.com/debian-deployment-problems-td764.html).
+* Threads on the forum, e.g. [A](https://forum.foodcoops.net/t/running-foodsoft-in-production/340), [B](https://forum.foodcoops.net/t/debian-deployment-problems/343).
 * See also previous section.
 
 ## Foodsoft developers
