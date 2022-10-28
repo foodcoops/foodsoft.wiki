@@ -1,6 +1,6 @@
 As the [production docs](https://github.com/foodcoops/foodsoft/blob/master/doc/SETUP_PRODUCTION.md) mention, documentation is not very abundant. This wiki page gives some pointers.
 
-If you'd like to run Foodsoft in production, you most likely want to start a food cooperative or are already part of one. You've seen Foodsoft, and are ready to start using it. [Read about the options](https://foodcoops.github.io/foodsoft-hosting/). This page is about running Foodsoft yourself.
+If you'd like to run Foodsoft in production, you most likely want to start a food cooperative or are already part of one. You've seen Foodsoft, and are ready to start using it. [Read about the options](https://foodcoops.net/foodsoft-hosting/). This page is about running Foodsoft yourself.
 
 Some different options are discussed here, then there are some general remarks to think about.
 
@@ -28,6 +28,6 @@ To run Foodsoft on a virtual machine, you can use the [Turnkey Linux Foodsoft ap
 
 ## On sending mail
 
-Foodsoft needs to send emails (at the very least, to reset passwords). With all the spam-combat-techniques, it can be challenging to run your own internet-facing mail server, it may be easier to use your internet access/service provider's (or Google, if you use GMail). [Read more here](http://foodsoft.51229.x6.nabble.com/Re-VM-appliance-I-can-download-td863i20.html#a900).
+Foodsoft needs to send emails (at the very least, to reset passwords). With all the spam-combat-techniques, it can be challenging to run your own internet-facing mail server, it may be easier to use your internet access/service provider's (or Google, if you use GMail).
 
 ## [Howto](https://github.com/foodcoops/foodsoft/wiki/FoodSoft-auf-Uberspace-installieren) deploy the Foodsoft on a german shared webhosting service
