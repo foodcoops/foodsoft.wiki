@@ -6,7 +6,11 @@ Need an **introduction**? [Watch a 15-min video](https://vimeo.com/145927538).
 
 Read **user documentation** in [[German|Doku]] or [French](http://gaset.tetaneutral.net/doc/index.html).
 
+Want to see what is being worked on currently? Check [our roadmap](https://github.com/orgs/foodcoops/projects/1).
+
 Interested to see [[who's using|Users]] Foodsoft?
+
+Want to get more involved? Join our [monthly community call](https://forum.foodcoops.net/t/foodsoft-monthly-community-call/573/6).
 
 ***
 
