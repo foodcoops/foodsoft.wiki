@@ -8,6 +8,10 @@ Some different options are discussed here, then there are some general remarks t
 
 This is currently the recommended deployment method. Foodsoft's [`SETUP_PRODUCTION`](https://github.com/foodcoops/foodsoft/blob/master/doc/SETUP_PRODUCTION.md) document explains the details. You can also learn from the [foodcoops.net setup](https://github.com/foodcoops/foodcoops.net) and [preliminary vokomokum setup](https://github.com/vokomokum/vkmk-deploy).
 
+## Ansible
+
+We maintain an [Ansible role](https://github.com/foodcoops/ansible-role-foodsoft) if you need automated setup. You can use this role for single coop and [multi coop](https://github.com/foodcoops/foodsoft/wiki/Multi-tenancy) installations.
+
 ## Co-op Cloud
 
 There is a recipe available on [git.coopcloud.tech/coop-cloud/foodsoft](https://git.coopcloud.tech/coop-cloud/foodsoft). More info on [coopcloud.tech](https://coopcloud.tech).
@@ -19,8 +23,6 @@ A [YunoHost](https://yunohost.org/) package is being maintained and available fo
 ## Shared and dedicated hosting
 
 Foodsoft is also being run on a webserver without a virtual machine. This could be on a shared host (like Dreamhost, [like this](http://blog.micahchalmer.net/blog/2012/dreamhost-shared-hosting-rbenv)), or a dedicated physical or virtual server. A good option is [Passenger](http://phusionpassenger.com/) with [RVM](http://rvm.io/) (see, for example, foodcoop-adam's [install guide](https://github.com/foodcoop-adam/foodsoft/wiki/Deployment))
-
-There also an [ansible role](https://github.com/debops-contrib/ansible-foodsoft) if you need automated setup.
 
 ## Turnkey Linux Foodsoft appliance
 
