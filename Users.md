@@ -25,7 +25,7 @@ This is most probably not an exhaustive list.
     <td></td>
   </tr>
   <tr>
-    <td><a href="http://www.fcschinke09.de">FC Schinke09</a></td>
+    <td><a href="https://fcschinke09.site36.net/">FC Schinke09</a></td>
     <td>Kreuzberg, DE</td>
     <td><a href="https://foodcoops.net">foodcoops.net</a></td>
     <td></td>
@@ -74,11 +74,11 @@ This is most probably not an exhaustive list.
     <td></td>
   </tr>
   <tr>
-    <td><a href="http://wijk7.org">Wijk 7</a></td>
+    <td>Wijk 7</td>
     <td>Amsterdam, NL</td>
     <td>disroot</td>
     <td><a href="https://github.com/foodcoop-adam/foodsoft">adam</a></td>
-    <td><a href="http://foodsoft.51229.x6.nabble.com/Total-amount-on-current-order-tp1151p1175.html">[1]</a></td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://foodcoophaarlem.nl/">Food coöp Haarlem Schalkwijk</a></td>
@@ -135,13 +135,6 @@ This is most probably not an exhaustive list.
     <td>fcadam</td>
     <td><a href="https://github.com/foodcoop-adam/foodsoft">adam</a></td>
     <td></td>
-  </tr>
-  <tr>
-    <td><a href="https://www.foodcoop-sb.de/">Foodcoop Saarbrücken</a></td>
-    <td>Saarbrücken, DE</td>
-    <td>self</td>
-    <td></td>
-    <td>(site gone)</td>
   </tr>
   <tr>
     <td>Radieschen</td>
