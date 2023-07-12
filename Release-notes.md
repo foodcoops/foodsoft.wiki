@@ -1,7 +1,12 @@
 ## Foodsoft 4.8
 (upcoming)
 
+The messaging system now supports rich text fields with attachments.
+
 Please note that some attachments may now start to be stored in `storage/`. When making a backup or transferring data from one host to another, please make sure to include this. Note that when using Docker, a named volume will be created, unless you mount another volume at `/usr/src/app/storage`.
+If you want to purge them regular, configure e.g. `attachment_retention_days: 365` in your `config/app_config.yml`.
+
+
 
 ## Foodsoft 4.7.2
 (upcoming)
