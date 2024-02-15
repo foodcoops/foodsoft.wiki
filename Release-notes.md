@@ -8,11 +8,7 @@ To be reviewed:
 
 ## Foodsoft 4.8.1
 
-Some bugs has been fixed, some notable changes are:
-
-* The feedback form ([9c81aa3](https://github.com/foodcoops/foodsoft/commit/9c81aa3b7e3b4b045ab32ba58a9b653458382169)) has been removed as it has been often mistaken for foodcoop specific support things. Please consider sending us feedback via the [foodsoft-forum](https://forum.foodcoops.net/).
-* invoice attachments have been migrated to active storage ([0ff74e8](https://github.com/foodcoops/foodsoft/commit/0ff74e8a46c1c46be1574f74f4365f2e6870a386)). This hopefully improves the performance issues in [#1037](https://github.com/foodcoops/foodsoft/issues/1037).
-  Please make sure you have a valid storage configuration / docker volume setup, as attachments will no longer persists in the database, but the filesystem. (See notes on 4.8 Actiontext)
+Please find the Release notes on the [v4.8.1 Release Page](https://github.com/foodcoops/foodsoft/releases/tag/v4.8.1) 
 
 ## Foodsoft 4.8
 (09.09.2023)
