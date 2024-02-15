@@ -1,13 +1,22 @@
-## Foodsoft 4.8.1
-(upcoming)
+Please see the [CHANGELOG.md](https://github.com/foodcoops/foodsoft/blob/master/CHANGELOG.md) for all introduced changes.
+
+
+## (upcoming)
 
 To be reviewed:
 * Fix setting the ArticlePrice only for one order ([#778](https://github.com/foodcoops/foodsoft/pull/778))
 
+## Foodsoft 4.8.1
+
+Some bugs has been fixed, some notable changes are:
+
+* The feedback form ([9c81aa3](https://github.com/foodcoops/foodsoft/commit/9c81aa3b7e3b4b045ab32ba58a9b653458382169)) has been removed as it has been often mistaken for foodcoop specific support things. Please consider sending us feedback via the [foodsoft-forum](https://forum.foodcoops.net/).
+* invoice attachments have been migrated to active storage ([0ff74e8](https://github.com/foodcoops/foodsoft/commit/0ff74e8a46c1c46be1574f74f4365f2e6870a386)). This hopefully improves the performance issues in [#1037](https://github.com/foodcoops/foodsoft/issues/1037).
+  Please make sure you have a valid storage configuration / docker volume setup, as attachments will no longer persists in the database, but the filesystem. (See notes on 4.8 Actiontext)
+
 ## Foodsoft 4.8
 (09.09.2023)
 
-See the [CHANGELOG.md](https://github.com/foodcoops/foodsoft/blob/master/CHANGELOG.md) for a more complete overview.  
 Notable changes that require adjustment on the app_config.yml:
 
 * [Specify an URL to redirect after logout via settings #989](https://github.com/foodcoops/foodsoft/pull/989)
