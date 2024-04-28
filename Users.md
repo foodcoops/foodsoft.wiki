@@ -90,22 +90,29 @@ This is most probably not an exhaustive list.
   <tr>
     <td><a href="http://www.klappertopf.at/">Klappertopf</a></td>
     <td>Vienna, AT</td>
-    <td>self</td>
-    <td></td>
+    <td>foodcoops.at</td>
+    <td><a href="https://github.com/foodcoopsat/foodsoft">foodcoopsat</a></td>
     <td></td>
   </tr>
   <tr>
     <td><a href="http://www.foodcoop1040.at/">Vorratskammer</a></td>
     <td>Vienna, AT</td>
-    <td>self</td>
-    <td><a href="https://github.com/foodcoop1040/foodsoft"> foodcoop1040 </a></td>
+    <td>foodcoops.at</td>
+    <td><a href="https://github.com/foodcoopsat/foodsoft">foodcoopsat</a></td>
     <td></td>
   </tr>
   <tr>
     <td><a href="http://www.speis.org/">d'speis</a></td>
     <td>Vienna, AT</td>
-    <td>fc.at</td>
+    <td>foodcoops.at</td>
+    <td><a href="https://github.com/foodcoopsat/foodsoft">foodcoopsat</a></td>
     <td></td>
+  </tr>
+  <tr>
+    <td>~ 75 other coops in Austria</td>
+    <td>AT</td>
+    <td>foodcoops.at</td>
+    <td><a href="https://github.com/foodcoopsat/foodsoft">foodcoopsat</a></td>
     <td></td>
   </tr>
   <tr>
