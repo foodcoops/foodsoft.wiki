@@ -109,6 +109,13 @@ This is most probably not an exhaustive list.
     <td></td>
   </tr>
   <tr>
+    <td><a href="http://www.krautkoopf.at/">KrautKOOPf</a></td>
+    <td>Graz, AT</td>
+    <td>foodcoops.at</td>
+    <td><a href="https://github.com/foodcoopsat/foodsoft">foodcoopsat</a></td>
+    <td></td>
+  </tr>
+  <tr>
     <td>~ 75 other coops in Austria</td>
     <td>AT</td>
     <td>foodcoops.at</td>
