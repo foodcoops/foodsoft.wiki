@@ -14,7 +14,7 @@
 * At release date
     * [ ] Merge any new translations in the source tree (`crowdin pull` commit changes but not new files)
     * [ ] Make sure tests are ok (GitHub actions)
-    * [ ] Finalise release notes and update CHANGELOG.md
+    * [ ] Finalise release notes and update CHANGELOG.md (`conventional-changelog -p angular -i CHANGELOG.md -s`)
     * [ ] Bump VERSION (use X.Y.Z version number)
     * [ ] Commit with message "Bumped new version: X.Y.Z"
     * [ ] Optionally, tag vX.Y.Z-rc[0-9]* if you would like to test the release candidate with Docker.
