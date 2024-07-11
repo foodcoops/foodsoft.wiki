@@ -6,6 +6,10 @@ Please see the [CHANGELOG.md](https://github.com/foodcoops/foodsoft/blob/master/
 To be reviewed:
 * Fix setting the ArticlePrice only for one order ([#778](https://github.com/foodcoops/foodsoft/pull/778))
 
+## Foodsoft 4.9
+
+Please find the Release notes at the [v4.9 Release Page](https://github.com/foodcoops/foodsoft/releases/tag/v4.9)
+
 ## Foodsoft 4.8.1
 
 Please find the Release notes on the [v4.8.1 Release Page](https://github.com/foodcoops/foodsoft/releases/tag/v4.8.1) 
