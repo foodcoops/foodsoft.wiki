@@ -19,7 +19,7 @@ At this time (2025-05-22) the following person have the maintainer role:
 6. Small changes can also be fixed by the reviewer directly
 7. One approval is required for a PR to be merged
 8. If possible the person who opened the pull-request should also merge it.
-  
+9. PR's that are stale (e.q. on activity for 6 months) will be closed after marking it with `won't fix` and a grace period of 4 weeks. It must be ensured there is an Issue linked to the PR.
 
 ## Plugins
 When merging a pull request for a plugin, there are some other things to check and do:
