@@ -27,3 +27,5 @@ When merging a pull request for a plugin, there are some other things to check a
 * A plugin's locales go into its own `config/locales/en.yml` ([see here](https://github.com/foodcoops/foodsoft/wiki/Plugin-development#i18n-and-translations)). After merging:
 * Check that it is not enabled/included in the Gemfile, unless it's a default plugin (like the wiki).
 * There is no testing of plugins, yet. When in doubt, checkout and test locally with the plugin enabled.
+
+Also see the [Discussion](https://github.com/foodcoops/foodsoft/discussions/1139) for more background on this.
